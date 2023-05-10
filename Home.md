@@ -10,7 +10,7 @@
 
 ### Design
 
-[Design Hub] (https://github.com/Orhu/Summer2023Project/wiki/Design-Hub)
+[Design Hub](https://github.com/Orhu/Summer2023Project/wiki/Design-Hub)
 
 [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
 
