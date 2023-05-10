@@ -1,3 +1,5 @@
+This is not a formal design doc yet. Right now, it serves as a place where I am compiling every decision we have made regarding the project (and some ideas I come up with while I type). Soon, we will make a different page where I compile all this stuff and replace this page with a formal design doc.
+
 ## General stuff
 
 The game is a deck builder/dungeon crawler mix, where the cards in your deck influence the generation of the dungeon as well as your abilities.
