@@ -4,28 +4,28 @@
 
 ### General
 
-[Core Game Design Doc]
+[Core Game Design Doc](https://github.com/Orhu/Summer2023Project/wiki/Core-Game-Design-Doc)
 
-[File Structure Guide]
+[File Structure Guide](https://github.com/Orhu/Summer2023Project/wiki/File-Structure-Guide)
 
 ### Design
 
-[Design Hub]
+[Design Hub] (https://github.com/Orhu/Summer2023Project/wiki/Design-Hub)
 
-[Cards]
+[Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
 
-[Room Templates]
+[Room Templates](https://github.com/Orhu/Summer2023Project/wiki/Room-Templates)
 
 ### Programming
 
-[Programming Hub]
+[Programming Hub](https://github.com/Orhu/Summer2023Project/wiki/Programming-Hub)
 
-[Coding Standards]
+[Coding Standards](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards)
 
 ### Art/Audio
 
-[Art Hub]
+[Art Hub](https://github.com/Orhu/Summer2023Project/wiki/Art-Hub)
 
-[Audio Hub]
+[Audio Hub](https://github.com/Orhu/Summer2023Project/wiki/Audio-Hub)
 
-[Mood Board]
+[Mood Board](https://github.com/Orhu/Summer2023Project/wiki/Mood-Board)
