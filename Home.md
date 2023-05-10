@@ -2,20 +2,30 @@
 
 **Use these links to quickly navigate to important pages.**
 
-**General**
+### General
+
 [Core Game Design Doc]
+
 [File Structure Guide]
 
-**Design**
+### Design
+
 [Design Hub]
+
 [Cards]
+
 [Room Templates]
 
-**Programming**
+### Programming
+
 [Programming Hub]
+
 [Coding Standards]
 
-**Art/Audio**
+### Art/Audio
+
 [Art Hub]
+
 [Audio Hub]
+
 [Mood Board]
