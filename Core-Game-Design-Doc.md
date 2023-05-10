@@ -9,6 +9,10 @@ Dungeons are a series of square rooms connected to one another, and within each 
 
 Cards are gained as the player traverses the dungeon, awarded when a player clears a room, opens a chest, or buys a card in a shop, as a few examples. Each card has two sides: One which determines the behavior of the card when the player uses it in combat/an immediate effect on the player; One which affects the dungeon in some way.
 
+[Undiscussed Idea] The player maintains two collections of cards during their run: A deck, which the player draws from in combat, and a sideboard, which is filled with cards that have one-time permanent effects on the player. The deck has no maximum size, but the sideboard has a maximum size, which can be expanded via a roguelike-style meta-progression system. 
+
+More information on cards can be found on the [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards) page.
+
 ## Combat
 [Tentative]
 
@@ -25,7 +29,12 @@ Card Chording is a tentative mechanic that lets players synergize card abilities
 Of course, the more cards you commit to a chord, the stronger it can become, but the cost of this is a longer cooldown being applied to all ability slots used in the chord (something we will figure out how/if we should balance/do after a formal prototype is built).
 
 ## Dungeon Generation
+[Tentative]
+
+[Note: This is more implementation heavy, but outlines some important design info]
 
 The dungeon generates in different phases, allowing cards you gain on a floor to immediately influence the way the dungeon generates. The first phase of generation occurs when you enter the floor, where the room-by-room layout of the floor is determined. The second phase of generation occurs when the player enters a room, where all enemies, obstacles, and other effects/hazards are placed into the room. Once a room is generated, it will not change again.
 
-Dungeon generation is determined by the 
+Dungeon generation is influenced by various scaling variables that are determined by the sum of all cards that effect a given variable (i.e., if you have 2 cards that have the effect +1 enemies appear in each room and 3 cards that have the effect -1 enemies appear in each room, you would have a -1 modifier to the number of enemies that appear in each room). In general, each room will have initial values determined for each of its variables in Phase 1 of dungeon generation which are then adjusted by the modifier calculated as above when the player enter the room.
+
+Rooms are all based on a basic template selected semi-randomly from a collection of templates. For more info, refer to the [Room Templates](https://github.com/Orhu/Summer2023Project/wiki/Room-Templates) page.
