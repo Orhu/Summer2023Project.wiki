@@ -6,7 +6,7 @@
 
 [General Design Info](https://github.com/Orhu/Summer2023Project/wiki/General-Design-Info) houses a list of established design choices.
 
-[Game Design Doc](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Doc) is where our GDD is located.
+[Game Design Document](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document) is where our GDD is located.
 
 [File Structure Guide](https://github.com/Orhu/Summer2023Project/wiki/File-Structure-Guide) details how files should be structured in the repository.
 
