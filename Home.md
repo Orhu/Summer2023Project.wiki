@@ -4,28 +4,30 @@
 
 ### General
 
-[Core Game Design Doc](https://github.com/Orhu/Summer2023Project/wiki/Core-Game-Design-Doc)
+[General Design Info](https://github.com/Orhu/Summer2023Project/wiki/General-Design-Info) houses a list of established design choices.
 
-[File Structure Guide](https://github.com/Orhu/Summer2023Project/wiki/File-Structure-Guide)
+[Game Design Doc](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Doc) is where our GDD is located.
+
+[File Structure Guide](https://github.com/Orhu/Summer2023Project/wiki/File-Structure-Guide) details how files should be structured in the repository.
 
 ### Design
 
-[Design Hub](https://github.com/Orhu/Summer2023Project/wiki/Design-Hub)
+[Design Hub](https://github.com/Orhu/Summer2023Project/wiki/Design-Hub) is the hub for the design team's pages.
 
-[Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
+[Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards) is a list of all cards that have been designed.
 
-[Room Templates](https://github.com/Orhu/Summer2023Project/wiki/Room-Templates)
+[Room Templates](https://github.com/Orhu/Summer2023Project/wiki/Room-Templates) is a gallery of room templates.
 
 ### Programming
 
-[Programming Hub](https://github.com/Orhu/Summer2023Project/wiki/Programming-Hub)
+[Programming Hub](https://github.com/Orhu/Summer2023Project/wiki/Programming-Hub) is the hub for the programming team.
 
-[Coding Standards](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards)
+[Coding Standards](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards) outlines coding standards for the project.
 
 ### Art/Audio
 
-[Art Hub](https://github.com/Orhu/Summer2023Project/wiki/Art-Hub)
+[Art Hub](https://github.com/Orhu/Summer2023Project/wiki/Art-Hub) is the hub for the art team.
 
-[Audio Hub](https://github.com/Orhu/Summer2023Project/wiki/Audio-Hub)
+[Audio Hub](https://github.com/Orhu/Summer2023Project/wiki/Audio-Hub) is the hub for the audio team.
 
-[Mood Board](https://github.com/Orhu/Summer2023Project/wiki/Mood-Board)
+[Mood Board](https://github.com/Orhu/Summer2023Project/wiki/Mood-Board) is where the art team will create/link to wherever they created the project's mood board.
