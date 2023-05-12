@@ -51,7 +51,9 @@ Deck Building in the game will take a unique approach to the mechanic. Each card
 
 The game's combat plays similarly to a MOBA game, with the player having several ability slots representing the cards in their hand which they can play to activate the card's ability, and being able to move around to dodge enemy attacks. As an alternative to a mana system, after playing a card, the slot it was in will be locked for a short time based on the played card's cooldown time. Players can also play multiple cards at once, creating synergies that can be significantly stronger than playing cards one at a time.
 
-Combat hinges on the player's ability to react quickly, both to the cards in their hand to attack effectively and the enemies they are fighting in order to not die. The player will not have time to read cards while dodging between enemies, so cards must be simple enough to understand with a single use and have an easily distinguishable icon that communicates what it will do at a quick glance. Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing.
+Combat hinges on the player's ability to react quickly, both to the cards in their hand to attack effectively and the enemies they are fighting in order to not die. The player will not have time to read cards while dodging between enemies, so cards must be simple enough to understand with a single use and have an easily distinguishable icon that communicates what it will do at a quick glance. **Needs Discussion** In order to circumvent the need for precise aiming, offensive abilities will automatically hit a targeted enemy if they are within range (similarly to lock-on mechanics in Zelda or Dark Souls). This lowers the need for precision and allows the player to focus on their hand and dodging. 
+
+Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing.
 
 Exploration, like combat, is affected by the cards in the player's deck. The player will have to build their deck not only to be powerful in combat, but also in a way that keeps the difficulty of the dungeon manageable. As each room's contents are generated when the player enters, the cards they choose have an immediate impact on the challenges they'll be facing.
 
@@ -70,6 +72,10 @@ Complete runs -> Unlock new cards/abilities -> Get stronger -> Repeat
 
 ## Gameplay Elements
 
+### The Player Character
+
+The player character has a health bar, a set hand size (which determines how many ability slots they have in combat), and several modifiers that adjust various stats (how long cooldowns are, speed, amount of damage taken when hit, amount of damage dealt by attacks, etc.). These can be upgraded during runs using sideboard cards, which are discussed below.
+
 ### The Deck
 
 The player builds a deck throughout each playthrough. They begin with a "starter deck" which has a number of basic cards that give basic definitions for the dungeon and give them a fair foundation to build off of as they gain new cards throughout the run. 
@@ -78,7 +84,7 @@ The player builds a deck throughout each playthrough. They begin with a "starter
 
 The player also has a sideboard which contains cards that have permanent effects. Sideboard cards are given to the player as rare rewards independently from regular cards and do not effect the dungeon in any way. These function similarly to Relics in Slay the Spire. Unlike the player's deck, the sideboard has a maximum capacity, but this can be upgraded as a part of the meta-progression system.
 
-### The Dungeon
+### Exploring the Dungeon
 
 The dungeon consists of several (probably three or four) floors, each with its own boss, several special rooms (i.e., treasure rooms, shops, etc.), and a procedurally-generated maze of rooms connecting them together (think Binding of Isaac). Each normal room generates upon entry, with things like the hazards within them and the number/types of enemies within them being determined based on the cards in the player's deck. 
 
@@ -94,12 +100,19 @@ Each floor's boss is determined when the floor is generated and is shown to the 
 
 ## Card Properties
 
-## Dungeon Properties
+*Note: Eventually, this section will become a breakdown of all the different types of cards in the game. For the time being though, we will just list out some general ideas for card types.*
+
+Each card has a name, a description, an easily identifiable icon, and an ability attached to it. Abilities can be things like "shoot a fireball projectile at an enemy", "dash forwards", or "heal 5 HP", but could also be negative effects like "lose 1 HP", or "slow yourself for 3 seconds". 
+
+Cards with offensive abilities (i.e., attacks) are typically tied dungeon effects like new enemy types appearing. Cards with defensive abilities (i.e., dodging) are typically tied to dungeon effects like new hazards appearing. Cards with support abilities (i.e. buffs or healing) are typically tied to dungeon effects that augment generation variables (like size of floors or number of enemies per room). Cards with negative effects generally have effects on the dungeon that benefit the player, while cards with positive or neutral effects generally raise the difficulty of the dungeon or add more variety to it.
 
 ## Enemy AI
 
+[TO DO]
+
 ## Controls
 
+[TO DO]
 
 # Interface
 
