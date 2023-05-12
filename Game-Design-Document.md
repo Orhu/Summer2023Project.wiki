@@ -2,30 +2,29 @@
 
 # Table of Contents
 
-* [Game Concept]
-  * [Introduction]
-  * [Design Pillars]
-  * [Key Features]
-* [Game Mechanics]
-  * [Core Gameplay]
-  * [Game Loops]
-  * [Gameplay Elements]
-  * [Card Properties]
-  * [Enemy AI]
-  * [Controls]
-* [Interface]
-  * [HUD]
-* [Visuals]
-  * [Overall Goals]
-  * [Art Assets]
-* [Audio]
-  * [Overall Goals]
-  * [Audio Assets]
-* [Story]
-* [Level Design]
+* [Game Concept](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#game-concept)
+  * [Introduction](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#introduction)
+  * [Design Pillars](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#design-pillars)
+  * [Key Features](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#key-features)
+* [Game Mechanics](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#game-mechanics)
+  * [Core Gameplay](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#core-gameplay)
+  * [Game Loops](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#game-loops)
+  * [Gameplay Elements](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#gameplay-elements)
+  * [Card Properties](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#card-properties)
+  * [Enemy AI](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#enemy-ai)
+  * [Controls](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#controls)
+* [Interface](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#interface)
+  * [HUD](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#hud)
+* [Visuals](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#visuals)
+  * [Overall Goals](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#overall-goals)
+  * [Art Assets](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#art-assets)
+* [Audio](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#audio)
+  * [Overall Goals](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#overall-goals-1)
+  * [Audio Assets](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#audio-assets)
+* [Story](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#story)
+* [Level Design](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document#level-design)
 
 ***
-
 
 # Game Concept
 
@@ -67,6 +66,7 @@ The dungeon is a multi-floor labyrinth of rooms full of cards, enemies, hazards,
 
 Across runs, the player will unlock new things that they'll be able to use in future playthroughs. These unlockables will alter the way players interact with the game, giving them new ways to play and allowing them to build stronger decks in each run.
 
+***
 
 # Game Mechanics
 
@@ -141,10 +141,13 @@ Cards with offensive abilities (i.e., attacks) are typically tied dungeon effect
 
 [TO DO]
 
+***
+
 # Interface
 
 ## HUD
 
+***
 
 # Visuals
 
@@ -152,6 +155,7 @@ Cards with offensive abilities (i.e., attacks) are typically tied dungeon effect
 
 ## Art Assets
 
+***
 
 # Audio
 
@@ -159,10 +163,12 @@ Cards with offensive abilities (i.e., attacks) are typically tied dungeon effect
 
 ## Audio Assets
 
+***
 
 # Story
 
+***
 
 # Level Design
 
-
+***
