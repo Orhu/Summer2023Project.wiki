@@ -45,13 +45,23 @@ Across runs, the player will unlock new things that they'll be able to use in fu
 
 ## Core Gameplay
 
-## Game Loop
+The core gameplay of this game will involve players exploring a procedurally generated dungeon, fighting enemies, and gathering cards to build a deck and augment the dungeon in ways that benefit them strategically. Additionally, players will be able to unlock new cards across multiple runs, providing a means of progression across multiple runs of the game.
+
+Deck Building in the game will take a unique approach to the mechanic. Each card you get will not only have consequences on your deck, but also on the dungeon you're exploring, as the cards in your deck change how the rooms of the dungeon generate. Players will aim to collect cards that not only suit their deck, but have effects on the dungeon that benefit their current circumstances. The game relies on this relationship between building an effective deck and managing the challenges you are going to face as you move forward. A good card may come with a steep cost, one which may prove too difficult to handle if the player hasn't built their deck in a way that equips them to face it.
+
+The game's combat plays similarly to a MOBA game, with the player having several ability slots representing the cards in their hand which they can play to activate the card's ability, and being able to move around to dodge enemy attacks. As an alternative to a mana system, after playing a card, the slot it was in will be locked for a short time based on the played card's cooldown time. Players can also play multiple cards at once, creating synergies that can be significantly stronger than playing cards one at a time.
+
+Combat hinges on the player's ability to react quickly, both to the cards in their hand to attack effectively and the enemies they are fighting in order to not die. The player will not have time to read cards while dodging between enemies, so cards must be simple enough to understand with a single use and have an easily distinguishable icon that communicates what it will do at a quick glance. Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing.
+
+Exploration, like combat, is affected by the cards in the player's deck. The player will have to build their deck not only to be powerful in combat, but also in a way that keeps the difficulty of the dungeon manageable. As each room's contents are generated when the player enters, the cards they choose have an immediate impact on the challenges they'll be facing.
+
+## Game Loops
 
 Room Clearing Game Loop
 Explore Rooms -> Fight Enemies -> Get Rewards -> Repeat
 
 Single Run Game Loop
-Clear Rooms until the player reaches the floor boss -> Fight Boss -> Get Rewards -> Go to Next Floor -> Repeat until final floor is cleared
+Clear Rooms until the player reaches the floor boss -> Fight Floor Boss -> Get Rewards/Edit Deck -> Go to Next Floor -> Repeat until final floor is cleared
 
 Outer Loop
 Complete runs -> Unlock new cards/abilities -> Get stronger -> Repeat
@@ -60,9 +70,31 @@ Complete runs -> Unlock new cards/abilities -> Get stronger -> Repeat
 
 ## Gameplay Elements
 
+### The Deck
+
+The player builds a deck throughout each playthrough. They begin with a "starter deck" which has a number of basic cards that give basic definitions for the dungeon and give them a fair foundation to build off of as they gain new cards throughout the run. 
+
+### The Sideboard
+
+The player also has a sideboard which contains cards that have permanent effects. Sideboard cards are given to the player as rare rewards independently from regular cards and do not effect the dungeon in any way. These function similarly to Relics in Slay the Spire. Unlike the player's deck, the sideboard has a maximum capacity, but this can be upgraded as a part of the meta-progression system.
+
+### The Dungeon
+
+The dungeon consists of several (probably three or four) floors, each with its own boss, several special rooms (i.e., treasure rooms, shops, etc.), and a procedurally-generated maze of rooms connecting them together (think Binding of Isaac). Each normal room generates upon entry, with things like the hazards within them and the number/types of enemies within them being determined based on the cards in the player's deck. 
+
+Upon clearing a room, the player will be rewarded with gold and potentially a selection of cards they may choose one card from to add to their deck. At the end of each floor, the player will fight its boss, gain a sideboard card and a rare card for their deck, and then have an opportunity to adjust the cards in their deck, removing cards in exchange for gold and reverting their effects on the dungeon.
+
+### Gaining Cards
+
+Whenever the player gains a new card, they will be able to choose from a selection of three cards (potentially more or less based on the effects of their cards) to add to their deck. Each card will list what it does as well as a vague description of the effect taking it will have on the dungeon that will give the player some idea of what will happen as a result of them taking the card (i.e., "Skeletons appear in the dungeon", "The dungeon grows larger", "Treasure appears in the dungeon depths", etc.; basically, enough to get an idea of what it does but not enough to know precisely what it does without prior knowledge). Those dungeon effects will remain in play until the card is removed from the player's deck.
+
+### Bosses
+
+Each floor's boss is determined when the floor is generated and is shown to the player when they enter each floor. A floor's boss should help guide the player's approach to building their deck throughout the floor, but can be faced with any deck to varying degrees of success, preventing the player from having to build their deck specifically to face the floor boss. As players become more familiar with the game, they will learn how to best approach each boss.
+
 ## Card Properties
 
-## Dungeon Properites
+## Dungeon Properties
 
 ## Enemy AI
 
