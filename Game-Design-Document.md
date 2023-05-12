@@ -53,8 +53,10 @@ Explore Rooms -> Fight Enemies -> Get Rewards -> Repeat
 Single Run Game Loop
 Clear Rooms until the player reaches the floor boss -> Fight Boss -> Get Rewards -> Go to Next Floor -> Repeat until final floor is cleared
 
-Outer
+Outer Loop
 Complete runs -> Unlock new cards/abilities -> Get stronger -> Repeat
+
+(Will need to format this better later)
 
 ## Gameplay Elements
 
