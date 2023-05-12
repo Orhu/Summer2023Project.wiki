@@ -1,5 +1,32 @@
 ***WORK IN PROGRESS***
 
+# Table of Contents
+
+* [Game Concept]
+  * [Introduction]
+  * [Design Pillars]
+  * [Key Features]
+* [Game Mechanics]
+  * [Core Gameplay]
+  * [Game Loops]
+  * [Gameplay Elements]
+  * [Card Properties]
+  * [Enemy AI]
+  * [Controls]
+* [Interface]
+  * [HUD]
+* [Visuals]
+  * [Overall Goals]
+  * [Art Assets]
+* [Audio]
+  * [Overall Goals]
+  * [Audio Assets]
+* [Story]
+* [Level Design]
+
+***
+
+
 # Game Concept
 
 ## Introduction
