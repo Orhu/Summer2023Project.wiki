@@ -23,7 +23,7 @@ Stuns: Applies the stunned status effect on target\*.
 
 # Chording
 
-Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards cannot be chorded.
+Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards cannot be chorded and will be played immediately when their spot is selected.
 
 Cards can be chorded in 2 ways:
 * **Duplicate Cards**: When multiple of the same card are chorded together, certain values of the card's ability are multiplied by the number of cards played. For example, chording 2 slashes will result in a 2x damage slash with a 240 degree attack arc. Some cards have different duplicate chording behaviors than others, so look for notes on how those work or ask if there aren't any (because there should be). 
@@ -44,6 +44,8 @@ This list is organized by card color.
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 * Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
+* Strengthen Blow — Singleton 1. Augment 1, Red. Your next attack deals double damage.
+  * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
 
 ## Blue
 
@@ -54,8 +56,6 @@ This list is organized by card color.
 
 ## Green
 
-* Strengthen Blow — Singleton 1. Augment 1, Red. Your next attack deals double damage.
-  * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
 * Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
 
