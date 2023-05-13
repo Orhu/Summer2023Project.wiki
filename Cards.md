@@ -54,6 +54,7 @@ This list is organized by card color.
   * Chording Effect: + stuns
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
 * Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
+  * Chording Effect: + double damage
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
 
 ## Blue
