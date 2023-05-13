@@ -1,6 +1,6 @@
 This page houses general information on cards, including a working list of cards that have been designed, a breakdown of card rules, and a list of card keywords.
 
-[Card Numbers Spreadsheet](https://docs.google.com/spreadsheets/d/1LdfFcHdX4XwGDJ0AVbi1oo7ZTBRwZySdYZ8WrfxC_w0/edit?usp=sharing): Please do not edit this spreadsheet without checking first.
+[Card Numbers Spreadsheet](https://docs.google.com/spreadsheets/d/1LdfFcHdX4XwGDJ0AVbi1oo7ZTBRwZySdYZ8WrfxC_w0/edit?usp=sharing): Please do not edit this spreadsheet without checking in first.
 
 # Card Types
 
@@ -21,6 +21,15 @@ Stuns: Applies the stunned status effect on target\*.
 
 \* Target meaning anything that is affected by this card.
 
+# Chording
+
+Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards cannot be chorded.
+
+Cards can be chorded in 3 ways:
+* **Duplicate Cards**: When multiple of the same card are chorded together, certain values of the card's ability are multiplied by the number of cards played. For example, chording 2 slashes will result in a 2x damage slash with a 240 degree attack arc. Some cards have different duplicate chording behaviors than others, so look for notes on how those work or ask if there aren't any (because there should be). 
+* **Different Cards**: When different cards are chorded together, the first card in the chord forms a root of the chord (which defines the resulting behavior) and all other cards apply their Chording Effect (outlined in the Card Numbers Spreadsheet).
+
+
 # Player Card List
 
 This list is organized by card color.
@@ -32,14 +41,14 @@ This list is organized by card color.
 ## Red
 
 * Slash — Basic melee attack, deals 1x damage.
-  * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown.
+  * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 * Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
-  * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown.
+  * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
 
 ## Blue
 
-* Shield — Focus. Prevent all incoming damage while the button is held down (up to 3 seconds).
-  * Detailed Description: Blocks all incoming attacks so long as the player holds down the button, up to 3 seconds. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. Cooldown is 1.5 times the amount of time the button is held for, rounded up to the second.
+* Shield — Focus. Prevent all incoming damage for 1 second.
+  * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
 * Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
   * Detailed Description: Blocks damage from the next incoming attack that lands within 2 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
 
