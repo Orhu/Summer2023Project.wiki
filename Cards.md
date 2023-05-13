@@ -59,7 +59,7 @@ This list is organized by card color.
 * Shield — Focus. Prevent all incoming damage for 1 second.
   * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
 * Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
-  * Detailed Description: Blocks damage from the next incoming attack that lands within 2 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
+  * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
 
 ## Green
 
