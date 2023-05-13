@@ -23,7 +23,7 @@ Stuns: Applies the stunned status effect on target\*.
 
 # Player Card List
 
-This list is organized by card color (see [Card Types](https://github.com/Orhu/Summer2023Project/wiki/Cards#card-types) for more info).
+This list is organized by card color.
 
 ## Gray
 
