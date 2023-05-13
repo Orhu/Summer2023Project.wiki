@@ -25,7 +25,7 @@ Stuns: Applies the stunned status effect on target\*.
 
 Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards cannot be chorded.
 
-Cards can be chorded in 3 ways:
+Cards can be chorded in 2 ways:
 * **Duplicate Cards**: When multiple of the same card are chorded together, certain values of the card's ability are multiplied by the number of cards played. For example, chording 2 slashes will result in a 2x damage slash with a 240 degree attack arc. Some cards have different duplicate chording behaviors than others, so look for notes on how those work or ask if there aren't any (because there should be). 
 * **Different Cards**: When different cards are chorded together, the first card in the chord forms a root of the chord (which defines the resulting behavior) and all other cards apply their Chording Effect (outlined in the Card Numbers Spreadsheet).
 
