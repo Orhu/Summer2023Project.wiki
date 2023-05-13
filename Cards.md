@@ -7,16 +7,23 @@ This page houses general information on cards, including a working list of cards
 Each card type is represented by a different color. With the exception of gray cards, cards may only be chorded with other cards of their type.
 
 Gray: General cards that do not have a specified type. (Basic)
+
 Red: Cards that deal damage to enemies. (Offense)
+
 Blue: Cards that help the player avoid taking damage. (Defense)
+
 Green: Cards that apply buffs/debuffs. (Support)
 
 # Card Keywords 
 
 Augment n [card type]: Applies the listed effect to the next n cards played if they are of the given type.
+
 [multiplier]x damage: Deals damage equal to the multiplier times the player's attack stat.
+
 Focus: Playing a card while this one is active will interrupt it.
+
 Singleton n: Playing this card locks all card slots for n seconds.
+
 Stuns: Applies the stunned status effect on target\*.
 
 \* Target meaning anything that is affected by this card.
