@@ -26,7 +26,7 @@ Singleton n: Playing this card locks all card slots for n seconds.
 
 Stuns: Applies the stunned status effect on target\*.
 
-\* Target meaning anything that is affected by this card.
+\* *Target meaning anything that is affected by this card.*
 
 # Chording
 
