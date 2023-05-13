@@ -48,8 +48,10 @@ This list is organized by card color.
 ## Red
 
 * Slash — Basic melee attack, deals 1x damage.
+  * Chording Effect: + 1x damage
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 * Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
+  * Chording Effect: + stuns
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
 * Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
@@ -57,8 +59,10 @@ This list is organized by card color.
 ## Blue
 
 * Shield — Focus. Prevent all incoming damage for 1 second.
+  * Chording Effect: + Nullify attacks for 0.5s
   * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
 * Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
+  * Chording Effect: + Parry next incoming attack within 0.25s
   * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
 
 ## Green
