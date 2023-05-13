@@ -17,10 +17,10 @@
 
 ### Player
 
-- Slash: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies), 2s Cooldown.
-- Shield Bash: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s coolsown.
+- Slash: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies), 2s cooldown.
+- Shield Bash: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown.
 - Shield: Blocks all incoming attacks so long as the player holds down the button, up to 3 seconds. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. Cooldown is 1.5 times the amount of time the button is held for, rounded up to the second.
-- Parry: Blocks damage from the next incoming attack that lands within 2 seconds and immediately damages whatever enemy attacked for 1.5x damage.
+- Parry: Blocks damage from the next incoming attack that lands within 2 seconds and immediately damages whatever enemy attacked for 1.5x damage. 4s cooldown.
 
 ### Dungeon
 
