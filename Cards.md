@@ -51,7 +51,7 @@ This list is organized by card color.
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 * Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
-* Strengthen Blow — Singleton 1. Augment 1, Red.
+* Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
 
 ## Blue
