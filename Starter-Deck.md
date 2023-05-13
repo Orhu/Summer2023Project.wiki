@@ -26,5 +26,5 @@
 
 - Skeleton: Adds one ticket for a basic skeleton enemy (basic melee attacks only) into the enemy selection list (note: this assumes we are using a ticket-based method for weighted random selection of enemies to fill rooms)
 - Slime: Adds one ticket for a medium slime enemy. Slimes divide when defeated into two slimes of the next lowest size and only die when they are the smallest size. (large -> medium -> small)
-- Rocks: An obstacle that cannot be moved through. Can be destroyed by anything explosive. (note: when selecting obstacles for a room, use template room layouts that assume
+- Rocks: An obstacle that cannot be moved through. Can be destroyed by anything explosive. (note: when selecting obstacles for a room, select template room layouts that only use obstacles present in the dungeon cards.)
 - Spikes: An obstacle that damages the player when stepped on. Deals half a heart of damage.
