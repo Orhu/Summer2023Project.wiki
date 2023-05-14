@@ -127,7 +127,7 @@ Each floor's boss is determined when the floor is generated and is shown to the 
 
 ## Card Properties
 
-Main Article: [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
+*Main Article: [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)*
 
 *Note: Eventually, this section will become a breakdown of all the different types of cards in the game. For the time being though, we will just list out some general ideas for card types.*
 
