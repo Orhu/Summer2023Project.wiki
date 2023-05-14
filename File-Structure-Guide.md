@@ -1,4 +1,4 @@
-The following guide outlines a few structural guidelines for the Assets folder of the repository. Note that all other folders will not be interacted with.
+The following guide outlines a few structural guidelines for the Assets folder of the repository as well as instructions on how to import audio and art files (with some in-depth information included just in case). Note that all other folders will not be interacted with.
 
 ## General Guidelines
 
