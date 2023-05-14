@@ -127,6 +127,8 @@ Each floor's boss is determined when the floor is generated and is shown to the 
 
 ## Card Properties
 
+Main Article: [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
+
 *Note: Eventually, this section will become a breakdown of all the different types of cards in the game. For the time being though, we will just list out some general ideas for card types.*
 
 Each card has a name, a description, an easily identifiable icon, and an ability attached to it. Abilities can be things like "shoot a fireball projectile at an enemy", "dash forwards", or "heal 5 HP", but could also be negative effects like "lose 1 HP", or "slow yourself for 3 seconds". 
