@@ -131,6 +131,12 @@ Each floor's boss is determined when the floor is generated and is shown to the 
 
 Each card has a name, a description, an easily identifiable icon, and an ability attached to it. Abilities can be things like "shoot a fireball projectile at an enemy", "dash forwards", or "heal 5 HP", but could also be negative effects like "lose 1 HP", or "slow yourself for 3 seconds". 
 
+Cards also come in several different colors (currently 4): Gray, Red, Blue, Green. With the exception of Gray cards, cards may only be chorded with cards of the same color. Green cards cannot be chorded at all.
+
+Gray cards (colorless cards) provide general effects that are generally unhelpful on their own and lend themselves more towards being chorded into other cards. Red cards are offensive and are used to damage enemies or apply status effects, or generally to interact with enemies or obstacles in some way (attacks, status inflicting abilities, etc.). Blue cards are defensive or skill cards and do not directly deal damage, typically interacting with the player in some way (blocking, movement abilities, healing, card draw, etc.). Green cards are support cards and buffs/debuffs.
+
+There are also dungeon cards, which are all tied to cards in the player's deck, that alter the dungeon. These cards are used to determine what enemies can be spawned, what kinds of obstacles can appear in rooms, and various other aspects of the dungeon's generation (number of treasure rooms per floor, for example).
+
 Cards with offensive abilities (i.e., attacks) are typically tied dungeon effects like new enemy types appearing. Cards with defensive abilities (i.e., dodging) are typically tied to dungeon effects like new hazards appearing. Cards with support abilities (i.e. buffs or healing) are typically tied to dungeon effects that augment generation variables (like size of floors or number of enemies per room). Cards with negative effects generally have effects on the dungeon that benefit the player, while cards with positive or neutral effects generally raise the difficulty of the dungeon or add more variety to it.
 
 ## Enemy AI
