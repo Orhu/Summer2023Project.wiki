@@ -16,7 +16,7 @@
 
 [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards) is a list of all cards that have been designed.
 
-[Room Templates](https://github.com/Orhu/Summer2023Project/wiki/Room-Templates) is a gallery of room templates.
+[Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms) is a gallery of room templates.
 
 ### Programming
 
