@@ -14,9 +14,15 @@
 
 [Design Hub](https://github.com/Orhu/Summer2023Project/wiki/Design-Hub) is the hub for the design team's pages.
 
-[Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards) is a list of all cards that have been designed.
+[Dungeon](https://github.com/Orhu/Summer2023Project/wiki/Dungeon) is a brief overview of the dungeon.
 
-[Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms) is a gallery of room templates.
+[Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards) is a guide on card mechanics and a list of all cards that have been designed.
+
+[Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms) is a guide on room mechanics and a gallery of room templates.
+
+[Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) is a guide on enemies, their mechanics, and a list of enemies (each with their own page).
+
+[Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles) is a guide on obstacles, their mechanics, and a brief description of each obstacle type.
 
 ### Programming
 
