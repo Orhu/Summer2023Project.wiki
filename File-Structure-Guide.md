@@ -27,6 +27,7 @@ The assets folder should be structured as follows:
     * Textures — Texture files (may not appear in this project)
     * Tilesets — Tileset sprites, tileset, and tile files
   * Prefabs — All prefab files (organize by purpose)
+    * Scriptable Objects — Scriptable object files (what we are using for cards)
   * Resources — Misc. Resources and anything that is used in a `Resources.Load` call
   * Scenes — Unity Scene files
   * Scripts — All code/scripts.
