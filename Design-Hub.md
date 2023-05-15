@@ -1,1 +1,7 @@
-[Placeholder]
+Design Articles:
+
+* [Game Design Doc](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document)
+* [General Design Info](https://github.com/Orhu/Summer2023Project/wiki/General-Design-Info)
+* [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
+  * [Starter Deck](https://github.com/Orhu/Summer2023Project/wiki/Starter-Deck)
+* [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
