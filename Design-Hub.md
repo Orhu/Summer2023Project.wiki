@@ -6,4 +6,4 @@ Design Articles:
   * [Starter Deck](https://github.com/Orhu/Summer2023Project/wiki/Starter-Deck)
 * [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
 * [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies)
-* [Obstacles]()
+* [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)
