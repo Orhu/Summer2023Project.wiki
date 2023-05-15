@@ -17,3 +17,5 @@
 * [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies)
 * [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)
 * [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
+
+--------------
