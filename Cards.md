@@ -2,7 +2,9 @@ This page houses general information on cards, including a working list of cards
 
 [Card Numbers Spreadsheet](https://docs.google.com/spreadsheets/d/1LdfFcHdX4XwGDJ0AVbi1oo7ZTBRwZySdYZ8WrfxC_w0/edit?usp=sharing) (Please do not edit this spreadsheet without checking in first.)
 
-# Card Types
+# Mechanics
+
+## Card Types
 
 Each card type is represented by a different color. With the exception of gray cards, cards may only be chorded with other cards of their type.
 
@@ -14,7 +16,7 @@ Blue: Cards that help the player avoid taking damage. (Defense)
 
 Green: Cards that apply buffs/debuffs. (Support)
 
-# Card Keywords 
+## Card Keywords 
 
 Augment n [card type]: Applies the listed effect to the next n cards played if they are of the given type.
 
@@ -28,7 +30,7 @@ Stuns: Applies the stunned status effect on target\*.
 
 \* *Target meaning anything that is affected by this card.*
 
-# Chording
+## Chording
 
 Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards cannot be chorded and will be played immediately when their spot is selected.
 
