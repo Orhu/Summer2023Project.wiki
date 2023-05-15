@@ -22,7 +22,7 @@ Skeletons always know the player's position, even if they cannot see the player.
 |-----------|---------|--------------|
 | 1x damage | 0 tiles | 2s           |
 
-If the player touches the skeleton (via walking into them), deal damage. After making contact with the player, the skeleton will pause (maybe it's arm falls off or something) and will stop moving for (*Exhaust Time*), allowing the player to move away.
+If the skeleton touches the player (via walking into them/being walked into), deal damage. After making contact with the player, the skeleton will pause (maybe it's arm falls off or something) and will stop moving for (*Exhaust Time*), allowing the player to move away.
 
 ## Special
 
