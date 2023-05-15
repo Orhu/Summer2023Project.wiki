@@ -16,17 +16,17 @@ Skeletons always know the player's position, even if they cannot see the player.
 
 ## Attacks
 
-### Strike
+### On Touch
 
-| Damage    | Range  | Attack Arc | Cooldown |
-|-----------|--------|------------|----------|
-| 1x damage | 1 tile | 120°       | 3s       |
+| Damage    | Range   | Exhaust Time |
+|-----------|---------|--------------|
+| 1x damage | 0 tiles | 2s           |
 
-When within range and there are no obstacles between the skeleton and the player, the skeleton will exec
+If the player touches the skeleton (via walking into them), deal damage. After making contact with the player, the skeleton will pause (maybe it's arm falls off or something) and will stop moving for (*Exhaust Time*), allowing the player to move away.
 
 ## Special
 
-The skeleton has no special behaviors
+The skeleton has no special behaviors.
 
 ## Graphical representation of AI behavior
 
