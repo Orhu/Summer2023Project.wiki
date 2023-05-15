@@ -4,6 +4,8 @@
 
 Enemies are AI-controlled entities that the player aims to kill in order to clear the dungeon's various rooms. Enemies each have their own behaviors and stats. Enemies come in two classes: basic enemies and bosses. Basic enemies spawn in rooms and aren't very difficult to defeat, while bosses are major enemies that guard the end of each floor (as well as some other places) and are a much larger challenge than other enemies. When they are killed, enemies can drop pickups like gold or healing items, but are not guaranteed to do so.
 
+Enemies also have base stats. These stats are damage (measured in HP lost on hit, multiplied by some value for different attacks), health (measured in HP), defense (measured as a modifier applied to incoming damage), speed (measured in tiles/second), and value (see [Generation]()).
+
 ## Behaviors
 
 Each enemy has three basic AI behaviors: a movement behavior which defines how they move around rooms, an attack behavior, which defines how they attack the player, and sometimes may have a special behavior that defines certain special behaviors of the enemy (i.e. a slime dividing into two smaller slimes on death). These are outlined for each enemy in greater detail in their article.
