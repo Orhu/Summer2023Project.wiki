@@ -9,6 +9,7 @@
 
 **Core Documents**
 * [GDD](https://github.com/Orhu/Summer2023Project/wiki/Game-Design-Document)
+* [Mood Board](https://github.com/Orhu/Summer2023Project/wiki/Mood-Board)
 
 **Core Pages**
 * [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
