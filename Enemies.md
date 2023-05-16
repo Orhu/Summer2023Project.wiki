@@ -28,7 +28,7 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 
 ## Basic Enemies
 
-* [Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Skeleton-(Enemy))
+* [Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Skeleton)
 * [Slime](https://github.com/Orhu/Summer2023Project/wiki/Slime-(Enemy))
 
 ## Bosses
