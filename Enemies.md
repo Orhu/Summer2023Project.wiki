@@ -38,4 +38,9 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 
 ## Bosses
 
-[None Yet]
+Tentative Ideas
+
+* Token Master (spawns minions, themed after token cards (like in MTG))
+* [Some Idea for the Second Floor Boss]
+* The Tarot Reader (Themed after tarot cards)
+* The Dungeon Master (Final Boss)
