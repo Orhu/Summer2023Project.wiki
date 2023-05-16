@@ -69,15 +69,15 @@ This list is organized by card color.
 
 * \*Icicle — Fire 8 spikes of ice forward, each spike deals 0.25x damage and slows.
   * Chording Effect: + slows
-  * Detailed Description: Fires 8 ice spikes in a 120° shotgun spread forward. Each spike can hit 1 enemy and will deal 0.25x damage and inflict one stack of the slow effect, which slows enemy movement by 25% and lasts for 3s (stacks boost slowdown percentage and resets effect time to 3s). 4s cooldown.
+  * Detailed Description: Fires 8 ice spikes in a 120° shotgun spread forward. Each spike can hit 1 enemy and will deal 0.25x damage and inflict one stack of the slow effect, which slows enemy movement by 25% and lasts for 3s (stacks boost slowdown percentage and resets effect time to 3s). Range of 3 tiles. 4s cooldown.
 
 * \*Lightning — Create a bolt of lightning that hits the nearest enemy. Deals 1x damage.
   * Chording Effect: + 0.2s of attack homing (attacks home for 0.2 seconds then continue on a normal trajectory).
   * Detailed Description: Shoots a bolt of lightning that automatically hits the nearest enemy within range (4 tiles). If not in range, or the only valid enemy is behind an obstacle, the attack will hit the obstacle instead. 3s cooldown.
 
-* \*Hex — Singleton 1. Grab an enemy in front of you and sap their life. Deals 1x damage, heals 1 HP on hit.
+* \*Hex — Singleton 1. Enemy in front of you becomes stuck for the duration of the attack. Deals 1x damage, heals 1 HP on hit.
   * Chording Effect: + heals 1hp on hit
-  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy freeze in place and the player becomes invincible for a brief animation. The player heals for 1hp if the attack hits. 4s cooldown.
+  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy become stuck and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
 
 * \*Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stuck.
   * Chording Effect: + stuck
@@ -115,20 +115,20 @@ This list is organized by card color.
 * Slime — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a medium slime enemy. Slimes divide when defeated into two slimes of the next lowest size and only die when they are the smallest size. (large -> medium -> small)
 
-* Fire Imp — An enemy appears in the dungeon.
-  * Detailed Description:
+* \*Fire Imp — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a fire imp enemy into the enemy selection list. Fire Imps shoot fireballs at the player.
 
-* Seal — An enemy appears in the dungeon.
-  * Detailed Description:
+* \*Seal — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a seal enemy into the enemy selection list. Seals slide around the room leaving a trail of ice behind. They will not move specifically to hit the player.
 
-* Bat — An enemy appears in the dungeon.
-  * Detailed Description:
+* \*Bat — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a bat swarm enemy into the enemy selection list. Bat swarms are a group of 6 bats. Bats will try to swarm the player and can fly over obstacles.
 
-* Sorcerer — An enemy appears in the dungeon.
-  * Detailed Description:
+* \*Sorcerer — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a sorcerer enemy into the enemy selection list. Sorcerers teleport every few seconds and occasionally will try to attack the player. They use an attack that is the same as the hex card.
 
-* Mole — An enemy appears in the dungeon.
-  * Detailed Description: 
+* \*Mole — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
 ## Obstacles
 
