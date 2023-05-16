@@ -52,9 +52,31 @@ This list is organized by card color.
 * Slash — Basic melee attack, deals 1x damage.
   * Chording Effect: + 1x damage
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
+
 * Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
   * Chording Effect: + stuns
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
+
+* Fireball — Summon a fireball that deals 1x damage and ignites.
+  * Chording Effect: + ignites
+  * Detailed Description: Fires a circular projectile forward that can hit one enemy. Deals 1 damage and inflicts the ignites status effect which burns enemies for 0.25 damage every 0.5 seconds for 2 seconds (+2 seconds for each stack). 3s cooldown.
+
+* Icicle — Fire 8 spikes of ice forward, each spike deals 0.25x damage and slows.
+  * Chording Effect: + slows
+  * Detailed Description: Fires 8 ice spikes in a 120° shotgun spread forward. Each spike can hit 1 enemy and will deal 0.25x damage and inflict one stack of the slow effect, which slows enemy movement by 25% and lasts for 3s (stacks boost slowdown percentage and resets effect time to 3s). 4s cooldown.
+
+* Lightning — Create a bolt of lightning that hits the nearest enemy. Deals 1x damage.
+  * Chording Effect: + 0.2s of attack homing (attacks home for 0.2 seconds then continue on a normal trajectory).
+  * Detailed Description: Shoots a bolt of lightning that automatically hits the nearest enemy within range (4 tiles). If not in range, or the only valid enemy is behind an obstacle, the attack will hit the obstacle instead. 3s cooldown.
+
+* Hex — Singleton 1. Grab an enemy in front of you and sap their life. Deals 1x damage, heals 1 HP on hit.
+  * Chording Effect: + heals 1hp on hit
+  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy freeze in place and the player becomes invincible for a brief animation. The player heals for 1hp if the attack hits. 4s cooldown.
+
+* Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stuck.
+  * Chording Effect: + stuck
+  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive become stuck in the floor for 3s. 7s cooldown.
+
 * Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
@@ -64,6 +86,7 @@ This list is organized by card color.
 * Shield — Focus. Prevent all incoming damage for 1 second.
   * Chording Effect: + Nullify attacks for 0.5s
   * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
+
 * Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
   * Chording Effect: + Parry next incoming attack within 0.25s
   * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
@@ -72,6 +95,7 @@ This list is organized by card color.
 
 * Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
+
 * Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
 
@@ -81,13 +105,30 @@ This list is organized by card color.
 
 * Skeleton — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a basic skeleton enemy (basic melee attacks only) into the enemy selection list.
+
 * Slime — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a medium slime enemy. Slimes divide when defeated into two slimes of the next lowest size and only die when they are the smallest size. (large -> medium -> small)
+
+* Fire Imp — An enemy appears in the dungeon.
+  * Detailed Description:
+
+* Seal — An enemy appears in the dungeon.
+  * Detailed Description:
+
+* Bat — An enemy appears in the dungeon.
+  * Detailed Description:
+
+* Sorcerer — An enemy appears in the dungeon.
+  * Detailed Description:
+
+* Mole — An enemy appears in the dungeon.
+  * Detailed Description: 
 
 ## Obstacles
 
 * Rocks — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that cannot be moved through. Can be destroyed by anything explosive.
+
 * Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
@@ -98,6 +139,7 @@ This list is organized by card color.
 
 * Combat Training — Basic enemies have a +15% chance of having the "Trained" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Trained" status effect, doubling all their damage.
+
 * Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
 
