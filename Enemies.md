@@ -42,5 +42,6 @@ Tentative Ideas
 
 * Token Master (spawns minions, themed after token cards (like in MTG))
 * Casino/Playing Card Themed Boss
+* Chess Boss
 * The Tarot Reader (Themed after tarot cards)
 * The Dungeon Master (Final Boss)
