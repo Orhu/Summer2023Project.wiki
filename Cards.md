@@ -91,9 +91,17 @@ This list is organized by card color.
 * Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
+## Rooms
+* None yet.
+
 ## Dungeon Augments
 
 * Combat Training — The monsters grow stronger.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Trained" status effect, doubling all their damage.
 * Monster Armor — The monsters grow stronger.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
+
+## Misc.
+
+* Temple of the Lotus — Add four random Dungeon Cards to the Dungeon Deck.
+  * Detailed Description: Adds four random dungeon cards of any type to the dungeon deck. These cards are all removed if Origami Lotus is removed from the player's deck. The cards added are determined when the card is picked up and do not change.
