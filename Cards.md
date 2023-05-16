@@ -24,7 +24,13 @@ Augment n [card type]: Applies the listed effect to the next n cards played if t
 
 Focus: Playing a card while this one is active will interrupt it.
 
+Ignites: Applies the ignite status effect.
+
 Singleton n: Playing this card locks all card slots for n seconds.
+
+Slows: Applies the slow status effect.
+
+Stuck: Applies the stuck status effect.
 
 Stuns: Applies the stunned status effect on target\*.
 
