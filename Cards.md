@@ -72,6 +72,8 @@ This list is organized by card color.
 
 * Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
+* Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
+  * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
 
 # Dungeon Card List
 
