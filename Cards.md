@@ -96,9 +96,9 @@ This list is organized by card color.
 
 ## Dungeon Augments
 
-* Combat Training — The monsters grow stronger.
+* Combat Training — Basic enemies have a +15% chance of having the "Trained" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Trained" status effect, doubling all their damage.
-* Monster Armor — The monsters grow stronger.
+* Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
 
 ## Misc.
