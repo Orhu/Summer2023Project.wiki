@@ -28,8 +28,13 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 
 ## Basic Enemies
 
+* [Bat]()
+* [Fire Imp]()
+* [Mole]()
+* [Seal]()
 * [Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Skeleton)
-* [Slime](https://github.com/Orhu/Summer2023Project/wiki/Slime-(Enemy))
+* [Slime](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Slime)
+* [Sorcerer]()
 
 ## Bosses
 
