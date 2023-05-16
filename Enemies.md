@@ -41,7 +41,12 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 Tentative Ideas
 
 * Token Master (spawns minions, themed after token cards (like in MTG))
+* The Tarot Reader (Themed after tarot cards)
+
 * Casino/Playing Card Themed Boss
 * Chess Boss
-* The Tarot Reader (Themed after tarot cards)
+* Werewolf themed boss
+* Sorry, Uno, Guess Who, Monopoly (chance/property cards)
+* Pictionary (they draw the card pictures and you have to use the corresponding card before they finish to counter their attack)
+
 * The Dungeon Master (Final Boss)
