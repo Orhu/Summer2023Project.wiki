@@ -105,7 +105,7 @@ This list is organized by card color.
 * \*Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
 
-\* *Need to add parameters to [Actions](https://github.com/Orhu/Summer2023Project/wiki/Actions), [Action Modifiers](https://github.com/Orhu/Summer2023Project/wiki/Action-Modifiers), and/or [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)*
+\* *Need to add parameters to spreadsheet, [Actions](https://github.com/Orhu/Summer2023Project/wiki/Actions), [Action Modifiers](https://github.com/Orhu/Summer2023Project/wiki/Action-Modifiers), and/or [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)*
 
 # Dungeon Card List
 
@@ -132,17 +132,17 @@ This list is organized by card color.
 * \*Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
-\* *Need to add to [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
+\* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
 
 ## Obstacles
 
-* \*Rocks — New obstacles appear in the dungeon.
+* Rocks — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that cannot be moved through. Can be destroyed by anything explosive.
 
-* \*Spikes — New obstacles appear in the dungeon.
+* Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
-\* *Need to add to [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)*
+\* *Need to add to spreadsheet and/or [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)*
 
 ## Rooms
 * None yet.
@@ -157,9 +157,11 @@ This list is organized by card color.
 * \*Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
 
-\* *Need to add to [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
+\* *Need to add to spreadsheet and/or [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
 
 ## Misc.
 
 * Temple of the Lotus — Add four random Dungeon Cards to the Dungeon Deck.
   * Detailed Description: Adds four random dungeon cards of any type to the dungeon deck. These cards are all removed if Origami Lotus is removed from the player's deck. The cards added are determined when the card is picked up and do not change.
+
+\* *Need to add to spreadsheet*
