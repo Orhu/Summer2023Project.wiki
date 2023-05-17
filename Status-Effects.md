@@ -8,9 +8,11 @@ Status effects are effects that can be applied to entities by attacks and abilit
 
 ## Normal Status Effects
 
-* Burning: Burning entities suffer ticking damage. Burn can be put out by being frozen, touching water, cards that clear status effects, etc.
-* Slowed: Slows effected entities' movement speed. 
-* Stunned: Stunned entities cannot move and are unable to attack/play cards.
+* Burning: Suffer 1 damage every 1 second. Burn can be put out by being frozen, touching water, cards that clear status effects, etc.
+* Slowed: Reduces movement speed. 
+* Silenced: Cannot play cards or attack.
+* Rooted: Cannot move.
+
 
 ## Special Status Effects
 
