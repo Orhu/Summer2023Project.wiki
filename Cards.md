@@ -79,9 +79,9 @@ This list is organized by card color.
   * Chording Effect: + heals 1hp on hit
   * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy become stuck and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
 
-* \*Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stuck.
-  * Chording Effect: + stuck
-  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive become stuck in the floor for 3s. 7s cooldown.
+* \*Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
+  * Chording Effect: + destroys obstacles
+  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
 * Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
