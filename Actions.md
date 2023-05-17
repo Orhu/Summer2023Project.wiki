@@ -82,3 +82,9 @@ Discreet things that cards/enemies can do.
 ## Other Abilities
 
 [TO DO]
+
+# Enemy Actions
+
+[TO DO]
+
+(If there are extra rules, discuss them here (there should not be))
