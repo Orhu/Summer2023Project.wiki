@@ -129,7 +129,7 @@ This list is organized by card color.
 * \*Sorcerer — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a sorcerer enemy into the enemy selection list. Sorcerers teleport every few seconds and occasionally will try to attack the player. They use an attack that is the same as the hex card.
 
-* \*Mole — An enemy appears in the dungeon.
+* Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
