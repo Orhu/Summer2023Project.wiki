@@ -4,9 +4,9 @@
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value |
-|--------|--------|--------|---------|-------------|-------|
-|        |        |        |         |             |       |
+| Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
+|--------|--------|--------|---------|-------------|-------|-----------|
+| Basic  | 1 DMG  | 4 HP   | 0       | 1.5 tiles/s | 2     | Flying    |
 
 # Behaviors
 
