@@ -4,11 +4,11 @@ The slime is a basic enemy that comes in several sizes. With the exception of th
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value |
-|--------|--------|--------|---------|-------------|-------|
-| Large  | 2 HP   | 6 HP   | 0       | 0.5 tiles/s | 4     |
-| Medium | 1 HP   | 3 HP   | 0       | 1 tiles/s   | 2     |
-| Small  | 1 HP   | 1 HP   | 0       | 2 tiles/s   | 1     |
+| Type   | Damage | Health | Defense | Speed       | Value | Modifiers                 |
+|--------|--------|--------|---------|-------------|-------|---------------------------|
+| Large  | 2 HP   | 6 HP   | 0       | 0.5 tiles/s | 4     | Splits (2x Medium Slimes) |
+| Medium | 1 HP   | 3 HP   | 0       | 1 tiles/s   | 2     | Splits (2x Small Slimes)  |
+| Small  | 1 HP   | 1 HP   | 0       | 2 tiles/s   | 1     | None                      |
 
 # Behaviors
 
