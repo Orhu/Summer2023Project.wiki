@@ -34,7 +34,7 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 * [Seal](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Seal)
 * [Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Skeleton)
 * [Slime](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Slime)
-* \*[Phantom](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Phantom)
+* [Phantom](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Phantom)
 
 ## Bosses
 
