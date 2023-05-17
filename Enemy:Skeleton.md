@@ -4,9 +4,9 @@ Skeletons are the most basic of basic enemies in the game. They move towards the
 
 ## Base Stats
 
-| Type  | Damage | Health | Defense | Speed     | Value |
-|-------|--------|--------|---------|-----------|-------|
-| Basic | 1 HP   | 2 HP   | 0       | 1 tiles/s | 1     |
+| Type  | Damage | Health | Defense | Speed     | Value | Modifiers |
+|-------|--------|--------|---------|-----------|-------|-----------|
+| Basic | 1 HP   | 2 HP   | 0       | 1 tiles/s | 1     | None      |
 
 # Behaviors
 
