@@ -34,7 +34,7 @@ When surrounding the player, bats will attack the player one at a time. Bats sha
 |-----------|---------|
 | 1x        | 0 tiles |
 
-When the bat comes into contact with the player (typically during a dive attack), they deal 1x their base damage to the player.
+If the bat touches the player (typically during a dive attack), they deal 1x their base damage to the player.
 
 ## Special
 
