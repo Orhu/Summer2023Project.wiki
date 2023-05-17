@@ -77,7 +77,7 @@ This list is organized by card color.
 
 * \*Hex — Singleton 1. Enemy in front of you becomes stuck for the duration of the attack. Deals 1x damage, heals 1 HP on hit.
   * Chording Effect: + heals 1hp on hit
-  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy become stuck and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
+  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy are stunned and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
 
 * \*Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
   * Chording Effect: + destroys obstacles
