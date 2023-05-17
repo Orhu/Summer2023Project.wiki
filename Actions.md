@@ -1,3 +1,73 @@
 [TO DO]
 
 Discreet things that cards/enemies can do.
+
+# Actions
+
+## General
+
+* Cooldown: Card/action cooldown time
+* Action Type: Type of Action (used to determine further parameters) (attacks may have more than one of these types)
+  * Melee: Melee attacks
+  * Projectile: Projectile Attacks
+  * Trap: Trap Attacks (i.e. attacks that leave behind hazards on the ground)
+  * Movement: Movement abilities.
+* Damage: The amount of damage being dealt
+* Damage Type: Defines the kind of damage being dealt
+  * Physical: Damage that is affected by the target's defense
+  * Special: Damage that is not affected by the target's defense
+  * Explosive: Damage that also destroys rocks and other similar obstacles
+* Status Inflicts: List of status effects that will be inflicted on the target on hit.
+* Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
+
+## Melee Attacks
+
+* Hit type: The variety of hit detection the attack uses
+  * Sweep: Hits across a sweeping arc (i.e. a sword swing)
+  
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2248adb9-83b3-4ed2-a74b-21590d0eb915)
+
+  * Poke: Hits in an arc extending outwards from the player (i.e. shield bash)
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9b0cffbf-6c04-4f62-90aa-b5c31928db7f)
+
+  * Point: Hits at a point/area all at the same time
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9e6a913f-cf72-4508-8c51-7b0432ce30fa)
+
+  * AOE: Hits everything within a set range of the attack
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2d072575-c156-4d8d-98e9-4b9fbd7a8854)
+
+* Targets: The number of targets that can be hit before the attack ends
+* Attack Arc: Arc of the attack (used by poke/sweep)
+* Attack Range: Tile Range of the attack (used by AoE/point)
+  * AoE: defines the radius of the attack range
+  * Point: defines how far in front of the player to place the hit detection area
+* Number of attacks: number of subsequent attacks to be fired, with some time value to determine how long to wait before executing the next attack in the sequence.
+
+## Projectile Attacks
+
+* Projectile type: The type of projectile being created
+  * Bullet: Flies forward like a bullet
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/68bccaf7-0567-4365-9646-bbfd4d9f8706)
+
+  * Targeted: Directly hits a targeted entity
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/5f6fd625-8d81-4b83-bf2c-d38903839475)
+
+  * Orbit: Orbits the player
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/37e5affc-50cf-46e1-a70c-af74ff4f9f29)
+
+* Targets: The number of targets that can be hit before the attack ends (piercing, basically)
+* Projectile Size: size of the projectile
+* Projectile Speed: speed of the projectile (measured in tiles/s)
+* Projectile lifetime: time before projectile is destroyed (usually measured as a tile-based range in design documents)
+* Number of projectiles: Number of projectiles spawned
+* Spawn Mode: How to spawn several projectiles
+  * Subsequent: Spawn projectiles one after the other, with some time denoting the amount of time to wait before spawning the next projectile
+  * Simultaneous: Spawn several projectiles at the same time, with trajectories/spawn positions set over a given arc/area
+* Attack arc: the spread arc of the projectiles
+
