@@ -67,7 +67,7 @@ This list is organized by card color.
   * Chording Effect: + ignites
   * Detailed Description: Fires a circular projectile forward that can hit one enemy. Deals 1 damage and inflicts the ignites status effect which burns enemies for 0.25 damage every 0.5 seconds for 2 seconds (+2 seconds for each stack). 3s cooldown.
 
-* \*Icicle — Fire 8 spikes of ice forward, each spike deals 0.25x damage and slows.
+* \*Icicle Spray — Fire 8 spikes of ice forward, each spike deals 0.25x damage and slows.
   * Chording Effect: + slows
   * Detailed Description: Fires 8 ice spikes in a 120° shotgun spread forward. Each spike can hit 1 enemy and will deal 0.25x damage and inflict one stack of the slow effect, which slows enemy movement by 25% and lasts for 3s (stacks boost slowdown percentage and resets effect time to 3s). Range of 3 tiles. 4s cooldown.
 
