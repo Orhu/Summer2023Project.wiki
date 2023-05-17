@@ -24,13 +24,17 @@ Note: Phantoms do not deal on-touch damage and can be walked through.
 |-----------|--------------|----------|
 | 1x        | 1 tile, spot | 9s       |
 
-[Description]
+The phantom will teleport next to the player and attack whenever hex is off cooldown. After teleporting, the player has a brief 0.5 second window to react and attack the phantom to stop the attack or move out of range. If the attack connects, the player will become stunned for the duration of the attack (invisible status effect) and will take 1 damage.
 
 ## Special
 
 ### Teleport
 
+| Cooldown |
+|----------|
+| 3s       |
 
+Whenever teleport is off cooldown and hex is not, the phantom will teleport to the open tile that is furthest from the player. When hex is off cooldown as well, the phantom will teleport to an open tile adjacent to the player and try to use a hex attack.
 
 ## Graphical representation of AI behavior
 
