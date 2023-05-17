@@ -30,6 +30,8 @@ Note: Imps do not deal contact damage.
 
 Fires an igniting fireball at the player whenever this attack is off cooldown and the imp is in attacking position. After firing, the imp will land and rest (exhaust time) for 5 seconds and are unable to move and take double damage. This gives the player an opportunity to attack safely.
 
+This attack has the same behavior as the fireball card and will only damage the first thing it hits (i.e. if it hits an obstacle, the fireball will fizzle) (does not hit enemies).
+
 ## Special
 
 The imp has no special behaviors.
