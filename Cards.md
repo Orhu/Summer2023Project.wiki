@@ -120,7 +120,7 @@ This list is organized by card color.
 * Imp — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a imp enemy into the enemy selection list. Imps shoot fireballs at the player.
 
-* \*Seal — An enemy appears in the dungeon.
+* Seal — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a seal enemy into the enemy selection list. Seals slide around the room leaving a trail of ice behind. They will not move specifically to hit the player.
 
 * Bat — An enemy appears in the dungeon.
