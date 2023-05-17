@@ -4,9 +4,9 @@
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value |
-|--------|--------|--------|---------|-------------|-------|
-|        |        |        |         |             |       |
+| Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
+|--------|--------|--------|---------|-------------|-------|-----------|
+|        |        |        |         |             |       |           |
 
 # Behaviors
 
