@@ -8,6 +8,8 @@ The imp is a flying enemy that shoots burning fireballs at the player. They will
 |--------|--------|--------|---------|-------------|-------|-----------|
 | Basic  | 1 DMG  | 6 HP   | 0       | 6 tiles/s   | 3     | Flying    |
 
+Flying: Can move through obstacles and does not trigger ground-based traps.
+
 # Behaviors
 
 ## Movement
