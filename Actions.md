@@ -1,4 +1,4 @@
-[TO DO]
+***WIP***
 
 Discreet things that cards/enemies can do.
 
