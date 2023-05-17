@@ -126,8 +126,8 @@ This list is organized by card color.
 * Bat — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a bat swarm enemy into the enemy selection list. Bat swarms are a group of 6 bats. Bats will try to swarm the player and can fly over obstacles.
 
-* \*Sorcerer — An enemy appears in the dungeon.
-  * Detailed Description: Adds one ticket for a sorcerer enemy into the enemy selection list. Sorcerers teleport every few seconds and occasionally will try to attack the player. They use an attack that is the same as the hex card.
+* \*Phantom — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a phantom enemy into the enemy selection list. Phantoms teleport every few seconds and occasionally will try to attack the player. They use an attack that is the same as the hex card.
 
 * Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
