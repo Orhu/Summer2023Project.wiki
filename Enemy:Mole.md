@@ -4,9 +4,9 @@ The mole is an enemy that can dig underneath rooms and will pop up to attack the
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed                            | Value |
-|--------|--------|--------|---------|----------------------------------|-------|
-| Basic  | 1 DMG  | 2 HP   | 0       | 0 (surface), 3 tiles/s (digging) | 2     |
+| Type   | Damage | Health | Defense | Speed                            | Value | Modifiers |
+|--------|--------|--------|---------|----------------------------------|-------|-----------|
+| Basic  | 1 DMG  | 2 HP   | 0       | 0 (surface), 3 tiles/s (digging) | 2     | None      |
 
 # Behaviors
 
