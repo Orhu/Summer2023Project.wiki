@@ -115,8 +115,8 @@ This list is organized by card color.
 * Slime — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a medium slime enemy. Slimes divide when defeated into two slimes of the next lowest size and only die when they are the smallest size. (large -> medium -> small)
 
-* \*Fire Imp — An enemy appears in the dungeon.
-  * Detailed Description: Adds one ticket for a fire imp enemy into the enemy selection list. Fire Imps shoot fireballs at the player.
+* \*Imp — An enemy appears in the dungeon.
+  * Detailed Description: Adds one ticket for a imp enemy into the enemy selection list. Imps shoot fireballs at the player.
 
 * \*Seal — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a seal enemy into the enemy selection list. Seals slide around the room leaving a trail of ice behind. They will not move specifically to hit the player.
