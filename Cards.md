@@ -55,11 +55,11 @@ This list is organized by card color.
 
 ## Red
 
-* Slash — Basic melee attack, deals 1x damage.
+* \*Slash — Basic melee attack, deals 1x damage.
   * Chording Effect: + 1x damage
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 
-* Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
+* \*Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
   * Chording Effect: + stuns
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
 
@@ -83,27 +83,29 @@ This list is organized by card color.
   * Chording Effect: + destroys obstacles
   * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
-* Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
+* \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
 
 ## Blue
 
-* Shield — Focus. Prevent all incoming damage for 1 second.
+* \*Shield — Focus. Prevent all incoming damage for 1 second.
   * Chording Effect: + Nullify attacks for 0.5s
   * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
 
-* Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
+* \*Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
   * Chording Effect: + Parry next incoming attack within 0.25s
   * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
 
 ## Green
 
-* Fortify — Gain +1 defense until the end of the encounter.
+* \*Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
 
-* Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
+* \*Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
+
+\* *Need to add parameters to [Actions](https://github.com/Orhu/Summer2023Project/wiki/Actions), [Action Modifiers](https://github.com/Orhu/Summer2023Project/wiki/Action-Modifiers), and/or [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)*
 
 # Dungeon Card List
 
@@ -121,7 +123,7 @@ This list is organized by card color.
 * \*Seal — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a seal enemy into the enemy selection list. Seals slide around the room leaving a trail of ice behind. They will not move specifically to hit the player.
 
-* \*Bat — An enemy appears in the dungeon.
+* Bat — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a bat swarm enemy into the enemy selection list. Bat swarms are a group of 6 bats. Bats will try to swarm the player and can fly over obstacles.
 
 * \*Sorcerer — An enemy appears in the dungeon.
@@ -130,24 +132,32 @@ This list is organized by card color.
 * \*Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
+\* *Need to add to [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
+
 ## Obstacles
 
-* Rocks — New obstacles appear in the dungeon.
+* \*Rocks — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that cannot be moved through. Can be destroyed by anything explosive.
 
-* Spikes — New obstacles appear in the dungeon.
+* \*Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
+
+\* *Need to add to [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)*
 
 ## Rooms
 * None yet.
 
+\* *Need to add to [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)*
+
 ## Dungeon Augments
 
-* Combat Training — Basic enemies have a +15% chance of having the "Trained" status effect.
+* \*Combat Training — Basic enemies have a +15% chance of having the "Trained" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Trained" status effect, doubling all their damage.
 
-* Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
+* \*Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
+
+\* *Need to add to [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
 
 ## Misc.
 
