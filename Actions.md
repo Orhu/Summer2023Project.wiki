@@ -71,3 +71,14 @@ Discreet things that cards/enemies can do.
   * Simultaneous: Spawn several projectiles at the same time, with trajectories/spawn positions set over a given arc/area
 * Attack arc: the spread arc of the projectiles
 
+## Traps
+
+[TO DO]
+
+## Movement Abilities
+
+[TO DO]
+
+## Other Abilities
+
+[TO DO]
