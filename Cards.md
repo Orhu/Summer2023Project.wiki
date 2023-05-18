@@ -16,6 +16,8 @@ Blue: Cards that help the player avoid taking damage. (Defense)
 
 Green: Cards that apply buffs/debuffs. (Support)
 
+Black: Cards that actively damage the player. (Curses)
+
 ## Card Keywords 
 
 Augment n [card type]: Applies the listed effect to the next n cards played if they are of the given type.
@@ -28,7 +30,7 @@ Ignites: Applies the ignite status effect.
 
 Singleton n: Playing this card locks all card slots for n seconds.
 
-Slippery: This card is immediately played when it enters your hand.
+Slippery: This card will be played immediately when its slot is off cooldown.
 
 Slows: Applies the slow status effect.
 
@@ -40,7 +42,7 @@ Stuns: Applies the stunned status effect on target\*.
 
 ## Chording
 
-Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards cannot be chorded and will be played immediately when their spot is selected.
+Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards and black cards cannot be chorded and will be played immediately when their spot is selected.
 
 Cards can be chorded in 2 ways:
 * **Duplicate Cards**: When multiple of the same card are chorded together, certain values of the card's ability are multiplied by the number of cards played. For example, chording 2 slashes will result in a 2x damage slash with a 240 degree attack arc. Some cards have different duplicate chording behaviors than others, so look for notes on how those work or ask if there aren't any (because there should be). 
@@ -57,33 +59,45 @@ This list is organized by card color.
 
 ## Red
 
-* \*Slash — Basic melee attack, deals 1x damage.
+* Slash — Basic melee attack, deals 1x damage.
   * Chording Effect: + 1x damage
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 
-* \*Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
+* Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
   * Chording Effect: + stuns
   * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
 
-* \*Fireball — Summon a fireball that deals 1x damage and ignites.
+* Fireball — Summon a fireball that deals 1x damage and ignites.
   * Chording Effect: + ignites
   * Detailed Description: Fires a circular projectile forward that can hit one enemy. Deals 1 damage and inflicts the ignites status effect which burns enemies for 0.25 damage every 0.5 seconds for 2 seconds (+2 seconds for each stack). 3s cooldown.
 
-* \*Icicle Spray — Fire 8 spikes of ice forward, each spike deals 0.25x damage and slows.
+* Icicle Spray — Fire 8 spikes of ice forward, each spike deals 0.25x damage and slows.
   * Chording Effect: + slows
   * Detailed Description: Fires 8 ice spikes in a 120° shotgun spread forward. Each spike can hit 1 enemy and will deal 0.25x damage and inflict one stack of the slow effect, which slows enemy movement by 25% and lasts for 3s (stacks boost slowdown percentage and resets effect time to 3s). Range of 3 tiles. 4s cooldown.
 
-* \*Lightning — Create a bolt of lightning that hits the nearest enemy. Deals 1x damage.
+* Lightning — Create a bolt of lightning that hits the nearest enemy. Deals 1x damage.
   * Chording Effect: + 0.2s of attack homing (attacks home for 0.2 seconds then continue on a normal trajectory).
   * Detailed Description: Shoots a bolt of lightning that automatically hits the nearest enemy within range (4 tiles). If not in range, or the only valid enemy is behind an obstacle, the attack will hit the obstacle instead. 3s cooldown.
 
-* \*Hex — Singleton 1. Enemy in front of you becomes stuck for the duration of the attack. Deals 1x damage, heals 1 HP on hit.
+* Hex — Singleton 1. Enemy in front of you becomes stuck for the duration of the attack. Deals 1x damage, heals 1 HP on hit.
   * Chording Effect: + heals 1hp on hit
   * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy are stunned and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
 
-* \*Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
+* Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
   * Chording Effect: + destroys obstacles
   * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
+
+* \*[Bouncy Attack] —
+  * Chording Effect: + attacks bounce off walls and obstacles
+  * Detailed Description:
+
+* \*[Orbiting Attack] —
+  * Chording Effect:
+  * Detailed Description: 
+
+* \*[Water Attack] —
+  * Chording Effect:
+  * Detailed Description: 
 
 * \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
@@ -104,8 +118,31 @@ This list is organized by card color.
 * \*Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
 
+* \*Refresh — Discard your hand.
+  * Detailed Description: All cards in the player's hand are discarded and new cards are drawn to replace them. 3s cooldown.
+
 * \*Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
+
+## Black
+
+* \*Hand Cramp — You cannot play cards for 5s.
+  * Detailed Description: All card slots are locked for 5 seconds. 0s cooldown.
+
+* \*Blood Offering — Take 1 DMG.
+  * Detailed Description: Take 1 DMG. 0s cooldown.
+
+* \*Exhaustion — Become exhausted for 5s.
+  * Detailed Description: Player is given the exhausted status effect for 5 seconds. 0s cooldown.
+
+* \*Misfire — Slippery. Play a random card in your hand.
+  * Detailed Description: Plays immediately upon it's slot being off cooldown and force-plays a random card in the player's hand. 0s cooldown.
+
+* \*Extortion — Lose 10% of your gold.
+  * Detailed Description: Subtracts 10% of the player's gold (rounded up to the nearest whole number) from their supply. 0s cooldown
+
+* \*Daydream — Slippery. Augment 1. Double the cooldown of the next card you play.
+  * Detailed Description: Plays immediately upon it's slot being off cooldown. Doubles the cooldown of the next card played. 0s cooldown.
 
 \* *Need to add parameters to spreadsheet, [Actions](https://github.com/Orhu/Summer2023Project/wiki/Actions), [Action Modifiers](https://github.com/Orhu/Summer2023Project/wiki/Action-Modifiers), and/or [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)*
 
@@ -158,6 +195,27 @@ This list is organized by card color.
 
 * \*Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
+
+* \*[Dungeon Card for Refresh] —
+  * Detailed Description: 
+
+* \*Variety — Booster Packs have 2 additional cards.
+  * Detailed Description: All booster packs have two additional card choices in them.
+
+* \*Blood Donation — Healing Items appear more often.
+  * Detailed Description: Healing Items have a +25% chance of spawning after killing enemies.
+
+* \*[Dungeon Card for Exhaustion] — 
+  * Detailed Description:
+
+* \*[Dungeon Card for Misfire] — 
+  * Detailed Description: 
+
+* \*Midas Touch — Enemies drop more gold.
+  * Detailed Description: All gold drops are worth 25% more (rounded up)
+
+* \*[Dungeon Card for Daydream] — 
+  * Detailed Description: 
 
 \* *Need to add to spreadsheet and/or [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
 
