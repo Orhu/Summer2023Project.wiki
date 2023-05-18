@@ -171,6 +171,15 @@ This list is organized by card color.
 * Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
+* \*[Enemy for Bouncy Attack] — 
+  * Detailed Description:
+
+* \*[Enemy for Orbiting Attack] — 
+  * Detailed Description:
+
+* \*[Enemy for Water Attack] —
+  * Detailed Description: 
+
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
 
 ## Obstacles
