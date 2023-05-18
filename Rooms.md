@@ -2,7 +2,7 @@
 
 ## General
 
-Each floor of the dungeon is divided up into rooms. Each room is has a *type* (such as boss room, treasure room, normal room, etc.) which determines what is generated within the room. By default, there is one treasure room, one boss room, and one starting room (the room where the player starts) per floor, each connected by anywhere from 8 to 20 normal rooms depending on the floor. 
+Each floor of the dungeon is divided up into rooms. Each room is has a *type* (such as boss room, special room, normal room) which determines what is generated within the room. By default, there is one treasure room, one boss room, and one starting room (the room where the player starts) per floor, each connected by anywhere from 8 to 20 normal rooms depending on the floor. 
 
 Each room that contains enemies has a clear reward that appears after all enemies in the room are defeated. These rewards can be pickups like gold or healing items, booster packs that give the player a new card for their deck, or in extremely rare cases, sideboard cards. Rooms with higher difficulty have better clear rewards.
 
