@@ -28,6 +28,8 @@ Ignites: Applies the ignite status effect.
 
 Singleton n: Playing this card locks all card slots for n seconds.
 
+Slippery: This card is immediately played when it enters your hand.
+
 Slows: Applies the slow status effect.
 
 Stuck: Applies the stuck status effect.
