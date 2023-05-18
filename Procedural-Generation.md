@@ -1,5 +1,5 @@
 # Overview
-The procedural generation will use a flavor of **wavefunction collapse** that takes in room templates and uses them to determine the rules of the generation, though the rules can also be manually edited by designers. Each room will only be generated as the player is entering a room, the layers and number of doors in that room will be determined by the remaining tiles needed to spawn on the current floor. The special layer will only spawn in dead ends, and the boss layers will only spawn in dead ends after all tiles have been spawned.
+The procedural generation will use a flavor of **wavefunction collapse** that takes in room templates and uses them to determine the rules of the generation, though the rules can also be manually edited by designers. To clarify, room templates will not appear in the game, they are just to allow the generation to figure out the generation rules. Each room will only be generated as the player is entering a room, the layers and number of doors in that room will be determined by the remaining tiles needed to spawn on the current floor. The special layer will only spawn in dead ends, and the boss layers will only spawn in dead ends after all tiles have been spawned.
 
 ## Tile Data:
 ### Number Per Floor
