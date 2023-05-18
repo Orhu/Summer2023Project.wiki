@@ -53,6 +53,8 @@ Cards can be chorded in 2 ways:
 
 This list is organized by card color.
 
+Items in [square brackets] are not yet designed and are basic ideas. They appear in this list so the ideas are not lost, but please ignore them unless you're a designer.
+
 ## Gray
 
 [No cards yet]
