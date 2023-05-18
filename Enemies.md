@@ -14,14 +14,6 @@ Each enemy has three basic AI behaviors: a movement behavior which defines how t
 
 Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article.
 
-## Generation
-
-When generating rooms, enemies are spawned in at set positions (or where there is open space if there are an extremely large number of enemies in a room). Enemies are selected at random using a ticket system, where for each enemy card in the dungeon deck, a ticket is added to a list, which then is randomly selected from to pick enemies to spawn in the room.
-
-Each enemy has a value tied to it that determines the cost to spawn that enemy. Each room has a max cost, which determines the maximum total cost of enemies it can spawn. For example, a room with a max cost of 6 can spawn 6 1-value skeleton enemies or 3 2-value slime enemies, or any combination of those such that it adds up to 6. In the case where there are no enemies that can be spawned, but the max cost of the room is not met, spawning stops at the below max cost\*.
-
-\* *For example, say a room has a cost of 6 and the dungeon deck has enemies of values 2 and 3. If we randomly pick one of each enemy, we have a total cost of 5, but cannot spawn another enemy without exceeding the max cost of the room. In this case, we should just stop spawning enemies (even though we could have selected enemies in such a way that we met the max cost of the room).*
-
 # Enemy List
 
 Below is a list of enemies organized by class. Each enemy has its own page where its behavior (as well as behaviors inherited from other enemies) are outlined.
