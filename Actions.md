@@ -20,9 +20,11 @@ Discreet things that cards/enemies can do.
 * Status Inflicts: List of status effects that will be inflicted on the target on hit.
 * Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
 * Attack Centering/Aiming: Defines where an attack is centered.
-  * Player/Auto: Attack is centered on the player aimed automatically.
-  * Player/Mouse: Attack is centered on the player aimed in the direction of the mouse cursor.
-  * Mouse: Attack is centered on the mouse cursor (all mouse-centered attacks use auto aim). 
+  * Player/Auto: Attack is centered on the player, aimed automatically.
+  * Player/Mouse: Attack is centered on the player, aimed in the direction of the mouse cursor.
+  * Entity/Auto: Attack is centered on a non-player entity, aimed automatically.
+  * Entity/Mouse: Attack is centered on a non-player entity, aimed in the direction of the mouse cursor.
+  * Mouse: Attack is centered on the mouse cursor (all mouse-centered attacks use auto aim).
 
 * Chording Effect (only on red/blue cards): The action modifiers applied to non-duplicate root cards in chords.
 * Duplicate Chord Behavior (only on red/blue cards): The action modifiers applied to duplicate root cards in chords.
