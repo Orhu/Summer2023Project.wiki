@@ -25,6 +25,7 @@ Discreet things that cards/enemies can do.
   * Entity/Auto: Attack is centered on a non-player entity, aimed automatically.
   * Entity/Mouse: Attack is centered on a non-player entity, aimed in the direction of the mouse cursor.
   * Mouse: Attack is centered on the mouse cursor (all mouse-centered attacks use auto aim).
+* Number of Actions: Number of subsequent action to be performed, with some time value to determine how long to wait before executing the next attack in the sequence. 
 
 * Chording Effect (only on red/blue cards): The action modifiers applied to non-duplicate root cards in chords.
 * Duplicate Chord Behavior (only on red/blue cards): The action modifiers applied to duplicate root cards in chords.
@@ -55,7 +56,6 @@ Discreet things that cards/enemies can do.
   * Poke: Reach of the attack (i.e. distance from player poke reaches)
   * AoE: Defines the radius of the attack range
   * Point: Defines how far in front of the player to place the hit detection area
-* Number of attacks: number of subsequent attacks to be fired, with some time value to determine how long to wait before executing the next attack in the sequence.
 
 ## Projectile Attacks
 
