@@ -89,11 +89,11 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + destroys obstacles
   * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
-* \*Bubble — Shoot a bouncing bubble forward. Deals 1x damage.
+* Bubble — Shoot a bouncing bubble forward. Deals 1x damage.
   * Chording Effect: + projectile attacks now bounce off walls and obstacles
   * Detailed Description: Fires a bouncing bullet projectile that hits 1 enemy, dealing 1x damage. 4s cooldown.
 
-* \* Orbiter Swarm — Create an orbiting shield of concentrated energy. Deals 0.5x damage and destroys enemy projectiles.
+* Orbiter Swarm — Create an orbiting shield of concentrated energy. Deals 0.5x damage and destroys enemy projectiles.
   * Chording Effect: + destroys enemy projectiles
   * Detailed Description: Creates 5 orbiting projectiles that last for 10s, each of which can destroy an enemy projectile. Each projectile is destroyed on contact with a wall, obstacle, enemy (dealing 0.5x damage to the enemy), or enemy projectile. 5s cooldown.
 
