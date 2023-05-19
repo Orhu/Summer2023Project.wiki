@@ -108,3 +108,4 @@ Discreet things that cards/enemies can do.
 (If there are extra rules, discuss them here (there should not be many))
 
 * Bouncing: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
+* Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parenthesis.
