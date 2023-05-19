@@ -98,7 +98,7 @@ Discreet things that cards/enemies can do.
 [TO DO]
 
 ### Notes
-All values should be able to be set such that they cannot be altered by chording (i.e. Hex can only ever have 1 action).
+All values should be able to be set such that they cannot be altered by chording (i.e. Hex can only ever have 1 action). This is indicated in the numbers spreadsheet by a \* appended after the value.
 
 ## Chording
 
