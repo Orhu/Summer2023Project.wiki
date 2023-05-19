@@ -80,6 +80,7 @@ Discreet things that cards/enemies can do.
 * Projectile Size: size of the projectile (bullet/orbit only)
 * Projectile Speed: speed of the projectile (measured in tiles/s) (bullet/orbit only)
 * Projectile Lifetime: time before projectile is destroyed (usually measured as a tile-based range in design documents) (bullet/orbit only)
+* Orbit Radius: Radius of orbit from the center of the player (orbit only)
 * Number of projectiles: Number of projectiles spawned (bullet/orbit only)
 * Spawn Mode: How to spawn several projectiles (bullet/orbit only)
   * Subsequent: Spawn projectiles one after the other, with some time denoting the amount of time to wait before spawning the next projectile 
