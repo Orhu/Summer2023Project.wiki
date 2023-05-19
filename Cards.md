@@ -129,7 +129,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 ## Black
 
 * \*Hand Cramp — You cannot play cards for 5s.
-  * Detailed Description: All card slots are locked for 5 seconds. 0s cooldown.
+  * Detailed Description: Inflicts the silence status effect on the player for 5 seconds. 0s cooldown.
 
 * \*Blood Offering — Take 1 DMG.
   * Detailed Description: Take 1 DMG. 0s cooldown.
