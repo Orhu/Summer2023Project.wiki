@@ -7,6 +7,7 @@ Discreet things that cards/enemies can do.
 ## General
 
 * Cooldown: Card/action cooldown time
+* Card Color (player cards only): The color of the card tied to the action.
 * Action Type: Type of Action (used to determine further parameters) (attacks may have more than one of these types)
   * Melee: Melee attacks
   * Projectile: Projectile Attacks
@@ -19,6 +20,8 @@ Discreet things that cards/enemies can do.
   * Explosive: Damage that also destroys rocks and other similar obstacles
 * Status Inflicts: List of status effects that will be inflicted on the target on hit.
 * Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
+* Chording Effect (only on red/blue cards): The action modifiers applied to non-duplicate root cards in chords.
+* Duplicate Chord Behavior (only on red/blue cards): The action modifiers applied to duplicate root cards in chords.
 
 ## Melee Attacks
 
@@ -84,6 +87,8 @@ Discreet things that cards/enemies can do.
 ## Other Abilities
 
 [TO DO]
+
+## Chording
 
 # Enemy Actions
 
