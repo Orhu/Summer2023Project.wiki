@@ -82,7 +82,7 @@ Discreet things that cards/enemies can do.
 * Number of projectiles: Number of projectiles spawned (bullet/orbit only)
 * Spawn Mode: How to spawn several projectiles (bullet/orbit only)
   * Subsequent: Spawn projectiles one after the other, with some time denoting the amount of time to wait before spawning the next projectile 
-  * Simultaneous: Spawn several projectiles at the same time, with trajectories/spawn positions set over a given arc/area
+  * Simultaneous: Spawn several projectiles at the same time, with initial trajectories set based on spread arc.
 * Spread Arc: The arc over which projectiles are initially directed (i.e. bullet spread) (0° = no spread) (bullet only)
 
 ## Traps
