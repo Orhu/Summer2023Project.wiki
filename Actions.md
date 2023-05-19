@@ -7,7 +7,6 @@ Discreet things that cards/enemies can do.
 ## General
 
 * Cooldown: Card/action cooldown time
-* Card Color (player cards only): The color of the card tied to the action.
 * Action Type: Type of Action (used to determine further parameters) (attacks may have more than one of these types)
   * Melee: Melee attacks
   * Projectile: Projectile Attacks
