@@ -17,6 +17,7 @@ Discreet things that cards/enemies can do.
   * Physical: Damage that is affected by the target's defense
   * Special: Damage that is not affected by the target's defense
   * Explosive: Damage that also destroys rocks and other similar obstacles
+* Knockback: Knockback from the attack.
 * Status Inflicts: List of status effects that will be inflicted on the target on hit.
 * Modifiers: Special modifiers on the attack (see Modifiers section)
 * Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
@@ -114,4 +115,5 @@ All values should be able to be set such that they cannot be altered by chording
 
 * Bouncy: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
 * Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parentheses.
+* Shield: Enemy projectiles hit by this attack are destroyed.
 
