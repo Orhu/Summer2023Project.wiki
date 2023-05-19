@@ -110,6 +110,6 @@ All values should be able to be set such that they cannot be altered by chording
 
 (If there are extra rules, discuss them here (there should not be many))
 
-* Bouncing: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
+* Bouncy: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
 * Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parentheses.
 
