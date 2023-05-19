@@ -18,6 +18,7 @@ Discreet things that cards/enemies can do.
   * Special: Damage that is not affected by the target's defense
   * Explosive: Damage that also destroys rocks and other similar obstacles
 * Status Inflicts: List of status effects that will be inflicted on the target on hit.
+* Modifiers: Special modifiers on the attack (see Modifiers section)
 * Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
 * Attack Centering/Aiming: Defines where an attack is centered.
   * Player/Auto: Attack is centered on the player, aimed automatically.
@@ -102,4 +103,8 @@ Discreet things that cards/enemies can do.
 
 [TO DO]
 
-(If there are extra rules, discuss them here (there should not be))
+# Modifiers
+
+(If there are extra rules, discuss them here (there should not be many))
+
+* Bouncing: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
