@@ -66,6 +66,7 @@ Discreet things that cards/enemies can do.
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/37e5affc-50cf-46e1-a70c-af74ff4f9f29)
 
 * Targets: The number of targets that can be hit before the attack ends (piercing, basically)
+* Projectile Shape: shape of the projectile (circle, square, etc.)
 * Projectile Size: size of the projectile
 * Projectile Speed: speed of the projectile (measured in tiles/s)
 * Projectile lifetime: time before projectile is destroyed (usually measured as a tile-based range in design documents)
