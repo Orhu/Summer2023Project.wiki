@@ -64,7 +64,7 @@ Discreet things that cards/enemies can do.
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/68bccaf7-0567-4365-9646-bbfd4d9f8706)
 
-  * Targeted: Directly hits a targeted entity
+  * Hitscan: Directly hits a targeted entity
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/5f6fd625-8d81-4b83-bf2c-d38903839475)
 
