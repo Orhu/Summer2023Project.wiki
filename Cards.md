@@ -89,9 +89,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + destroys obstacles
   * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
-* \*Bubble — 
-  * Chording Effect: + attacks bounce off walls and obstacles
-  * Detailed Description:
+* \*Bubble — Shoot a bouncing bubble forward. Deals 1x damage.
+  * Chording Effect: + projectile attacks now bounce off walls and obstacles
+  * Detailed Description: Fires a bouncing bullet projectile that hits 1 enemy, dealing 1x damage. 4s cooldown.
 
 * \* — 
   * Chording Effect:
