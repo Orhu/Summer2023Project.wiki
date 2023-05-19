@@ -97,6 +97,9 @@ Discreet things that cards/enemies can do.
 
 [TO DO]
 
+### Notes
+All values should be able to be set such that they cannot be altered by chording (i.e. Hex can only ever have 1 action).
+
 ## Chording
 
 # Enemy Actions
@@ -109,3 +112,4 @@ Discreet things that cards/enemies can do.
 
 * Bouncing: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
 * Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parentheses.
+
