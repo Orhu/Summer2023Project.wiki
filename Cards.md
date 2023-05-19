@@ -93,9 +93,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + projectile attacks now bounce off walls and obstacles
   * Detailed Description: Fires a bouncing bullet projectile that hits 1 enemy, dealing 1x damage. 4s cooldown.
 
-* \* — 
-  * Chording Effect:
-  * Detailed Description: 
+* \* Orbiter Swarm — Create an orbiting shield of concentrated energy. Deals 0.5x damage and destroys enemy projectiles.
+  * Chording Effect: + destroys enemy projectiles
+  * Detailed Description: Creates 5 orbiting projectiles that last for 10s, each of which can destroy an enemy projectile. Each projectile is destroyed on contact with a wall, obstacle, enemy (dealing 0.5x damage to the enemy), or enemy projectile. 5s cooldown.
 
 * \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
