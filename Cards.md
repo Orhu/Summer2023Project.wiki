@@ -89,15 +89,11 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + destroys obstacles
   * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
-* \*[Bouncy Attack] —
+* \*Bubble — 
   * Chording Effect: + attacks bounce off walls and obstacles
   * Detailed Description:
 
-* \*[Orbiting Attack] —
-  * Chording Effect:
-  * Detailed Description: 
-
-* \*[Water Attack] —
+* \* — 
   * Chording Effect:
   * Detailed Description: 
 
@@ -178,9 +174,6 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * \*[Enemy for Orbiting Attack] — 
   * Detailed Description:
-
-* \*[Enemy for Water Attack] —
-  * Detailed Description: 
 
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
 
