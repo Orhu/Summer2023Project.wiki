@@ -41,7 +41,9 @@ Discreet things that cards/enemies can do.
 
 * Targets: The number of targets that can be hit before the attack ends
 * Attack Arc: Arc of the attack (used by poke/sweep)
-* Attack Range: Tile Range of the attack (used by AoE/point)
+* Attack Range: Tile Range of the attack
+  * Sweep: Reach of the attack (i.e. length of attack hitbox)
+  * Poke: Reach of the attack (i.e. distance from player poke reaches)
   * AoE: defines the radius of the attack range
   * Point: defines how far in front of the player to place the hit detection area
 * Number of attacks: number of subsequent attacks to be fired, with some time value to determine how long to wait before executing the next attack in the sequence.
