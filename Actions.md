@@ -19,6 +19,11 @@ Discreet things that cards/enemies can do.
   * Explosive: Damage that also destroys rocks and other similar obstacles
 * Status Inflicts: List of status effects that will be inflicted on the target on hit.
 * Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
+* Attack Centering/Aiming: Defines where an attack is centered.
+  * Player/Auto: Attack is centered on the player aimed automatically.
+  * Player/Mouse: Attack is centered on the player aimed in the direction of the mouse cursor.
+  * Mouse: Attack is centered on the mouse cursor (all mouse-centered attacks use auto aim). 
+
 * Chording Effect (only on red/blue cards): The action modifiers applied to non-duplicate root cards in chords.
 * Duplicate Chord Behavior (only on red/blue cards): The action modifiers applied to duplicate root cards in chords.
 
@@ -46,8 +51,8 @@ Discreet things that cards/enemies can do.
 * Attack Range: Tile Range of the attack
   * Sweep: Reach of the attack (i.e. length of attack hitbox)
   * Poke: Reach of the attack (i.e. distance from player poke reaches)
-  * AoE: defines the radius of the attack range
-  * Point: defines how far in front of the player to place the hit detection area
+  * AoE: Defines the radius of the attack range
+  * Point: Defines how far in front of the player to place the hit detection area
 * Number of attacks: number of subsequent attacks to be fired, with some time value to determine how long to wait before executing the next attack in the sequence.
 
 ## Projectile Attacks
@@ -66,7 +71,8 @@ Discreet things that cards/enemies can do.
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/37e5affc-50cf-46e1-a70c-af74ff4f9f29)
 
 * Targets: The number of targets that can be hit before the attack ends (piercing, basically)
-* Projectile Shape: shape of the projectile (circle, square, etc.)
+* Homing Time: Projectile Homing Time (bullet/orbit only)
+* Projectile Shape: shape of the projectile (circle, square, etc.) (bullet/orbit only)
 * Projectile Size: size of the projectile
 * Projectile Speed: speed of the projectile (measured in tiles/s)
 * Projectile lifetime: time before projectile is destroyed (usually measured as a tile-based range in design documents)
