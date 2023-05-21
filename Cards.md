@@ -81,10 +81,6 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + 0.2s of attack homing (attacks home for 0.2 seconds then continue on a normal trajectory).
   * Detailed Description: Shoots a bolt of lightning that automatically hits the nearest enemy within range (4 tiles). If not in range, or the only valid enemy is behind an obstacle, the attack will hit the obstacle instead. 3s cooldown.
 
-
-
-
-
 * Bubble — Shoot a bouncing bubble forward. Deals 1x damage.
   * Chording Effect: + projectile attacks now bounce off walls and obstacles
   * Detailed Description: Fires a bouncing bullet projectile that hits 1 enemy, dealing 1x damage. 4s cooldown.
@@ -92,6 +88,26 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Orbiter Swarm — Create an orbiting shield of concentrated energy. Deals 0.5x damage and destroys enemy projectiles.
   * Chording Effect: + destroys enemy projectiles
   * Detailed Description: Creates 5 orbiting projectiles that last for 10s, each of which can destroy an enemy projectile. Each projectile is destroyed on contact with a wall, obstacle, enemy (dealing 0.5x damage to the enemy), or enemy projectile. 5s cooldown.
+
+* \*Thorny Shield — Create a wall of spinning thorns that repels enemies. Deals 0.25x damage and heavy knockback.
+  * Chording Effect: + 1 tile of knockback
+  * Detailed Description: Creates 12 orbiting projectiles with short life-time that spin very quickly and have heavy knockback. Each projectile is destroyed on contact with a wall, obstacle, or enemy. 5s cooldown.
+
+* \*Poison Blade — Throw a blade laced with a strong poison. Deals 0.5x damage and poisons.
+  * Chording Effect: + poison
+  * Detailed Description: Creates a single, thin bullet projectile that flies forward at high speed. On hit, applies one stack of the poison status effect, which deals ticking damage similar to burn. 3s cooldown.
+
+* \*Bomb — Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles.
+  * Chording Effect: + creates a bomb (max 1) where the first projectile of an attack decays
+  * Detailed Description: Creates a bomb where the player is standing. Bombs deal AoE damage to all targets in it's blast radius. 4s cooldown.
+
+* \*Explosion — Explode. Deals 2x damage to everything within range.
+  * Chording Effect: + damage becomes explosive
+  * Detailed Description: Deals 2x damage to everything (including the player) within 3 tiles (1 heart of damage to the player). 5s cooldown.
+
+* \*Ball Lightning [RARE] — Create a ball of concentrated lighting. Deals 1x damage to anything it passes.
+  * Chording Effect: + chains lightning on hit
+  * Detailed Description: Creates a slow moving projectile that casts the lightning card's attack whenever it passes within 1.5 tiles of an enemy. It's chording effect has a similar effect to stacking duplicate lightning cards.
 
 * \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
