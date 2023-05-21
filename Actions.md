@@ -121,5 +121,6 @@ All values should be able to be set such that they cannot be altered by chording
 * Bouncy: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
 * Caster: Attack has a "caster radius" that scales based on projectile size. Enemies within caster radius trigger a caster attack, playing a card using the attack's projectile as a source.
 * Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parentheses.
+* Phantasmal: Projectile passes through obstacles, walls, and enemies.
 * Shield: Enemy projectiles hit by this attack are destroyed.
 
