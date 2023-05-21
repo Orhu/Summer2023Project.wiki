@@ -81,13 +81,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + 0.2s of attack homing (attacks home for 0.2 seconds then continue on a normal trajectory).
   * Detailed Description: Shoots a bolt of lightning that automatically hits the nearest enemy within range (4 tiles). If not in range, or the only valid enemy is behind an obstacle, the attack will hit the obstacle instead. 3s cooldown.
 
-* Hex — Singleton 1. Enemy in front of you becomes stuck for the duration of the attack. Deals 1x damage, heals 1 HP on hit.
-  * Chording Effect: + heals 1hp on hit
-  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy are stunned and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
 
-* Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
-  * Chording Effect: + destroys obstacles
-  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
+
+
 
 * Bubble — Shoot a bouncing bubble forward. Deals 1x damage.
   * Chording Effect: + projectile attacks now bounce off walls and obstacles
@@ -227,5 +223,18 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * Temple of the Lotus — Add four random Dungeon Cards to the Dungeon Deck.
   * Detailed Description: Adds four random dungeon cards of any type to the dungeon deck. These cards are all removed if Origami Lotus is removed from the player's deck. The cards added are determined when the card is picked up and do not change.
+
+
+# Cut Cards
+
+## Player Cards
+
+* [Red] Hex — Singleton 1. Enemy in front of you becomes stuck for the duration of the attack. Deals 1x damage, heals 1 HP on hit.
+  * Chording Effect: + heals 1hp on hit
+  * Detailed Description: Targets a 90° area 1 tile in front of the player and hits an enemy standing in it. The player and enemy are stunned and the player becomes invincible during the attack. The player heals for 1hp if the attack hits. 4s cooldown.
+
+* [Red] Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
+  * Chording Effect: + destroys obstacles
+  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
 \* *Need to add to spreadsheet*
