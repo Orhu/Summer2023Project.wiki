@@ -201,6 +201,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
+* \*Sentry Turret — A new obstacle appears in the dungeon.
+  * Detailed Description: An obstacle that fires basic projectiles forward that deal 1x damage to anything they hit (including enemies).
+
 * \*Pit — A new obstacle appears in the dungeon.
   * Detailed Description: An impassable obstacle that can only be crossed by flying entities with and projectiles.
 
