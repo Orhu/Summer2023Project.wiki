@@ -22,10 +22,10 @@ Discreet things that cards/enemies can do.
 * Modifiers: Special modifiers on the attack (see Modifiers section)
 * Action Time: Time to perform the action (during which no other actions may be performed (i.e., all card slots are deactivated without cooldown time)
 * Attack Centering/Aiming: Defines where an attack is centered.
-  * Player/Auto: Attack is centered on the player, aimed automatically.
-  * Player/Mouse: Attack is centered on the player, aimed in the direction of the mouse cursor.
-  * Entity/Auto: Attack is centered on a non-player entity, aimed automatically.
-  * Entity/Mouse: Attack is centered on a non-player entity, aimed in the direction of the mouse cursor.
+  * Caster/Auto: Attack is centered on the caster, aimed automatically.
+  * Caster/Mouse: Attack is centered on the caster, aimed in the direction of the mouse cursor.
+  * Entity/Auto: Attack is centered on a non-caster entity, aimed automatically.
+  * Entity/Mouse: Attack is centered on a non-caster entity, aimed in the direction of the mouse cursor.
   * Mouse: Attack is centered on the mouse cursor (all mouse-centered attacks use auto aim).
 * Number of Actions: Number of subsequent action to be performed, with some time value to determine how long to wait before executing the next attack in the sequence. 
 
