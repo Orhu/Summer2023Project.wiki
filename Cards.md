@@ -119,13 +119,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 ## Blue
 
-* \*Shield — Focus. Prevent all incoming damage for 1 second.
-  * Chording Effect: + Nullify attacks for 0.5s
-  * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
-
-* \*Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
-  * Chording Effect: + Parry next incoming attack within 0.25s
-  * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
+[Potentially cut]
 
 ## Green
 
@@ -265,5 +259,13 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * [Red] Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
   * Chording Effect: + destroys obstacles
   * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
+
+* [Blue] Shield — Focus. Prevent all incoming damage for 1 second.
+  * Chording Effect: + Nullify attacks for 0.5s
+  * Detailed Description: Blocks all incoming attacks for 1 second. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. 2s cooldown.
+
+* [Blue] Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
+  * Chording Effect: + Parry next incoming attack within 0.25s
+  * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
 
 \* *Need to add to spreadsheet*
