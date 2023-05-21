@@ -107,7 +107,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * \*Ball Lightning [RARE] — Create a ball of concentrated lighting. Deals 1x damage to anything it passes.
   * Chording Effect: + chains lightning on hit
-  * Detailed Description: Creates a slow moving projectile that casts the lightning card's attack whenever it passes within 1.5 tiles of an enemy. It's chording effect has a similar effect to stacking duplicate lightning cards.
+  * Detailed Description: Creates a slow moving projectile that casts the lightning card's attack whenever it passes within 1.5 tiles of an enemy. It's chording effect has a similar effect to stacking duplicate lightning cards. 7s cooldown.
 
 * \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
