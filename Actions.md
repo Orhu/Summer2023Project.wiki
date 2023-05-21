@@ -8,7 +8,7 @@ Discreet things that cards/enemies can do.
 
 * Cooldown: Card/action cooldown time
 * Action Type: Type of Action (used to determine further parameters) (attacks may have more than one of these types)
-  * Melee: Melee attacks
+  * ~~Melee: Melee attacks~~ (adapt melee attacks into projectiles)
   * Projectile: Projectile Attacks
   * Trap: Trap Attacks (i.e. attacks that leave behind hazards on the ground)
   * Movement: Movement abilities.
@@ -32,7 +32,7 @@ Discreet things that cards/enemies can do.
 * Chording Effect (only on red/blue cards): The action modifiers applied to non-duplicate root cards in chords.
 * Duplicate Chord Behavior (only on red/blue cards): The action modifiers applied to duplicate root cards in chords.
 
-## Melee Attacks
+## ~~Melee Attacks~~
 
 * Hit type: The variety of hit detection the attack uses
   * ~~Sweep: Hits across a sweeping arc (i.e. a sword swing)~~ (use orbiting projectile instead)
