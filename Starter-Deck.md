@@ -15,6 +15,8 @@
 
 ## Card Descriptions
 
+[Needs to be Updated]
+
 ### Player
 
 - Slash: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies), 2s cooldown.
