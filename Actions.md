@@ -34,7 +34,7 @@ Discreet things that cards/enemies can do.
 
 ## ~~Melee Attacks~~
 
-* Hit type: The variety of hit detection the attack uses
+* ~~Hit type: The variety of hit detection the attack uses~~
   * ~~Sweep: Hits across a sweeping arc (i.e. a sword swing)~~ (use orbiting projectile instead)
   
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2248adb9-83b3-4ed2-a74b-21590d0eb915)
@@ -51,13 +51,13 @@ Discreet things that cards/enemies can do.
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2d072575-c156-4d8d-98e9-4b9fbd7a8854)
 
-* Targets: The number of targets that can be hit before the attack ends
-* Attack Arc: Arc of the attack (used by poke/sweep)
-* Attack Range: Tile Range of the attack
-  * Sweep: Reach of the attack (i.e. length of attack hitbox)
-  * Poke: Reach of the attack (i.e. distance from player poke reaches)
-  * AoE: Defines the radius of the attack range
-  * Point: Defines how far in front of the player to place the hit detection area
+* ~~Targets: The number of targets that can be hit before the attack ends~~
+* ~~Attack Arc: Arc of the attack (used by poke/sweep)~~
+* ~~Attack Range: Tile Range of the attack~~
+  * ~~Sweep: Reach of the attack (i.e. length of attack hitbox)~~
+  * ~~Poke: Reach of the attack (i.e. distance from player poke reaches)~~
+  * ~~AoE: Defines the radius of the attack range~~
+  * ~~Point: Defines how far in front of the player to place the hit detection area~~
 
 ## Projectile Attacks
 
