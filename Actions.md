@@ -35,19 +35,19 @@ Discreet things that cards/enemies can do.
 ## Melee Attacks
 
 * Hit type: The variety of hit detection the attack uses
-  * Sweep: Hits across a sweeping arc (i.e. a sword swing)
+  * ~~Sweep: Hits across a sweeping arc (i.e. a sword swing)~~ (use orbiting projectile instead)
   
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2248adb9-83b3-4ed2-a74b-21590d0eb915)
 
-  * Poke: Hits in an arc extending outwards from the player (i.e. shield bash)
+  * ~~Poke: Hits in an arc extending outwards from the player (i.e. shield bash)~~ (use short range bullet projectile instead)
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9b0cffbf-6c04-4f62-90aa-b5c31928db7f)
 
-  * Point: Hits at a point/area all at the same time
+  * ~~Point: Hits at a point/area all at the same time~~ (use instantaneous bullet projectile spawning on point instead)
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9e6a913f-cf72-4508-8c51-7b0432ce30fa)
 
-  * AOE: Hits everything within a set range of the attack
+  * ~~AOE: Hits everything within a set range of the attack~~ (use modified bomb instead)
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2d072575-c156-4d8d-98e9-4b9fbd7a8854)
 
@@ -74,7 +74,7 @@ Discreet things that cards/enemies can do.
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/37e5affc-50cf-46e1-a70c-af74ff4f9f29)
 
-  * Bomb: Spawns a Bomb instead of a normal projectile (bombs explode when they decay)
+  * Bomb: Spawns a bomb instead of a normal projectile (bombs explode when they decay)
 
 * Targets: The number of targets that can be hit before the attack ends (piercing, basically)
 * Homing Time: Projectile Homing Time (bullet/orbit only)
