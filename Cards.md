@@ -105,6 +105,10 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + damage becomes explosive
   * Detailed Description: Deals 2x damage to everything (including the player) within 3 tiles (1 heart of damage to the player). 5s cooldown.
 
+* Mana Bullet — Basic Ranged Attack, deals 1x damage.
+  * Chording Effect: + 1.5x projectile size
+  * Detailed Description: Fires a basic bullet projectile in the direction of the mouse. Deals 1x damage. 2s cooldown.
+
 * Ball Lightning [RARE] — Create a ball of concentrated lighting. Deals 1x damage to anything it passes.
   * Chording Effect: + chains lightning on hit
   * Detailed Description: Creates a slow moving projectile that casts the lightning card's attack whenever it passes within 1.5 tiles of an enemy. It's chording effect has a similar effect to stacking duplicate lightning cards. 7s cooldown.
@@ -212,8 +216,8 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * \*Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
 
-* \*[Dungeon Card for Refresh] —
-  * Detailed Description: 
+* \*Shop — A new room appears in the dungeon.
+  * Detailed Description: One shop will spawn on each floor.
 
 * \*Variety — Booster Packs have 2 additional cards.
   * Detailed Description: All booster packs have two additional card choices in them.
