@@ -74,12 +74,15 @@ Discreet things that cards/enemies can do.
 
     ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/37e5affc-50cf-46e1-a70c-af74ff4f9f29)
 
+  * Bomb: Spawns a Bomb instead of a normal projectile (bombs explode when they decay)
+
 * Targets: The number of targets that can be hit before the attack ends (piercing, basically)
 * Homing Time: Projectile Homing Time (bullet/orbit only)
 * Projectile Shape: shape of the projectile (circle, square, etc.) (bullet/orbit only)
 * Projectile Size: size of the projectile (bullet/orbit only)
 * Projectile Speed: speed of the projectile (measured in tiles/s) (bullet/orbit only)
-* Projectile Lifetime: time before projectile is destroyed (usually measured as a tile-based range in design documents) (bullet/orbit only)
+* Projectile Velocity: the initial velocity of the projectile, comes with direction (relative to player) and magnitude (0 means no velocity) (bomb only)
+* Projectile Lifetime: time before projectile decays (is destroyed) (bullet/orbit/bomb only)
 * Orbit Radius: Radius of orbit from the center of the player (orbit only)
 * Number of projectiles: Number of projectiles spawned (bullet/orbit only)
 * Spawn Mode: How to spawn several projectiles (bullet/orbit only)
