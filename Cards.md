@@ -201,6 +201,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
+* \*Pit — A new obstacle appears in the dungeon.
+  * Detailed Description: An impassable obstacle that can only be crossed by flying entities with and projectiles.
+
 \* *Need to add to spreadsheet and/or [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)*
 
 ## Rooms
@@ -217,7 +220,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
 
 * \*Shop — A new room appears in the dungeon.
-  * Detailed Description: One shop will spawn on each floor.
+  * Detailed Description: Adds one shop to each floor when it is generated.
 
 * \*Variety — Booster Packs have 2 additional cards.
   * Detailed Description: All booster packs have two additional card choices in them.
@@ -236,6 +239,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * \*[Dungeon Card for Daydream] — 
   * Detailed Description: 
+
+* Cursed Room — A new room appears in the dungeon.
+  * Detailed Description: Adds 1 cursed room to each floor.
 
 \* *Need to add to spreadsheet and/or [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
 
