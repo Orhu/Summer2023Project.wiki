@@ -2,22 +2,23 @@
 
 10 Cards, since fast paced game means lots of card draw. 10 cards will give 2 full hands before shuffling.
 
-- Slash - [Offense] Basic melee attack, deals 1x damage. / Skeleton - An enemy appears in the dungeon.
-- Slash - [Offense] Basic melee attack, deals 1x damage. / Skeleton - An enemy appears in the dungeon.
-- Slash - [Offense] Basic melee attack, deals 1x damage. / Skeleton - An enemy appears in the dungeon.
-- Slash - [Offense] Basic melee attack, deals 1x damage. / Skeleton - An enemy appears in the dungeon.
-- Shield Bash - [Offense] Basic melee attack, deals 0.5x damage, stuns. / Slime - An enemy appears in the dungeon.
-- Shield - [Defense] Focus. Prevent all incoming damage while the button is held down (up to 3 seconds). / Rocks - New obstacles appear in the dungeon.
-- Shield - [Defense] Focus. Prevent all incoming damage while the button is held down (up to 3 seconds). / Rocks - New obstacles appear in the dungeon.
-- Shield - [Defense] Focus. Prevent all incoming damage while the button is held down (up to 3 seconds). / Rocks - New obstacles appear in the dungeon.
-- Shield - [Defense] Focus. Prevent all incoming damage while the button is held down (up to 3 seconds). / Rocks - New obstacles appear in the dungeon.
-- Parry - [Defense] Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response. / Spikes - New obstacles appear in the dungeon.
+- Slash — Basic melee attack, deals 1x damage. / Skeleton — An enemy appears in the dungeon.
+- Slash — Basic melee attack, deals 1x damage. / Skeleton — An enemy appears in the dungeon.
+- Slash — Basic melee attack, deals 1x damage. / Skeleton — An enemy appears in the dungeon.
+- Mana Bullet — Basic ranged attack, deals 1x damage. / Slime — An enemy appears in the dungeon.
+- Mana Bullet — Basic ranged attack, deals 1x damage. / Slime — An enemy appears in the dungeon.
+- Mana Bullet — Basic ranged attack, deals 1x damage. / Slime — An enemy appears in the dungeon.
+- Bomb — Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles. / Rock — An obstacle appears in the dungeon.
+- Bomb — Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles. / Rock — An obstacle appears in the dungeon.
+- Brace — Nullifies the next damage you receive. / Pit — An obstacle appears in the dungeon.
+- Refresh — Draw a new hand of cards / Shop — A new room appears in the dungeon.
 
 ## Card Descriptions
 
 ### Player
 
 - Slash: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies), 2s cooldown.
+- Bomb: Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles.
 - Shield Bash: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown.
 - Shield: Blocks all incoming attacks so long as the player holds down the button, up to 3 seconds. Nullifies all damage from all attacks (no matter how many connect during the duration of the ability), but also slows player movement to 25% of normal. Cooldown is 1.5 times the amount of time the button is held for, rounded up to the second.
 - Parry: Blocks damage from the next incoming attack that lands within 2 seconds and immediately damages whatever enemy attacked for 1.5x damage. 4s cooldown.
