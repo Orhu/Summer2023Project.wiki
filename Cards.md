@@ -123,33 +123,33 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 ## Green
 
-* \*Fortify — Gain +1 defense until the end of the encounter.
+* Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
 
-* \*Refresh — Discard your hand.
+* Refresh — Discard your hand.
   * Detailed Description: All cards in the player's hand are discarded and new cards are drawn to replace them. 3s cooldown.
 
-* \*Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
+* Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
 
 ## Black
 
-* \*Hand Cramp — You cannot play cards for 5s.
+* Hand Cramp — You cannot play cards for 5s.
   * Detailed Description: Inflicts the silence status effect on the player for 5 seconds. 0s cooldown.
 
-* \*Blood Offering — Take 1 DMG.
+* Blood Offering — Take 1 DMG.
   * Detailed Description: Take 1 DMG. 0s cooldown.
 
-* \*Exhaustion — Become exhausted for 5s.
+* Exhaustion — Become exhausted for 5s.
   * Detailed Description: Player is given the exhausted status effect for 5 seconds. 0s cooldown.
 
-* \*Misfire — Slippery. Play a random card in your hand.
+* Misfire — Slippery. Play a random card in your hand.
   * Detailed Description: Plays immediately upon it's slot being off cooldown and force-plays a random card in the player's hand. 0s cooldown.
 
-* \*Extortion — Lose 10% of your gold.
+* Extortion — Lose 10% of your gold.
   * Detailed Description: Subtracts 10% of the player's gold (rounded up to the nearest whole number) from their supply. 0s cooldown
 
-* \*Daydream — Slippery. Augment 1. Double the cooldown of the next card you play.
+* Daydream — Slippery. Augment 1. Double the cooldown of the next card you play.
   * Detailed Description: Plays immediately upon it's slot being off cooldown. Doubles the cooldown of the next card played. 0s cooldown.
 
 \* *Need to add parameters to spreadsheet, [Actions](https://github.com/Orhu/Summer2023Project/wiki/Actions), [Action Modifiers](https://github.com/Orhu/Summer2023Project/wiki/Action-Modifiers), and/or [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)*
@@ -174,16 +174,22 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Detailed Description: Adds one ticket for a bat swarm enemy into the enemy selection list. Bat swarms are a group of 6 bats. Bats will try to swarm the player and can fly over obstacles.
 
 * Phantom — An enemy appears in the dungeon.
-  * Detailed Description: Adds one ticket for a phantom enemy into the enemy selection list. Phantoms teleport every few seconds and occasionally will try to attack the player. They use an attack that is the same as the hex card.
+  * Detailed Description: Adds one ticket for a phantom enemy into the enemy selection list. Phantoms teleport every few seconds and occasionally will try to attack the player. They use an attack that is the same as the hex card. [Needs Player Card]
 
 * Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
-* \*[Enemy for Bouncy Attack] — 
+* \*[Enemy for Shield Bash (Goblin?)] — An enemy appears in the dungeon.
   * Detailed Description:
 
-* \*[Enemy for Orbiting Attack] — 
-  * Detailed Description:
+* \*[Enemy for Bubble (Passive enemy that fills the room with bubbles? Sleeping Enemy?)] — An enemy appears in the dungeon.
+  * Detailed Description: [Enemy] does not move, but shoots off bubbles in random directions every few seconds.
+
+* \*[Enemy for Poison Blade (Snake? Assassin? Spider?)] — An enemy appears in the dungeon.
+  * Detailed Description: 
+
+* \*[Enemy for Ball Lightning (Lightning Elemental?)] [RARE] — A strong enemy appears in the dungeon.
+  * Detailed Description: 
 
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
 
