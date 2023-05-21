@@ -89,7 +89,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + destroys enemy projectiles
   * Detailed Description: Creates 5 orbiting projectiles that last for 10s, each of which can destroy an enemy projectile. Each projectile is destroyed on contact with a wall, obstacle, enemy (dealing 0.5x damage to the enemy), or enemy projectile. 5s cooldown.
 
-* \*Thorny Shield — Create a wall of spinning thorns that repels enemies. Deals 0.25x damage and heavy knockback.
+* \*Thorn Shield — Create a wall of spinning thorns that repels enemies. Deals 0.25x damage and heavy knockback.
   * Chording Effect: + 1 tile of knockback
   * Detailed Description: Creates 12 orbiting projectiles with short life-time that spin very quickly and have heavy knockback. Each projectile is destroyed on contact with a wall, obstacle, or enemy. 5s cooldown.
 
