@@ -19,6 +19,6 @@
 * [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies)
 * [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)
 * [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
-* [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status Effects)
+* [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)
 
 --------------
