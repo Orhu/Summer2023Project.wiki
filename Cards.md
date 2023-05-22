@@ -185,14 +185,11 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * \*Goblin — An enemy appears in the dungeon.
   * Detailed Description: [TO DO]
 
-* \*[Enemy for Bubble (Passive enemy that fills the room with bubbles? Sleeping Enemy?)] — An enemy appears in the dungeon.
-  * Detailed Description: [Enemy] does not move, but shoots off bubbles in random directions every few seconds.
+* \*Troll — An enemy appears in the dungeon.
+  * Detailed Description: Trolls have lots of health but do not move, but shoot bouncing bubbles in random directions every few seconds.
 
-* \*[Enemy for Poison Blade (Snake? Assassin? Spider?)] — An enemy appears in the dungeon.
-  * Detailed Description: 
-
-* \*[Enemy for Ball Lightning (Lightning Elemental?)] [RARE] — A strong enemy appears in the dungeon.
-  * Detailed Description: 
+* \*Raiju [RARE] — A legendary enemy appears in the dungeon.
+  * Detailed Description: Raijus are strong enemies with a lot of health and high damage potential. Whenever the player passes within range, the Raiju will automatically fire lightning projectiles at the player every 0.25 seconds until they leave range. 
 
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
 
@@ -205,7 +202,10 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
 * Magic Turret — A new obstacle appears in the dungeon.
-  * Detailed Description: An obstacle that fires basic projectiles forward that deal 1x damage to anything they hit (including enemies).
+  * Detailed Description: An obstacle that fires basic projectiles forward that deal 1x damage to anything they hit (including enemies). Projectiles share properties with Mana Bullet's projectile.
+
+* Dart Trap — A new obstacle appears in the dungeon.
+  * Detailed Description: An obstacle that fires poisoned projectiles whenever something passes in front of it. Projectiles share properties with Poisoned Blade's projectile.
 
 * Pit — A new obstacle appears in the dungeon.
   * Detailed Description: An impassable obstacle that can only be crossed by flying entities with and projectiles.
