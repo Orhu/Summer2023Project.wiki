@@ -15,7 +15,7 @@ Discreet things that cards/enemies can do.
 * Action Type: Type of Action (used to determine further parameters) (attacks may have more than one of these types)
   * ~~Melee: Melee attacks~~ (adapt melee attacks into projectiles)
   * Projectile: Projectile Attacks
-  * Trap: Trap Attacks (i.e. attacks that leave behind hazards on the ground)
+  * ~~Trap: Trap Attacks (i.e. attacks that leave behind hazards on the ground)~~
   * Movement: Movement abilities.
 * Damage: The amount of damage being dealt
 * Damage Type: Defines the kind of damage being dealt
@@ -97,9 +97,9 @@ Discreet things that cards/enemies can do.
     * Equal: Spread between projectiles is equal (i.e., if 3 projectiles w/ spread arc of 120°, spread would be -60°, 0° (forward), 60°)
 * Spread Arc: The arc over which projectiles are initially directed (i.e. bullet spread) (0° = no spread, 120° = from -60° to 60° (0° being forward)) (bullet only)
 
-## Traps
+~~## Traps~~
 
-[TO DO]
+[CUT]
 
 ## Movement Abilities
 
