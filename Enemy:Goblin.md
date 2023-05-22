@@ -1,12 +1,12 @@
 # Overview
 
-[Overview Text]
+The goblin is a basic enemy with a ranged attack and is one of the easier enemies the player faces. Though it's projectiles can make fighting them difficult if the player doesn't have any ranged attack cards, it is quite easy to fight at range.
 
 ## Base Stats
 
 | Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
 |--------|--------|--------|---------|-------------|-------|-----------|
-| Basic  | 1 DMG  | 4 HP   | 0       | 1.5 tiles/s | 1     | None      |
+| Basic  | 1 DMG  | 2 HP   | 0       | 1.5 tiles/s | 1     | None      |
 
 # Behaviors
 
@@ -14,7 +14,7 @@ Goblins randomly walk through the level until they see the player, at which poin
 
 ## Movement
 
-Goblins walk randomly around the room, picking a random open tile (preferably ones that are far away from the goblin in order to encourage them to move around a wider range of the room) that can be pathed to from the goblin's current position and pathing to it, then picking another random tile once that tile is reached. Encountering the player within 6 tiles will cause the goblin to override their current path and change the to attack mode, where they repeatedly try to create a clear path for their spear projectiles to hit the player and attack if there exists such a path. If the player moves out of range or to a position where there isn't a clear line of attack, the goblin will try path to the last position of the player where there last was a clear line of attack. If there isn't a clear line to the player from that position, the goblin will return to it's wandering mode.
+Goblins walk randomly around the room, picking a random open tile (preferably ones that are far away from the goblin in order to encourage them to move around a wider range of the room) that can be pathed to from the goblin's current position and pathing to it, then picking another random tile once that tile is reached. Encountering the player within 4 tiles will cause the goblin to override their current path and change the to attack mode, where they repeatedly try to create a clear path for their spear projectiles to hit the player and attack if there exists such a path. If the player moves out of range or to a position where there isn't a clear line of attack, the goblin will try path to the last position of the player where there last was a clear line of attack. If there isn't a clear line to the player from that position, the goblin will return to it's wandering mode.
 
 ## Attacks
 
@@ -22,7 +22,7 @@ Goblins walk randomly around the room, picking a random open tile (preferably on
 
 | Damage    | Range   | Projectile Speed | Projectile Lifetime | Cooldown |
 |-----------|---------|------------------|---------------------|----------|
-| 1x        | 6 tiles | 3 tiles/s        | 2s                  | 1s       |
+| 1x        | 4 tiles | 3 tiles/s        | 1.33s               | 1s       |
 
 The goblin will throw a spear projectile forward that damages the player if it hits them. They will throw a spear every second when there is a clear path to hit the player from their current position.
 
