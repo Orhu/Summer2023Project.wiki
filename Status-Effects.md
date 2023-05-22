@@ -8,13 +8,15 @@ Status effects are effects that can be applied to entities by attacks and abilit
 
 ## Normal Status Effects
 
-* Burning: Suffer 1 damage every 1 second. Burn can be put out by being frozen, touching water, cards that clear status effects, etc.
-* Slowed: Reduces movement speed. 
+* Burning: Burning entities suffer ticking damage. Burn can be put out by being frozen, touching water, cards that clear status effects, etc.
+* Poisoned: Poisoned entities suffer ticking damage that increases for every stack applied.
+* Rooted: Rooted entities cannot move.
 * Silenced: Cannot play cards or attack.
-* Rooted: Cannot move.
+* Slowed: Reduces movement speed. 
+* Stunned: Stunned entities cannot move and are unable to attack/play cards (rooted and silenced).
 
 
 ## Special Status Effects
 
-* Exhausted: Exhausted entities take double damage and cannot move.
-* Intangible: Intangible entities cannot be hit by attacks or damaged.
+* Exhausted: Exhausted entities take double damage, become rooted and silenced. (only applied to self via actions)
+* Intangible: Intangible entities cannot be hit by attacks or damaged. (only applied to self via actions)
