@@ -18,9 +18,9 @@ Moles cannot move while on the surface. Moles can only move by using their dig a
 
 ### Rock Throw
 
-| Damage    | Range   | Projectile Speed |
-|-----------|---------|------------------|
-| 1x        | 4 tiles | 4 tiles/s        |
+| Damage    | Range   | Projectile Initial Velocity | Projectile Acceleration | Limit |
+|-----------|---------|-----------------------------|-------------------------|-------|
+| 1x        | 4 tiles | 4 tiles/s                   | 0 tiles/s^2             | 1/dig |
 
 When on the surface and the player is within range (even if they are behind an obstacle), the mole will throw a rock projectile at the player. It has no special properties, breaks on contact with obstacles or the player, and deals damage on hit if hitting the player.
 
