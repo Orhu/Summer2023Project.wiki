@@ -129,6 +129,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Refresh — Discard your hand.
   * Detailed Description: All cards in the player's hand are discarded and new cards are drawn to replace them. 3s cooldown.
 
+* Brace — The next time you take damage, nullify it.
+  * Detailed Description: The next hit the player takes is nullified, including damage, status effects, etc. 3s cooldown.
+
 * Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
 
