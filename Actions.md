@@ -2,6 +2,11 @@
 
 Discreet things that cards/enemies can do.
 
+**Related Pages**
+* [Action Modifiers](https://github.com/Orhu/Summer2023Project/wiki/Action-Modifiers)
+* [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
+* [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)
+
 # Actions
 
 ## General
