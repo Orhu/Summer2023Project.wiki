@@ -6,13 +6,9 @@ This page houses general information on cards, including a working list of cards
 
 ## Card Types
 
-Each card type is represented by a different color. With the exception of gray cards, cards may only be chorded with other cards of their type.
+Each card type is represented by a different color. Red cards can be chorded, all other card types cannot be.
 
-Gray: General cards that do not have a specified type. (Basic)
-
-Red: Cards that deal damage to enemies. (Offense)
-
-Blue: Cards that help the player avoid taking damage. (Defense)
+Red: Cards that deal damage to enemies or move the player around (or both!). (Attacks/Maneuvers)
 
 Green: Cards that apply buffs/debuffs. (Support)
 
@@ -44,7 +40,7 @@ Stuns: Applies the stunned status effect on target\*.
 
 ## Chording
 
-Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord cards of the same color, with the exception of gray cards, which can be chorded with cards of any color. Green cards and black cards cannot be chorded and will be played immediately when their spot is selected.
+Chording is the act of playing multiple cards from your hand simultaneously. To begin a chord, hold down the button to play a card, then press the buttons for each card to add to the chord. You can only chord together red cards, which make up the majority of the cards in the game. Green cards and black cards cannot be chorded and will be played immediately when they are selected.
 
 Cards can be chorded in 2 ways:
 * **Duplicate Cards**: When multiple of the same card are chorded together, certain values of the card's ability are multiplied by the number of cards played. For example, chording 2 slashes will result in a 2x damage slash with a 240 degree attack arc. Some cards have different duplicate chording behaviors than others, so look for notes on how those work or ask if there aren't any (because there should be). 
@@ -57,9 +53,9 @@ This list is organized by card color.
 
 Items in [square brackets] are not yet designed and are basic ideas. They appear in this list so the ideas are not lost, but please ignore them unless you're a designer.
 
-## Gray
+## ~~Gray~~
 
-[No cards yet]
+[Cut]
 
 ## Red
 
@@ -119,9 +115,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + double damage
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
 
-## Blue
+## ~~Blue~~
 
-[Potentially cut]
+[Cut]
 
 ## Green
 
