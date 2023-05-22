@@ -20,9 +20,9 @@ Trolls do not move.
 
 ### Snore
 
-| Damage    | Number of Projectiles | Projectile Initial Velocity | Projectile Acceleration       | Projectile Lifetime | Projectile Modifiers | Cooldown |
-|-----------|-----------------------|-----------------------------|-------------------------------|---------------------|----------------------|---------|
-| 1x        | 3                     | 3 tiles/s                   | -3 tiles/s/s (min. 0 tiles/s) | 5s                  | Bouncy               | 6s      |
+| Damage    | Number of Projectiles | Projectile Initial Velocity | Projectile Acceleration            | Projectile Lifetime | Projectile Modifiers | Cooldown |
+|-----------|-----------------------|-----------------------------|------------------------------------|---------------------|----------------------|---------|
+| 1x        | 3                     | 3 tiles/s                   | -3 tiles/s/s (min. vel. 0 tiles/s) | 5s                  | Bouncy               | 6s      |
 
 Snore spawns three bubble projectiles that bounce off walls and gradually slow down throughout their lifetime (starting with a velocity of 3 tiles/s which decays to 0 tiles/s over the course of 1 second). Bubbles deal damage to the player if they make contact with them and do not affect enemies.
 
