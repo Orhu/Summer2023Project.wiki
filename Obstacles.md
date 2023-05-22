@@ -15,8 +15,11 @@ In the below list, the basic behaviors of each obstacle are outlined.
 
 ### Hazards
 
-* **Magic Turrets**: Magic Turrets are hazards that fire basic projectiles forward in whatever direction they are facing. The projectile the turret fires, the time between projectiles, etc. are all values that can be adjusted. Turrets could come in several variants tied to different cards that adjust these values. 
+* **Dart Trap**: Dart Traps are a turret variant variants of turrets that fire poison blade attacks whenever an entity walks in front of them. 
+* **Magic Turrets**: Magic Turrets are a turret variant that fire Mana Bullet projectiles forward in whatever direction they are facing. 
 * **Spikes**: Spikes are hazards that damage the player when they walk into them. They cannot be destroyed. They also come in a few variants, such as spikes that can retract and activate on a time interval, or when walked over.
+
+**Note** Turrets: Turrets are a class of hazard that fire projectiles either on an interval or based on a trigger. The projectile the turret fires, the time between projectiles, the way the turret triggers, etc. are all values that can be adjusted, and so turrets come in many variants.
 
 ### Props
 
