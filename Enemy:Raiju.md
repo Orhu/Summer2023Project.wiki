@@ -20,7 +20,7 @@ The Raiju randomly wanders around the room and will not directly interact with t
 
 | Damage    | Range   | Projectile Homing | Projectile Velocity | Projectile Acceleration | Projectile Lifetime | Cooldown |
 |-----------|---------|-------------------|---------------------|-------------------------|---------------------|----------|
-| 1x        | 3 tiles | 0.05s, 100%       | 999 tiles/s         | 0 tiles/s/s (None)      | 0.05s               | 0.25s    |
+| 1x        | 3 tiles | 0.05s, 100%       | 999 tiles/s         | 0 tiles/s^2 (None)      | 0.05s               | 0.25s    |
 
 When within range, the player will repeatedly be attacked by lightning projectiles. These attacks will likely hit more often than the player can be damaged by them.
 
