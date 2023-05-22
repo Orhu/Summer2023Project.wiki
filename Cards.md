@@ -26,7 +26,9 @@ Augment n [card type]: Applies the listed effect to the next n cards played if t
 
 Focus: Playing a card while this one is active will interrupt it.
 
-Ignites: Applies the ignite status effect.
+Forget: Remove this card from your deck for the rest of the encounter.
+
+Ignites: Applies the burning status effect.
 
 Singleton n: Playing this card locks all card slots for n seconds.
 
@@ -131,6 +133,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * Brace — The next time you take damage, nullify it.
   * Detailed Description: The next hit the player takes is nullified, including damage, status effects, etc. 3s cooldown.
+
+* Omit — Forget. Forget the next card you play.
+  * Detailed Description: Remove the next card played from your deck for the rest of the encounter.
 
 * Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
