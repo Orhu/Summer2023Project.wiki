@@ -21,6 +21,7 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 ## Basic Enemies
 
 * [Bat](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Bat)
+* [Goblin](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Goblin)
 * [Imp](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Imp)
 * [Mole](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Mole)
 * [Seal](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Seal)
