@@ -182,8 +182,8 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
-* \*[Enemy for Shield Bash (Goblin?)] — An enemy appears in the dungeon.
-  * Detailed Description:
+* \*Goblin — An enemy appears in the dungeon.
+  * Detailed Description: [TO DO]
 
 * \*[Enemy for Bubble (Passive enemy that fills the room with bubbles? Sleeping Enemy?)] — An enemy appears in the dungeon.
   * Detailed Description: [Enemy] does not move, but shoots off bubbles in random directions every few seconds.
@@ -204,10 +204,10 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Spikes — New obstacles appear in the dungeon.
   * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
 
-* \*Sentry Turret — A new obstacle appears in the dungeon.
+* Magic Turret — A new obstacle appears in the dungeon.
   * Detailed Description: An obstacle that fires basic projectiles forward that deal 1x damage to anything they hit (including enemies).
 
-* \*Pit — A new obstacle appears in the dungeon.
+* Pit — A new obstacle appears in the dungeon.
   * Detailed Description: An impassable obstacle that can only be crossed by flying entities with and projectiles.
 
 \* *Need to add to spreadsheet and/or [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)*
@@ -225,7 +225,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * \*Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
   * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
 
-* \*Shop — A new room appears in the dungeon.
+* Shop — A new room appears in the dungeon.
   * Detailed Description: Adds one shop to each floor when it is generated.
 
 * Treasure Room — An additional treasure room will appear on each floor.
