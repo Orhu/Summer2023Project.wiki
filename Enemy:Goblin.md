@@ -20,9 +20,9 @@ Goblins walk randomly around the room, picking a random open tile (preferably on
 
 ### Spear Throw
 
-| Damage    | Range   | Projectile Speed | Projectile Lifetime | Cooldown |
-|-----------|---------|------------------|---------------------|----------|
-| 1x        | 4 tiles | 3 tiles/s        | 1.33s               | 1s       |
+| Damage    | Range   | Projectile Initial Velocity | Projectile Acceleration | Projectile Lifetime | Cooldown |
+|-----------|---------|-----------------------------|-------------------------|---------------------|----------|
+| 1x        | 4 tiles | 3 tiles/s                   | 0 tiles/s^2             | 1.33s               | 1s       |
 
 The goblin will throw a spear projectile forward that damages the player if it hits them. They will throw a spear every second when there is a clear path to hit the player from their current position.
 
