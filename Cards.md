@@ -228,23 +228,8 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * \*Shop — A new room appears in the dungeon.
   * Detailed Description: Adds one shop to each floor when it is generated.
 
-* \*Variety — Booster Packs have 2 additional cards.
-  * Detailed Description: All booster packs have two additional card choices in them.
-
-* \*Blood Donation — Healing Items appear more often.
-  * Detailed Description: Healing Items have a +25% chance of spawning after killing enemies.
-
-* \*[Dungeon Card for Exhaustion] — 
-  * Detailed Description:
-
-* \*[Dungeon Card for Misfire] — 
-  * Detailed Description: 
-
-* \*Midas Touch — Enemies drop more gold.
-  * Detailed Description: All gold drops are worth 25% more (rounded up)
-
-* \*[Dungeon Card for Daydream] — 
-  * Detailed Description: 
+* Treasure Room — An additional treasure room will appear on each floor.
+  * Detailed Description: Adds one treasure room to each floor when it is generated.
 
 * Cursed Room — A new room appears in the dungeon.
   * Detailed Description: Adds 1 cursed room to each floor.
@@ -276,5 +261,14 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * [Blue] Parry — Focus. Prevent damage from an incoming attack and deal 1.5x damage to the attacker in response.
   * Chording Effect: + Parry next incoming attack within 0.25s
   * Detailed Description: Blocks damage from the next incoming attack that lands within 1 seconds and immediately damages whatever enemy attacked for 1.5x damage. The player cannot move while using this ability. 4s cooldown.
+
+* [Dungeon Card] Variety — Booster Packs have 2 additional cards.
+  * Detailed Description: All booster packs have two additional card choices in them.
+
+* [Dungeon Card] Blood Donation — Healing Items appear more often.
+  * Detailed Description: Healing Items have a +25% chance of spawning after killing enemies.
+
+* [Dungeon Card] Midas Touch — Enemies drop more gold.
+  * Detailed Description: All gold drops are worth 25% more (rounded up)
 
 \* *Need to add to spreadsheet*
