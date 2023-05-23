@@ -1,12 +1,16 @@
 # Overview
 ### Team
-Design: Malcolm McDonough, Zak Lembarra
+Design: Malcolm McDonough
 
-Programming: Liam Healey, Mabel Reed
+Narrative Design: Roshelle P
+
+Programming: Liam Healey, Mabel Reed, Zak Lembarra
 
 Art: Stephie Hansen, Tina Lu
 
-Audio: Matt Callahan
+Audio Design: Matt Callahan
+
+Music: Alex Cap
 
 Production: John Kisner
 
