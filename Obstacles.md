@@ -4,6 +4,12 @@
 
 Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: chests, blockers, turrets, floor traps, and pits. Each obstacle category has a generic form that spawns when there are no cards that give guidance to the type of obstacle to spawn.
 
+Obstacles are placed into templates by category (i.e. blockers are placed in as blockers rather than specific obstacles) as "generic obstacles". They may have preferred forms, basically a specific obstacle of the category that the template wants to make the generic obstacle into. If that preferred form is not accounted for in the dungeon deck (the dungeon cards associated with the cards in the player's deck), then the obstacle will be set as the generic obstacle of it's category. If there is no preferred form for an obstacle, its form will be selected at random from the pool of cards created by all cards in the dungeon deck for obstacles of the generic obstacle's category.
+
+(OPTION: We may choose to randomly assign the obstacles based on a random selection table. This may be time consuming, so just setting each obstacle to the generic form is probably preferable.)
+
+## Obstacle Categories
+
 ### Chests
 
 Chest obstacles are obstacles that can be easily destroyed by the player with attacks and often drop pickups like hearts and gold. The generic chest obstacle is a pot [something card themed].
@@ -44,7 +50,7 @@ In the below list, the basic behaviors of each obstacle are outlined.
 
 * **Magic Turrets**: Magic Turrets are the generic turret obstacle. They a turret variant that fire Mana Bullet projectiles forward in whatever direction they are facing. 
 
-**Note** Turrets: Turrets are a class of hazard that fire projectiles either on an interval or based on a trigger. The projectile the turret fires, the time between projectiles, the way the turret triggers, etc. are all values that can be adjusted, and so turrets come in many variants.
+***Note** — Turrets fire projectiles either on an interval or based on a trigger. The projectile the turret fires, the time between projectiles, the way the turret triggers, etc. are all values that can be adjusted, and so turrets come in many variants.*
 
 ### Floor Traps
 
