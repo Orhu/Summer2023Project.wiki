@@ -8,6 +8,8 @@ Obstacles are placed into templates by category (i.e. blockers are placed in as 
 
 (OPTION: We may choose to randomly assign the obstacles based on a random selection table. This may be time consuming, so just setting each obstacle to the generic form is probably preferable.)
 
+~~Hazards, a subclass of obstacles, are features which damage or impede the player in some way. Props, another subclass of obstacles, are features that can be destroyed and may produce items, gold, or other pickups as a result.~~ [DEPRECATED]
+
 ## Obstacle Categories
 
 ### Chests
@@ -29,8 +31,6 @@ Floor traps are floor-based obstacles that the player and enemies can move over.
 ### Pits
 
 Pits are floor-based obstacles that are impassible by the player. They cannot be destroyed but can be crossed over by flying entities and projectiles. The type of pit that spawns will be the same as all connected pits (i.e., if a pool of water is the type of pit, all connected pit obstacles are pools of water). The generic pit is a pit.
-
-~~Hazards, a subclass of obstacles, are features which damage or impede the player in some way. Props, another subclass of obstacles, are features that can be destroyed and may produce items, gold, or other pickups as a result.~~
 
 # Obstacle List
 
