@@ -2,7 +2,7 @@
 ### Team
 Design: Malcolm McDonough
 
-Narrative Design: Roshelle P
+Narrative and UX Design: Roshelle P
 
 Programming: Liam Healey, Mabel Reed, Zak Lembarra
 
