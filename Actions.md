@@ -37,32 +37,7 @@ Discreet things that cards/enemies can do.
 * Chording Effect (only on red/blue cards): The action modifiers applied to non-duplicate root cards in chords.
 * Duplicate Chord Behavior (only on red/blue cards): The action modifiers applied to duplicate root cards in chords.
 
-## ~~Melee Attacks~~
 
-* ~~Hit type: The variety of hit detection the attack uses~~
-  * ~~Sweep: Hits across a sweeping arc (i.e. a sword swing)~~ (use orbiting projectile instead)
-  
-    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2248adb9-83b3-4ed2-a74b-21590d0eb915)
-
-  * ~~Poke: Hits in an arc extending outwards from the player (i.e. shield bash)~~ (use short range bullet projectile instead)
-
-    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9b0cffbf-6c04-4f62-90aa-b5c31928db7f)
-
-  * ~~Point: Hits at a point/area all at the same time~~ (use instantaneous bullet projectile spawning on point instead)
-
-    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9e6a913f-cf72-4508-8c51-7b0432ce30fa)
-
-  * ~~AOE: Hits everything within a set range of the attack~~ (use modified bomb instead)
-
-    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2d072575-c156-4d8d-98e9-4b9fbd7a8854)
-
-* ~~Targets: The number of targets that can be hit before the attack ends~~
-* ~~Attack Arc: Arc of the attack (used by poke/sweep)~~
-* ~~Attack Range: Tile Range of the attack~~
-  * ~~Sweep: Reach of the attack (i.e. length of attack hitbox)~~
-  * ~~Poke: Reach of the attack (i.e. distance from player poke reaches)~~
-  * ~~AoE: Defines the radius of the attack range~~
-  * ~~Point: Defines how far in front of the player to place the hit detection area~~
 
 ## Projectile Attacks
 
@@ -97,10 +72,6 @@ Discreet things that cards/enemies can do.
     * Equal: Spread between projectiles is equal (i.e., if 3 projectiles w/ spread arc of 120°, spread would be -60°, 0° (forward), 60°)
 * Spread Arc: The arc over which projectiles are initially directed (i.e. bullet spread) (0° = no spread, 120° = from -60° to 60° (0° being forward)) (bullet only)
 
-~~## Traps~~
-
-[CUT]
-
 ## Movement Abilities
 
 [TO DO]
@@ -129,3 +100,35 @@ All values should be able to be set such that they cannot be altered by chording
 * Phantasmal: Projectile passes through obstacles, walls, and enemies.
 * Shield: Enemy projectiles hit by this attack are destroyed.
 
+# Deprecated Stuff
+
+## ~~Melee Attacks~~
+
+* ~~Hit type: The variety of hit detection the attack uses~~
+  * ~~Sweep: Hits across a sweeping arc (i.e. a sword swing)~~ (use orbiting projectile instead)
+  
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2248adb9-83b3-4ed2-a74b-21590d0eb915)
+
+  * ~~Poke: Hits in an arc extending outwards from the player (i.e. shield bash)~~ (use short range bullet projectile instead)
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9b0cffbf-6c04-4f62-90aa-b5c31928db7f)
+
+  * ~~Point: Hits at a point/area all at the same time~~ (use instantaneous bullet projectile spawning on point instead)
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/9e6a913f-cf72-4508-8c51-7b0432ce30fa)
+
+  * ~~AOE: Hits everything within a set range of the attack~~ (use modified bomb instead)
+
+    ![image](https://github.com/Orhu/Summer2023Project/assets/49076185/2d072575-c156-4d8d-98e9-4b9fbd7a8854)
+
+* ~~Targets: The number of targets that can be hit before the attack ends~~
+* ~~Attack Arc: Arc of the attack (used by poke/sweep)~~
+* ~~Attack Range: Tile Range of the attack~~
+  * ~~Sweep: Reach of the attack (i.e. length of attack hitbox)~~
+  * ~~Poke: Reach of the attack (i.e. distance from player poke reaches)~~
+  * ~~AoE: Defines the radius of the attack range~~
+  * ~~Point: Defines how far in front of the player to place the hit detection area~~
+
+~~## Traps~~
+
+[CUT]
