@@ -28,7 +28,7 @@ Note: Imps do not deal contact damage.
 
 | Damage    | Modifiers | Range   | Projectile Initial Velocity | Projectile Acceleration | Cooldown | Exhaust Time |
 |-----------|-----------|---------|-----------------------------|-------------------------|----------|--------------|
-| 1x        | Ignites   | ∞ tiles | 4 tiles/s                   | 0 tiles/s^2             | 5s       | 5s           |
+| 1x        | Ignites   | ∞ tiles | 4 tiles/s                   | 0 tiles/s^2             | 6s       | 3s           |
 
 Fires an igniting fireball at the player whenever this attack is off cooldown and the imp is in attacking position. After firing, the imp will land and rest (exhaust time) for 5 seconds and are unable to move and take double damage. This gives the player an opportunity to attack safely.
 
