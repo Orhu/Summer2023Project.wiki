@@ -38,24 +38,38 @@ In the below list, the basic behaviors of each obstacle are outlined.
 
 ### Containers
 
-* **Pot**: Pots are the generic container obstacle. They cannot be moved through, but can be destroyed by attacks. They have a random chance of dropping items from their loot table when broken (will be added later).
+* **Pot**: Pots are the generic container obstacle. They cannot be moved through, but can be destroyed by attacks. They have a random chance of dropping items from their loot table when broken (will be documented later).
+
+* **Gold Pot**: Gold Pots are a variant of pots that drop gold only.
+
+* **Red Pot**: Red Pots are a variant of pots that drop hearts only.
+
+* **Box**: Boxes are a container obstacle. They cannot be moved through, but can be destroyed by attacks. They are guaranteed to drop an item from their loot table when broken (will be documented later).
 
 ### Blockers
 
-* **Rocks**: Rocks are the generic blocker obstacle. They cannot be moved through, but can be destroyed by anything explosive.
+* **Rock**: Rocks are the generic blocker obstacle. They cannot be moved through, but can be destroyed by anything explosive.
+
+* **Spike Rock**: Spike Rocks are a variant of rocks that deal damage to the player when contacted. Deals 0.5 hearts of damage.
 
 ### Turrets
 
 * **Dart Trap**: Dart Traps are a turret variant variants of turrets that fire poison blade attacks whenever an entity walks in front of them. 
 
-* **Magic Turrets**: Magic Turrets are the generic turret obstacle. They a turret variant that fire Mana Bullet projectiles forward in whatever direction they are facing. 
+* **Fireball Turret**: Fireball Turrets are a turret variant that shoots fireballs every 2 seconds in whatever direction they are facing.
+
+* **Magic Turret**: Magic Turrets are the generic turret obstacle. They a turret variant that fire Mana Bullet projectiles forward in whatever direction they are facing. 
 
 ***Note** — Turrets fire projectiles either on an interval or based on a trigger. The projectile the turret fires, the time between projectiles, the way the turret triggers, etc. are all values that can be adjusted, and so turrets come in many variants.*
 
 ### Floor Traps
 
-* **Spikes**: Spikes are hazards that damage the player when they walk into them. They cannot be destroyed. They also come in a few variants, such as spikes that can retract and activate on a time interval, or when walked over.
+* **Embers**: Embers are floor traps that apply a stack of the burning status effect to entities walking on them every 0.25s.
+
+* **Spider Web**: Spider webs are a floor trap that slows entities that walk over them.
+
+* **Spikes**: Spikes are floor trap that damage the player when they walk into them. They cannot be destroyed. They also come in a few variants, such as spikes that can retract and activate on a time interval, or when walked over.
 
 ### Pits
 
-* **Pits**: Pits are the generic pit obstacle. They are impassible obstacles that can only be crossed by flying entities and projectiles. They do not count as targets when hit and will never be involved in collisions with projectiles.
+* **Pit**: Pits are the generic pit obstacle. They are impassible obstacles that can only be crossed by flying entities and projectiles. They do not count as targets when hit and will never be involved in collisions with projectiles.
