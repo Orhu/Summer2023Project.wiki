@@ -2,7 +2,7 @@
 
 ## General
 
-Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: chests, blockers, turrets, floor traps, and pits. Each obstacle category has a generic form that spawns when there are no cards that give guidance to the type of obstacle to spawn.
+Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: containers, blockers, turrets, floor traps, and pits. Each obstacle category has a generic form that spawns when there are no cards that give guidance to the type of obstacle to spawn.
 
 Obstacles are placed into templates by category (i.e. blockers are placed in as blockers rather than specific obstacles) as "generic obstacles". They may have preferred forms, basically a specific obstacle of the category that the template wants to make the generic obstacle into. If that preferred form is not accounted for in the dungeon deck (the dungeon cards associated with the cards in the player's deck), then the obstacle will be set as the generic obstacle of it's category. If there is no preferred form for an obstacle, its form will be selected at random from the pool of cards created by all cards in the dungeon deck for obstacles of the generic obstacle's category.
 
@@ -12,9 +12,9 @@ Obstacles are placed into templates by category (i.e. blockers are placed in as 
 
 ## Obstacle Categories
 
-### Chests
+### Containers
 
-Chest obstacles are obstacles that can be easily destroyed by the player with attacks and often drop pickups like hearts and gold. The generic chest obstacle is a pot [something card themed].
+Container obstacles are obstacles that can be easily destroyed by the player with attacks and often drop pickups like hearts and gold. The generic container obstacle is a pot.
 
 ### Blockers
 
@@ -36,9 +36,9 @@ Pits are floor-based obstacles that are impassible by the player. They cannot be
 
 In the below list, the basic behaviors of each obstacle are outlined.
 
-### Chests
+### Containers
 
-* **Pot**: Pots are the generic chest obstacle. They cannot be moved through, but can be destroyed by attacks. They have a random chance of dropping items from their loot table when broken (will be added later).
+* **Pot**: Pots are the generic container obstacle. They cannot be moved through, but can be destroyed by attacks. They have a random chance of dropping items from their loot table when broken (will be added later).
 
 ### Blockers
 
