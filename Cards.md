@@ -239,7 +239,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Raiju [RARE] — A legendary enemy appears in the dungeon.
   * Detailed Description: Raijus are strong enemies with a lot of health and high damage potential. Whenever the player passes within range, the Raiju will automatically fire lightning projectiles at the player every 0.25 seconds until they leave range. 
 
-* \*Rats — An enemy appears in the dungeon.
+* Rats — An enemy appears in the dungeon.
   * Detailed Description: Spawns 3 rats that wander rooms at random and damage the player whenever they come into contact with them.
 
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
