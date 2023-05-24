@@ -107,6 +107,34 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + chains lightning on hit
   * Detailed Description: Creates a slow moving projectile that casts the lightning card's attack whenever it passes within 1.5 tiles of an enemy. It's chording effect has a similar effect to stacking duplicate lightning cards. 7s cooldown.
 
+* Plague Cloud — Create a cloud of sickness that poisons enemies that enter.
+  * Chording Effect: + poison
+  * Detailed Description: Creates a massive stationary bullet that applies 1 stack of poison to enemies on a 1s tick rate (enemies who are in the cloud for longer than 1 tick (1s) get hit again). The cloud dissipates after 10 seconds. 5s cooldown.
+
+* [Card] —
+  * Chording Effect:
+  * Detailed Description: 
+
+* [Card] —
+  * Chording Effect:
+  * Detailed Description:
+
+* [Card] —
+  * Chording Effect:
+  * Detailed Description:
+
+* [Card] —
+  * Chording Effect:
+  * Detailed Description:
+
+* [Card] —
+  * Chording Effect:
+  * Detailed Description:
+
+* [Card] —
+  * Chording Effect:
+  * Detailed Description:
+
 ## Green
 
 * \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
@@ -127,6 +155,33 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
+
+* [Card] —
+  * Detailed Description:
 
 ## Black
 
@@ -175,14 +230,17 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Mole — An enemy appears in the dungeon.
   * Detailed Description: Adds one ticket for a mole enemy into the enemy selection list. Moles dig under the ground and pop up from the ground to attack the player when they are in line of sight. Their attack is throwing a projectile rock at the player.
 
-* \*Goblin — An enemy appears in the dungeon.
-  * Detailed Description: [TO DO]
+* Goblin — An enemy appears in the dungeon.
+  * Detailed Description: Goblins will patrol rooms and throw spears at the player whenever they encounter them.
 
-* \*Troll — An enemy appears in the dungeon.
+* Troll — An enemy appears in the dungeon.
   * Detailed Description: Trolls have lots of health but do not move, but shoot bouncing bubbles in random directions every few seconds.
 
-* \*Raiju [RARE] — A legendary enemy appears in the dungeon.
+* Raiju [RARE] — A legendary enemy appears in the dungeon.
   * Detailed Description: Raijus are strong enemies with a lot of health and high damage potential. Whenever the player passes within range, the Raiju will automatically fire lightning projectiles at the player every 0.25 seconds until they leave range. 
+
+* \*Rats — An enemy appears in the dungeon.
+  * Detailed Description: Spawns 3 rats that wander rooms at random and damage the player whenever they come into contact with them.
 
 \* *Need to add to spreadsheet, [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) and/or write Enemy wiki page*
 
