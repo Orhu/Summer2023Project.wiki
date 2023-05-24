@@ -111,9 +111,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + poison
   * Detailed Description: Creates a massive stationary bullet that applies 1 stack of poison to enemies on a 1s tick rate (enemies who are in the cloud for longer than 1 tick (1s) get hit again). The cloud dissipates after 10 seconds. 5s cooldown.
 
-* [Card] —
-  * Chording Effect:
-  * Detailed Description: 
+* Insect Swarm — Summon a swarm of insects to attack enemies.
+  * Chording Effect: + 1x damage
+  * Detailed Description: Creates a large, homing bullet that deals ticking damage to enemies inside of it (0.25x damage every 0.5s). The swarm disperses after 10 seconds. 6s cooldown.
 
 * [Card] —
   * Chording Effect:
