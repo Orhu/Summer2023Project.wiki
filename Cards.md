@@ -131,9 +131,9 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: +2 tiles knockback
   * Detailed Description: A heavy hitting attack that targets a very small region immediately in front of the player. 4s cooldown.
 
-* [Card] —
-  * Chording Effect:
-  * Detailed Description:
+* Spectral Arrow — Phantasmal. Fire a homing bolt.
+  * Chording Effect: (+ Phantasmal)
+  * Detailed Description: Fires a homing projectile with an extremely long lifetime (basically guaranteeing it hits eventually). 4s cooldown.
 
 ## Green
 
