@@ -246,19 +246,19 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 ## Obstacles
 
-* \*Box — New obstacles appear in the dungeon.
+* Box — New obstacles appear in the dungeon.
   * Detailed Description: A container obstacle that can be destroyed by attacks and is guaranteed to drop at least one item.
 
 * Rocks — New obstacles appear in the dungeon.
   * Detailed Description: A blocker obstacle that cannot be moved through. Can be destroyed by anything explosive.
 
-* \*Spike Rock — New obstacles appear in the dungeon.
+* Spike Rock — New obstacles appear in the dungeon.
   * Detailed Description: A blocker obstacle that damages the player when they make contact with it. Can be destroyed by anything explosive. 
 
-* \*Embers — New obstacles appear in the dungeon.
+* Embers — New obstacles appear in the dungeon.
   * Detailed Description: A floor trap obstacle that repeatedly applies the burning status effect to anything that walks over it on a ticking basis (~0.25s). Can be put out by attacks.
 
-* \*Spider Webs — New obstacles appear in the dungeon.
+* Spider Webs — New obstacles appear in the dungeon.
   * Detailed Description: A floor trap obstacle that slows anything moving over it.
 
 * Spikes — New obstacles appear in the dungeon.
@@ -270,7 +270,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Dart Trap — A new obstacle appears in the dungeon.
   * Detailed Description: A turret obstacle that fires poisoned projectiles whenever something passes in front of it. Projectiles share properties with Poisoned Blade's projectile.
 
-* \*Fireball Turret — A new obstacle appears in the dungeon.
+* Fireball Turret — A new obstacle appears in the dungeon.
   * Detailed Description: A turret obstacle that fires fireball projectiles forward every few seconds.
 
 * Pit — A new obstacle appears in the dungeon.
