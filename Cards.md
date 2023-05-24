@@ -53,10 +53,6 @@ This list is organized by card color.
 
 Items in [square brackets] are not yet designed and are basic ideas. They appear in this list so the ideas are not lost, but please ignore them unless you're a designer.
 
-## ~~Gray~~
-
-[Cut]
-
 ## Red
 
 * Slash — Basic melee attack, deals 1x damage.
@@ -111,15 +107,11 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + chains lightning on hit
   * Detailed Description: Creates a slow moving projectile that casts the lightning card's attack whenever it passes within 1.5 tiles of an enemy. It's chording effect has a similar effect to stacking duplicate lightning cards. 7s cooldown.
 
+## Green
+
 * \*Strengthen Blow — Singleton 1. Augment 1, Red. If the next card you play is red, double its damage.
   * Chording Effect: + double damage
   * Detailed Description: Double the damage of the next red card played. Playing this card locks all card slots for 1 second. 3s cooldown.
-
-## ~~Blue~~
-
-[Cut]
-
-## Green
 
 * Fortify — Gain +1 defense until the end of the encounter.
   * Detailed Description: Player gets +1 to their defense stat until the end of the encounter. Can be used several times in a single encounter. 2s cooldown.
