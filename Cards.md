@@ -115,21 +115,21 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
   * Chording Effect: + 1x damage
   * Detailed Description: Creates a large, homing bullet that deals ticking damage to enemies inside of it (0.25x damage every 0.5s). The swarm disperses after 10 seconds. 6s cooldown.
 
-* [Card] —
-  * Chording Effect:
-  * Detailed Description:
+* Rewind Orb — Summon an orb that returns to where it was summoned.
+  * Chording Effect: +1s projectile lifetime
+  * Detailed Description: Creates a magic bullet projectile that decelerates until it eventually reverses the direction it is travelling, flying back in the direction it came from. 4s cooldown.
 
-* [Card] —
-  * Chording Effect:
-  * Detailed Description:
+* Fire Breath — Ignites. Breath fire onto enemies.
+  * Chording Effect: + ignites
+  * Detailed Description: Creates a stream of short range projectiles over the course of 3 seconds (+1.5s per duplicate in chord) in whatever direction the player is facing. 7s cooldown (+1.5 per duplicate in chord).
 
-* [Card] —
-  * Chording Effect:
-  * Detailed Description:
+* Burning Air — Summon a wave of heat that burns enemies.
+  * Chording Effect: + ignites
+  * Detailed Description: Creates a large projectile (3x3 tiles) that applies the burning status effect on a ticking interval to enemies within it. 5s cooldown.
 
-* [Card] —
-  * Chording Effect:
-  * Detailed Description:
+* Stagger — Deal massive short range damage.
+  * Chording Effect: +2 tiles knockback
+  * Detailed Description: A heavy hitting attack that targets a very small region immediately in front of the player. 4s cooldown.
 
 * [Card] —
   * Chording Effect:
