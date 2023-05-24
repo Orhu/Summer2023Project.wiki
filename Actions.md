@@ -99,6 +99,7 @@ All values should be able to be set such that they cannot be altered by chording
 * Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parentheses.
 * Phantasmal: Projectile passes through obstacles, walls, and enemies.
 * Shield: Enemy projectiles hit by this attack are destroyed.
+* Tick Damage: Damage is dealt on a ticking interval ("tick damage rate") based on when an enemy enters the projectile. (If it is easier, it can just tick on a regular interval that is based on when the projectile is created, though this may make the damage from tick damage projectiles less consistent)
 
 # Deprecated Stuff
 
