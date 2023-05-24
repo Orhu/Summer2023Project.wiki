@@ -246,35 +246,42 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 ## Obstacles
 
+* \*Box — New obstacles appear in the dungeon.
+  * Detailed Description: A container obstacle that can be destroyed by attacks and is guaranteed to drop at least one item.
+
 * Rocks — New obstacles appear in the dungeon.
-  * Detailed Description: An obstacle that cannot be moved through. Can be destroyed by anything explosive.
+  * Detailed Description: A blocker obstacle that cannot be moved through. Can be destroyed by anything explosive.
+
+* \*Spike Rock — New obstacles appear in the dungeon.
+  * Detailed Description: A blocker obstacle that damages the player when they make contact with it. Can be destroyed by anything explosive. 
+
+* \*Embers — New obstacles appear in the dungeon.
+  * Detailed Description: A floor trap obstacle that repeatedly applies the burning status effect to anything that walks over it on a ticking basis (~0.25s). Can be put out by attacks.
+
+* \*Spider Webs — New obstacles appear in the dungeon.
+  * Detailed Description: A floor trap obstacle that slows anything moving over it.
 
 * Spikes — New obstacles appear in the dungeon.
-  * Detailed Description: An obstacle that damages the player when stepped on. Deals half a heart of damage.
+  * Detailed Description: A floor trap obstacle that damages the player when stepped on. Deals half a heart of damage.
 
 * Magic Turret — A new obstacle appears in the dungeon.
-  * Detailed Description: An obstacle that fires basic projectiles forward that deal 1x damage to anything they hit (including enemies). Projectiles share properties with Mana Bullet's projectile.
+  * Detailed Description: A turret obstacle that fires basic projectiles forward that deal 1x damage to anything they hit (including enemies). Projectiles share properties with Mana Bullet's projectile.
 
 * Dart Trap — A new obstacle appears in the dungeon.
-  * Detailed Description: An obstacle that fires poisoned projectiles whenever something passes in front of it. Projectiles share properties with Poisoned Blade's projectile.
+  * Detailed Description: A turret obstacle that fires poisoned projectiles whenever something passes in front of it. Projectiles share properties with Poisoned Blade's projectile.
+
+* \*Fireball Turret — A new obstacle appears in the dungeon.
+  * Detailed Description: A turret obstacle that fires fireball projectiles forward every few seconds.
 
 * Pit — A new obstacle appears in the dungeon.
-  * Detailed Description: An impassable obstacle that can only be crossed by flying entities with and projectiles.
+  * Detailed Description: An impassable pit obstacle that can only be crossed by flying entities with and projectiles.
 
 \* *Need to add to spreadsheet and/or [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)*
 
 ## Rooms
-* None yet.
 
-\* *Need to add to [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)*
-
-## Dungeon Augments
-
-* \*Combat Training — Basic enemies have a +15% chance of having the "Trained" status effect.
-  * Detailed Description: Basic enemies have a +15% chance of spawning with the "Trained" status effect, doubling all their damage.
-
-* \*Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
-  * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
+* Cursed Room — A new room appears in the dungeon.
+  * Detailed Description: Adds 1 cursed room to each floor.
 
 * Shop — A new room appears in the dungeon.
   * Detailed Description: Adds one shop to each floor when it is generated.
@@ -282,8 +289,18 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Treasure Room — An additional treasure room will appear on each floor.
   * Detailed Description: Adds one treasure room to each floor when it is generated.
 
-* Cursed Room — A new room appears in the dungeon.
-  * Detailed Description: Adds 1 cursed room to each floor.
+\* *Need to add to [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)*
+
+## Dungeon Augments
+
+* Combat Training — Basic enemies have a +15% chance of having the "Trained" status effect.
+  * Detailed Description: Basic enemies have a +15% chance of spawning with the "Trained" status effect, doubling all their damage.
+
+* Monster Armor — Basic enemies have a +15% chance of having the "Armored" status effect.
+  * Detailed Description: Basic enemies have a +15% chance of spawning with the "Armored" status effect, halving all damage dealt to them.
+
+* Enhanced Pottery — New types of pots may appear in the dungeon.
+  * Detailed Description: Adds a 2% chance for red and gold pots to spawn instead of normal pots.
 
 \* *Need to add to spreadsheet and/or [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
 
