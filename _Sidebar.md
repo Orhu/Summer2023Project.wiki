@@ -20,4 +20,7 @@
 * [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
 * [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)
 
+**Helpful Pages**
+* [Glossary](https://github.com/Orhu/Summer2023Project/wiki/Glossary)
+
 --------------
