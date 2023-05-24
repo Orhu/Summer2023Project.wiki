@@ -95,7 +95,7 @@ All values should be able to be set such that they cannot be altered by chording
 
 * Bomb: Spawns a bomb (all bomb type projectiles have this effect)
 * Bouncy: (Bullet/Orbit projectiles Only) Projectile will bounce off of obstacles and walls and will only count collisions with enemies as hits.
-* Caster: Attack has a "caster radius" that scales based on projectile size. Enemies within caster radius trigger a caster attack, playing a card using the attack's projectile as a source. Once the number of caster attacks made exceeds the attack's max targets, the attack decays. Enemies can only be hit one time by a given caster projectile.
+* Spellcaster: Attack has a "spellcaster radius" that scales based on projectile size. Enemies within caster radius trigger a caster attack, playing a card using the attack's projectile as a source. Once the number of caster attacks made exceeds the attack's max targets, the attack decays. Enemies can only be hit one time by a given caster projectile.
 * Heal on Hit: Provides self-healing on landing an attack that deals damage. Amount of healing should be listed in parentheses.
 * Phantasmal: Projectile passes through obstacles, walls, and enemies.
 * Shield: Enemy projectiles hit by this attack are destroyed.
