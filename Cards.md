@@ -12,9 +12,11 @@ Red: Cards that deal damage to enemies or move the player around (or both!). (At
 
 Green: Cards that apply buffs/debuffs. (Support)
 
+[Tentative Subtype of Green] Gold: Cards that give permanent upgrades, but are removed from your deck once played. (Upgrades)
+
 Black: Cards that actively damage the player. (Curses)
 
-## Card Keywords 
+## Card Keywords
 
 Augment n [card type]: Applies the listed effect to the next n cards played if they are of the given type.
 
@@ -25,6 +27,8 @@ Focus: Playing a card while this one is active will interrupt it.
 Forget: Remove this card from your deck for the rest of the encounter.
 
 Ignites: Applies the burning status effect.
+
+Purge: Remove this card from your deck permanently when played.
 
 Singleton n: Playing this card locks all card slots for n seconds.
 
@@ -150,38 +154,53 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Brace — The next time you take damage, nullify it.
   * Detailed Description: The next hit the player takes is nullified, including damage, status effects, etc. 3s cooldown.
 
-* Omit — Forget. Forget the next card you play.
+* Spell Purge — Forget. Forget the next card you play.
   * Detailed Description: Remove the next card played from your deck for the rest of the encounter.
 
 * Origami Lotus [RARE] — Add four random chord effects to the next red or blue card you play.
   * Detailed Description: Adds four random chord effects, gathered from all cards in the game of whichever color the affected card is, and adds them onto the affected card when it is played. Potential to cause a lot of fun chaos. 5s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Heal Wounds — Heal for 1/2 hearts.
+  * Detailed Description: Instantly heals the player for 1/2 heart. If the player is at full health already, the attack fizzles. 2s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Cleanse — Cleanse all status effects.
+  * Detailed Description: Any status effects currently on the player are removed. 4s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Purifying Light — Become immune to status effects for 5s.
+  * Detailed Description: All status effects on the player as well as any applied within 5 seconds of this card being played are cleansed from the player. 8s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Repel — Push away nearby enemies.
+  * Detailed Description: Enemies within 1.5 tiles of the player (on the tile adjacent to the player's, basically) are pushed back 3 tiles. 4s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Breakthrough — Forget. Halve the cooldown of all cards in your hand.
+  * Detailed Description: Halves the cooldown of all cards that are currently in the player's hand when this card is played. Cooldown reductions are removed once the card is played. 5s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Reminisce — Shuffle your discard pile into your deck
+  * Detailed Description: The player's discard pile is shuffled back into their deck, then this card is discarded. 4s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Discovery — Select a card from your deck and add it to your hand.
+  * Detailed Description: The player picks a card from their deck (not in their discard pile) and adds it into their hand in the slot this card occupied. 3s cooldown.
 
-* [Card] —
-  * Detailed Description:
+* Research — Draw a card. If it is a red card, apply its chord effect to the next attack you play.
+  * Detailed Description: The player draws a card to fill the slot this card occupied. If that card is red, it's chord effect is applied to the next attack card played. If the attack is the same card, only it's basic chord effect is applied (not it's duplicate chord effects). 5s cooldown. 
 
-* [Card] —
-  * Detailed Description:
+* Chronostasis — Freeze time for 5s.
+  * Detailed Description: All enemies and projectiles are frozen for 5 seconds and then resume their previous behavior once the 5 seconds is up. No on-touch attacks can be triggered while time is frozen and enemy projectiles do not deal damage. 8s cooldown.
+
+* Boon of Vigor [RARE][GOLD] — Purge. Permanently increase your max health.
+  * Detailed Description: Grants the player a permanent extra heart to their max health when played. Card is destroyed on use. 1s cooldown.
+
+* Boon of Haste [RARE][GOLD] — Purge. Permanently increase your movement speed.
+  * Detailed Description: Grants the player a permanent +0.5 tile/s boost to their speed when played. Card is destroyed on use. 1s cooldown.
+
+* Boon of Might [RARE][GOLD] — Purge. Permanently increase your attack.
+  * Detailed Description: Grants the player +0.5 attack permanently when played. Card is destroyed on use. 1s cooldown.
+
+* Boon of Protection [RARE][GOLD] — Purge. Permanently increase your defense.
+  * Detailed Description: Grants the player +0.25 defense permanently when played. Card is destroyed on use. 1s cooldown.
+
+* Boon of Wisdom [RARE][GOLD] — Purge. Permanently decrease card cooldowns.
+  * Detailed Description: Grants the player a permanent 15% cooldown reduction on all cards. Card is destroyed on use. 1s cooldown.
 
 ## Black
 
@@ -236,7 +255,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Troll — An enemy appears in the dungeon.
   * Detailed Description: Trolls have lots of health but do not move, but shoot bouncing bubbles in random directions every few seconds.
 
-* Raiju [RARE] — A legendary enemy appears in the dungeon.
+* Raiju (Thunder Beast) [RARE] — A legendary enemy appears in the dungeon.
   * Detailed Description: Raijus are strong enemies with a lot of health and high damage potential. Whenever the player passes within range, the Raiju will automatically fire lightning projectiles at the player every 0.25 seconds until they leave range. 
 
 * Rats — An enemy appears in the dungeon.
@@ -302,7 +321,54 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 * Enhanced Pottery — New types of pots may appear in the dungeon.
   * Detailed Description: Adds a 2% chance for red and gold pots to spawn instead of normal pots.
 
+* Heart Theft — Enemies can pick up healing items on the ground.
+  * Detailed Description: If an enemy walks over a heart item on the ground and is not at max health, they will consume the item and heal for the appropriate amount of HP.
+
+* Contamination — Obstacles are more dangerous.
+  * Detailed Description: Status effects applied by obstacles have +50% duration
+
+* Herd Immunity — Status effects become less effective.
+  * Detailed Description: All status effects, applied by any source, have -25% duration.
+
+* Rough Surfaces — Touching the ground reduces knockback... for everything.
+  * Detailed Description: Non-flying entities gain +25% knockback resistance.
+
+* Expanding Vision — The dungeon grows larger.
+  * Detailed Description: Each floor has 3 additional normal rooms.
+
+* Obscurity — One card will not be revealed when opening booster packs.
+  * Detailed Description: One card in each booster pack will be face down when the player picks the card they want to take. This effectively makes it so that they will not know what card is there unless they pick it.
+
+* [Card] —
+  * Detailed Description: 
+
+* Bane of the Vigorous [RARE] — While this card is in your deck, all monsters have twice their normal health.
+  * Detailed Description: While Boon of Vigor is in the player's deck,  all monsters have twice their base health doubled. This effect is immediately nullified when the player plays Boon of Vigor.
+
+* Bane of the Quick [RARE] — While this card is in your deck, all monsters move and attack at twice their normal speed.
+  * Detailed Description: While Boon of Haste is in the player's deck, all monsters will have their base speed doubled and all cooldowns halved. This effect is immediately nullified when the player plays Boon of Haste.
+
+* Bane of the Mighty [RARE] — While this card is in your deck, all monsters deal twice their normal damage.
+  * Detailed Description: While Boon of Might is in the player's deck, all monsters will have their base damage doubled. This effect is immediately nullified when the player plays Boon of Might.
+
+* Bane of the Defender [RARE] — While this card is in your deck, all monsters take half damage from attacks.
+  * Detailed Description: While Boon of Protection is in the player's deck, all monsters will have their base defense doubled. This effect is immediately nullified when the player plays Boon of Protection.
+
+* Bane of the Wise [RARE] — While this card is in your deck, every monster spawns with a copy of itself.
+  * Detailed Description: While Boon of the Wise is in the player's deck, all monsters will instead be spawned two times instead of once (i.e. if a skeleton is spawned, another skeleton will be spawned in the same position immediately after. This effect is not nullified when the player plays Boon of Wisdom, but will no longer be in effect starting immediately after the current room is cleared.
+
 \* *Need to add to spreadsheet and/or [Dungeon Effects](https://github.com/Orhu/Summer2023Project/wiki/Dungeon-Effects)*
+
+## Player Effects
+
+* Overlooked Details — Unvisited rooms no longer appear on the map.
+  * Detailed Description: Usually, the player is able to see where there are rooms they haven't visited on the map as grayed out rooms. Now, those rooms no longer appear on the map at all.
+
+* Stubbornness — The most recently drawn card in your hand has +50% cooldown time.
+  * Detailed Description: Whatever card the player has most recently drawn will have a 50% longer cooldown time than normal. This effect is immediately removed when another card is drawn.
+
+* Difficult Terrain — While this card is in your deck, you have -0.5 tiles/s movement speed.
+  * Detailed Description: So long as the associated copy of Chronostasis is in the player's deck, the player suffers -0.5 tiles/s to their movement speed (to a minimum of 1 tile/s).
 
 ## Misc.
 
@@ -320,7 +386,7 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 * [Red] Shatter Earth — Shatter the ground around you. Deals 2x damage. Hit enemies become stunned.
   * Chording Effect: + destroys obstacles
-  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodable/normally destructable. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
+  * Detailed Description: A 2-tile AOE attack that damages all enemies in range and destroys any obstacles that are explodible/normally destructible. Any enemies hit by the attack that survive get a stack of stun. 7s cooldown.
 
 * [Blue] Shield — Focus. Prevent all incoming damage for 1 second.
   * Chording Effect: + Nullify attacks for 0.5s
