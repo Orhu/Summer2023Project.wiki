@@ -6,7 +6,7 @@
 
 Enemies are AI-controlled entities that the player aims to kill in order to clear the dungeon's various rooms. Enemies each have their own behaviors and stats. Enemies come in three classes: basic enemies, legendary enemies, and bosses. Basic enemies spawn in rooms and aren't very difficult to defeat. Legendary enemies are high-value enemies that are challenging to defeat, with a maximum of one legendary enemy being able to spawn in any single room. Bosses are major enemies that guard the end of each floor (as well as some other places) and are a much larger challenge than other enemies. When they are killed, enemies can drop pickups like gold or healing items, but are not guaranteed to do so.
 
-Enemies also have base stats. These stats are damage (measured in HP lost on hit, multiplied by some value for different attacks), health (measured in HP), defense (measured in points, modifies incoming damage based on a multiplier (1 defense = - 1/4 hearts to incoming damage), speed (measured in tiles/second), and value (see [Generation](https://github.com/Orhu/Summer2023Project/wiki/Enemies#generation)).
+Enemies also have base stats. These stats are damage (measured in HP lost on hit, multiplied by some value for different attacks), health (measured in HP), defense (measured in points, modifies incoming damage based on a multiplier (1 defense = -1/4 hearts to incoming damage), speed (measured in tiles/second), and value (see [Generation](https://github.com/Orhu/Summer2023Project/wiki/Enemies#generation)).
 
 ## Behaviors
 
