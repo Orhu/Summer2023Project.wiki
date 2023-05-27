@@ -1,6 +1,6 @@
 # Overview
 
-The Raiju is a legendary enemy that has a devastating lightning attack, punishing anything that comes within it's attack range. Players will have to use long=ranged attacks to defeat the Raiju, as stepping into the Raiju's range will result in a speedy death.
+The Raiju (Thunder Beast) is a legendary enemy that has a devastating lightning attack, punishing anything that comes within it's attack range. Players will have to use long=ranged attacks to defeat the Raiju, as stepping into the Raiju's range will result in a speedy death.
 
 ## Base Stats
 
