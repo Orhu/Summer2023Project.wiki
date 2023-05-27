@@ -31,7 +31,7 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 * [Troll](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Troll)
 
 ## Legendary Enemies
-* [Raiju](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Raiju)
+* [Thunder Beast](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Raiju)
 
 ## Bosses
 
