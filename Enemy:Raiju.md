@@ -6,7 +6,7 @@ The Raiju (Thunder Beast) is a legendary enemy that has a devastating lightning 
 
 | Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
 |--------|--------|--------|---------|-------------|-------|-----------|
-| Basic  | 1 DMG  | 6 HP   | 0       | 1.5 tiles/s | 6     | Legendary |
+| Basic  | 2 DMG  | 24 HP  | 0       | 2.5 tiles/s | 7     | Legendary |
 
 # Behaviors
 
