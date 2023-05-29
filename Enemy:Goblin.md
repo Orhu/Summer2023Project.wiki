@@ -4,9 +4,9 @@ The goblin is a basic enemy with a ranged attack and is one of the easier enemie
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
-|--------|--------|--------|---------|-------------|-------|-----------|
-| Basic  | 1 DMG  | 2 HP   | 0       | 1.5 tiles/s | 1     | None      |
+| Type   | Damage | Health | Defense | Speed     | Value | Modifiers |
+|--------|--------|--------|---------|-----------|-------|-----------|
+| Basic  | 2 DMG  | 12 HP  | 0       | 3 tiles/s | 1     | None      |
 
 # Behaviors
 
@@ -22,7 +22,7 @@ Goblins walk randomly around the room, picking a random open tile (preferably on
 
 | Damage    | Range   | Projectile Initial Velocity | Projectile Acceleration | Projectile Lifetime | Cooldown |
 |-----------|---------|-----------------------------|-------------------------|---------------------|----------|
-| 1x        | 4 tiles | 3 tiles/s                   | 0 tiles/s^2             | 1.33s               | 1s       |
+| 1x        | 4 tiles | 8 tiles/s                   | 0 tiles/s^2             | 0.5s                | 1s       |
 
 The goblin will throw a spear projectile forward that damages the player if it hits them. They will throw a spear every second when there is a clear path to hit the player from their current position.
 
