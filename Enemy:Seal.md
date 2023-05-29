@@ -6,7 +6,7 @@ Seals are not directly hostile to the player. Instead, they leave behind a trail
 
 | Type   | Damage | Health | Defense | Speed       | Value | Modifiers           |
 |--------|--------|--------|---------|-------------|-------|---------------------|
-| Basic  | 1 DMG  | 3 HP   | 0       | 2 tiles/s   | 2     | Traction, Ice Trail |
+| Basic  | 2 DMG  | 12 HP  | 0       | 3 tiles/s   | 2     | Traction, Ice Trail |
 
 Traction: Does not slip on ice.
 
