@@ -6,7 +6,7 @@ Rats are swarming enemies that wander rooms at random, essentially becoming mobi
 
 | Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
 |--------|--------|--------|---------|-------------|-------|-----------|
-| Basic  | 1 DMG  | 1 HP   | 0       | 5 tiles/s   | 0.33  | None      |
+| Basic  | 2 DMG  | 2 HP   | 0       | 5 tiles/s   | 0.33  | None      |
 
 # Behaviors
 
