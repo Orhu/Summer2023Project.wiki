@@ -4,9 +4,9 @@ The imp is a flying enemy that shoots burning fireballs at the player. They will
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
-|--------|--------|--------|---------|-------------|-------|-----------|
-| Basic  | 1 DMG  | 6 HP   | 0       | 6 tiles/s   | 3     | Flying    |
+| Type   | Damage | Health  | Defense | Speed      | Value | Modifiers |
+|--------|--------|---------|---------|------------|-------|-----------|
+| Basic  | 2 DMG  | 16 HP   | 0       | 12 tiles/s | 3     | Flying    |
 
 Flying: Can move through obstacles and does not trigger ground-based traps.
 
@@ -28,7 +28,7 @@ Note: Imps do not deal contact damage.
 
 | Damage    | Modifiers | Range   | Projectile Initial Velocity | Projectile Acceleration | Cooldown | Exhaust Time |
 |-----------|-----------|---------|-----------------------------|-------------------------|----------|--------------|
-| 1x        | Ignites   | ∞ tiles | 4 tiles/s                   | 0 tiles/s^2             | 6s       | 3s           |
+| 1x        | Ignites   | ∞ tiles | 10 tiles/s                  | 0 tiles/s^2             | 5s       | 3s           |
 
 Fires an igniting fireball at the player whenever this attack is off cooldown and the imp is in attacking position. After firing, the imp will land and rest (exhaust time) for 5 seconds and are unable to move and take double damage. This gives the player an opportunity to attack safely.
 
