@@ -4,9 +4,9 @@ The bat is a flying enemy that typically appear in swarms. They try to swarm the
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value | Modifiers |
-|--------|--------|--------|---------|-------------|-------|-----------|
-| Basic  | 1 DMG  | 1 HP   | 0       | 1.5 tiles/s | 0.5   | Flying    |
+| Type   | Damage | Health | Defense | Speed     | Value | Modifiers |
+|--------|--------|--------|---------|-----------|-------|-----------|
+| Basic  | 2 DMG  | 4 HP   | 0       | 5 tiles/s | 0.5   | Flying    |
 
 Flying: Can move through obstacles and does not trigger ground-based traps.
 
