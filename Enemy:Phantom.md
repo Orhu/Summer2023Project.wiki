@@ -6,7 +6,7 @@ The phantom is an enemy that moves by teleporting around the room and attacking 
 
 | Type   | Damage | Health | Defense | Speed     | Value | Modifiers |
 |--------|--------|--------|---------|-----------|-------|-----------|
-| Basic  | 1 DMG  | 2 HP   | 0       | 0 tiles/s | 2     | None      |
+| Basic  | 2 DMG  | 8 HP   | 0       | 0 tiles/s | 3     | None      |
 
 # Behaviors
 
