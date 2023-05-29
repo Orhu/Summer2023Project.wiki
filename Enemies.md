@@ -36,7 +36,7 @@ Below is a list of enemies organized by class. Each enemy has its own page where
 
 ## Bosses
 
-* [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master_of_Minions)
+* [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
 
 Tentative Ideas
 
