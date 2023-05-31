@@ -129,6 +129,8 @@ Upon clearing a room, the player will be rewarded with gold and potentially a se
 
 [Post-Prototype] Whenever the player opens a booster pack, they will be able to choose from a selection of three cards (potentially more or less based on the effects of their cards) to add to their deck. Each card will list what it does as well as a description of its Dungeon Effect (i.e., "Skeletons appear in the dungeon", "The dungeon grows larger", "Treasure appears in the dungeon depths", etc.; basically, enough to get an idea of what it does but not enough to know precisely what it does without prior knowledge). Once the player selects a card, the Dungeon Master (a computer-controlled AI) will select one of the remaining two cards to add to the Dungeon Deck. The last card is then discarded. Some sideboard items may alter the sequence in which drafting cards takes place.
 
+The player can also gain cards from shops, where they can buy cards in exchange for gold collected throughout the dungeon, and from Card Printers found after boss rooms, which allow the player to remove cards from their deck or print duplicates of cards in their deck in exchange for gold.
+
 ### Bosses
 
 Each floor's boss is determined when the floor is generated and is shown to the player when they enter each floor. A floor's boss should help guide the player's approach to building their deck throughout the floor, but can be faced with any deck to varying degrees of success, preventing the player from having to build their deck specifically to face the floor boss. As players become more familiar with the game, they will learn how to best approach each boss.
