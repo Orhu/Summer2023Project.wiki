@@ -8,7 +8,7 @@ The following guide outlines a few structural guidelines for the Assets folder o
 * Give files clear names. There should be no files named things like "HG37Sxuhe8shj.jpg".
 
 ## Naming 
-when importing art do not use snake case (all lowercase with underscores between words) for assets. You should use Pascal case (no spaces with capital letters at the start of every word) with underscores to separate out different kinds of information.
+When importing art do not use snake case (all lowercase with underscores between words) for assets. You should use Pascal case (no spaces with capital letters at the start of every word) with underscores to separate out different kinds of information.
 
 Also, don't include Sprite in the name of your assets as that information is already included in the file type.
 
