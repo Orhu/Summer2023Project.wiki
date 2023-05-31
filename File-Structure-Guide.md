@@ -7,6 +7,34 @@ The following guide outlines a few structural guidelines for the Assets folder o
 * Organize subfolders. Try to group assets used for similar things together (i.e. all scripts for the player would go into a folder called "Player" within the Scripts folder).
 * Give files clear names. There should be no files named things like "HG37Sxuhe8shj.jpg".
 
+## Naming 
+when importing art do not use snake case (all lowercase with underscores between words) for assets. You should use Pascal case (no spaces with capital letters at the start of every word) with underscores to separate out different kinds of information.
+
+Also, don't include Sprite in the name of your assets as that information is already included in the file type.
+
+In general asset names should start with what in-game thing the asset is for, then if necessary what specifically for that in-game thing the asset is, then if there are variations or multiple frames add a number.
+
+**Good file names:**
+- `Bat_IdleAnimation_1`
+- `Bat_IdleAnimation_2`
+- `Bat_IdleAnimation_3`
+- `Goblin_Spear`
+- `Goblin`
+- `Fireball_CardIcon`
+- `Fireball_Projectile`
+- `Fireball_EmberParticles`
+
+**Bad file names:**
+- `3_Bat_IdleAnimation`
+- `Goblin_Sprite`
+- `bat_idle_animation_sprite_3`
+- `bat3`
+- `Bat3`
+- `BatIdleAnimationSprite3`
+- `batidleanimationsprite3`
+- `bat idle animation sprite 3`
+- `BAT`
+
 ## Structure Breakdown
 
 The assets folder should be structured as follows:
