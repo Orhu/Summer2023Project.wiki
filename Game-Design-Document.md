@@ -30,7 +30,7 @@
 
 ## Introduction
 
-Project Card Crawler is a 3rd person top-down dungeon crawler/deck builder game. The player ventures into a dungeon to defeat the Dungeon Master, a monster with the power to change the very world around them. Within the dungeon, the player finds mysterious cards that grant them new powers, but also invoke the Dungeon Master's powers, changing the dungeon as they delve deeper within.
+Project Card Crawler is a 3rd person top-down dungeon crawler/deck builder game. The player ventures into a dungeon to defeat the Dungeon Master using magical cards with the power to create powerful spells and the power to change the very world around them. Within the dungeon, the player gathers cards and builds a deck with the Dungeon Master, who builds his own deck along with the player, invoking his powers to alter the dungeon as the player delves deeper within.
 
 ## Design Pillars
 
@@ -52,19 +52,25 @@ In each run, the player will unlock new cards, new dungeon aspects, and other ne
 
 ### Cards
 
-Throughout a run, the player will build a deck composed of cards they gather. These cards have abilities tied to them that the player can use in combat, but whenever the player takes a card, they also affect the dungeon in some way, changing the types of enemies or hazards they'll see as well as altering the way the dungeon generates.
+Throughout a run, the player will build a deck composed of cards they gather. These cards have "Player Effects", abilities tied to them that the player can use in combat, as well as a "Dungeon Effect" that has some effect on the dungeon, whether that be adding a new enemy type that can be spawned, adding new obstacles, or augmenting the way the dungeon generates by adding rooms or other features. 
+
+[Post-Prototype] Cards are gained in a card draft format. Cards are gained via booster packs found in treasure rooms throughout the dungeon. When opened, a booster pack shows the player 3 cards, allowing them to view both their Player Effect and Dungeon Effect. The player then selects one of the three cards to add to their deck. Then, of the remaining two cards, one is selected by the Dungeon Master to be added to the Dungeon Deck, causing its Dungeon Effect to immediately come into play. At the end of each floor (or as the player enters the boss room on the final floor), any unopened booster packs remaining on the floor are opened and the Dungeon Master selects a single card from each to add to the Dungeon Deck (the player does not gain any cards from these packs).
+
+This mechanic creates a few interesting strategic options for the player. By choosing to take a powerful card, the player may allow the Dungeon Master to gain an equally powerful card that makes the dungeon more difficult to explore, or by choosing a card with a powerful dungeon effect to prevent the Dungeon Master from taking it, the player may lose the opportunity to take a powerful card. This lends itself to creating a wide range of strategic approaches players can take to the game.
 
 ### Combat
 
-The player will fight against enemies throughout the dungeon, using a MOBA-esque ability system that allows the player to play each card in their hand via the number keys on the keyboard. Combat is fast paced, so cards will be represented by unique icons that allow the player to easily understand what a card does without needing to read it's text. Players will also be moving around and dodging enemy attacks as they fight.
+The player will fight against enemies throughout the dungeon, using a MOBA-esque ability system that allows the player to play each card in their hand via specific keys the keyboard. Combat is fast-paced, so cards are represented by unique icons called "Sigils" that allow the player to easily identify what cards are in their hand without needing to read the cards' text. Players will also be moving around and dodging enemy attacks as they fight.
+
+Each card in the player's deck has a "Chord Effect", an effect that can be added onto other cards when two or more are played together. This system, called Card Chording, allows the player to play combos, using multiple cards at the same time to enhance the power of a "root" card. Chorded cards inherit the behavior of the "root card", the first card played in the chord, and additional cards in a chord will each apply their chord effect onto the root card. For example, a chord with a slash attack as its root and a fireball as an additional card will act as a slash attack normally would, but it will now inflict the burning status effect on any enemies it hits thanks to the fireball card. There are different behaviors that occur when a card is chorded with a duplicate of itself, essentially "leveling up" the spell and making it dramatically stronger, moreso than chording it with another card would.
 
 ### The Dungeon
 
-The dungeon is a multi-floor labyrinth of rooms full of cards, enemies, hazards, and bosses. The dungeons generation is influenced by the cards the player takes, allowing them to have a higher degree of control over the dungeon than other titles in the genre.
+The dungeon is a multi-floor labyrinth of rooms full of cards, enemies, hazards, and bosses. The dungeons generation is influenced by the cards the Dungeon Master takes, and via the game's deck drafting system, allows the player to have a higher degree of control and understanding of the dungeon they crawl through than other titles in the genre.
 
-### Roguelike Meta Progression
+### ~~Roguelike Meta Progression~~
 
-Across runs, the player will unlock new things that they'll be able to use in future playthroughs. These unlockables will alter the way players interact with the game, giving them new ways to play and allowing them to build stronger decks in each run.
+~~Across runs, the player will unlock new things that they'll be able to use in future playthroughs. These unlockables will alter the way players interact with the game, giving them new ways to play and allowing them to build stronger decks in each run.~~ [LIKELY CUT]
 
 ***
 
@@ -74,13 +80,13 @@ Across runs, the player will unlock new things that they'll be able to use in fu
 
 The core gameplay of this game will involve players exploring a procedurally generated dungeon, fighting enemies, and gathering cards to build a deck and augment the dungeon in ways that benefit them strategically. Additionally, players will be able to unlock new cards across multiple runs, providing a means of progression across multiple runs of the game.
 
-Deck Building in the game will take a unique approach to the mechanic. Each card you get will not only have consequences on your deck, but also on the dungeon you're exploring, as the cards in your deck change how the rooms of the dungeon generate. Players will aim to collect cards that not only suit their deck, but have effects on the dungeon that benefit their current circumstances. The game relies on this relationship between building an effective deck and managing the challenges you are going to face as you move forward. A good card may come with a steep cost, one which may prove too difficult to handle if the player hasn't built their deck in a way that equips them to face it.
+Deck Building in the game will take a unique approach to the mechanic. Cards are gained via a draft system in which the player and Dungeon Master take turns picking a card from every booster pack the player opens. Each time the player takes a card, they are changing the way their deck plays and removing ways the dungeon could generate that could make it more difficult for them to win later on. Players will aim to collect cards that not only suit their deck, but also force the Dungeon Master to select cards that benefit them and make the dungeon easier. The game relies on this relationship between building an effective deck and managing the challenges you are going to face as you move forward. Taking a good card may come at a steep cost, one which may prove too difficult to handle if the player hasn't built their deck in a way that equips them to face it.
 
 The game's combat plays similarly to a MOBA game, with the player having several ability slots representing the cards in their hand which they can play to activate the card's ability, and being able to move around to dodge enemy attacks. As an alternative to a mana system, after playing a card, the slot it was in will be locked for a short time based on the played card's cooldown time. Players can also play multiple cards at once, creating synergies that can be significantly stronger than playing cards one at a time.
 
-Combat hinges on the player's ability to react quickly, both to the cards in their hand to attack effectively and the enemies they are fighting in order to not die. The player will not have time to read cards while dodging between enemies, so cards must be simple enough to understand with a single use and have an easily distinguishable icon that communicates what it will do at a quick glance. **Needs Discussion** In order to circumvent the need for precise aiming, offensive abilities will automatically hit a targeted enemy if they are within range (similarly to lock-on mechanics in Zelda or Dark Souls). This lowers the need for precision and allows the player to focus on their hand and dodging. 
+Combat hinges on the player's ability to react quickly, both to the cards in their hand to attack effectively and the enemies they are fighting in order to not die. The player will not have time to read cards while dodging between enemies, so cards must be simple enough to understand with a single use and have an easily distinguishable icon that communicates what it will do at a quick glance.
 
-Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing.
+Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex thanks to the chording system described above, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing. 
 
 Exploration, like combat, is affected by the cards in the player's deck. The player will have to build their deck not only to be powerful in combat, but also in a way that keeps the difficulty of the dungeon manageable. As each room's contents are generated when the player enters, the cards they choose have an immediate impact on the challenges they'll be facing.
 
@@ -107,9 +113,11 @@ The player character has a health bar, a set hand size (which determines how man
 
 The player builds a deck throughout each playthrough. They begin with a "starter deck" which has a number of basic cards that give basic definitions for the dungeon and give them a fair foundation to build off of as they gain new cards throughout the run. 
 
+[Post Prototype] The player builds a starter deck by drafting a series of several booster packs at the start of a run. This gives the player some control over their starting deck and the dungeon right off the bat. They gain more cards throughout their run as they open booster packs during exploration.
+
 ### The Sideboard
 
-The player also has a sideboard which contains cards that have permanent effects. Sideboard cards are given to the player as rare rewards independently from regular cards and do not effect the dungeon in any way. These function similarly to Relics in Slay the Spire. Unlike the player's deck, the sideboard has a maximum capacity, but this can be upgraded as a part of the meta-progression system.
+The player also has a sideboard which contains items that have permanent effects that dramatically alter the player's abilities. Sideboard cards are given to the player as rare rewards independently from regular cards and do not effect the dungeon in any way. These function similarly to Relics in Slay the Spire. Unlike the player's deck, the sideboard has a maximum capacity.
 
 ### Exploring the Dungeon
 
@@ -119,7 +127,7 @@ Upon clearing a room, the player will be rewarded with gold and potentially a se
 
 ### Gaining Cards
 
-Whenever the player gains a new card, they will be able to choose from a selection of three cards (potentially more or less based on the effects of their cards) to add to their deck. Each card will list what it does as well as a vague description of the effect taking it will have on the dungeon that will give the player some idea of what will happen as a result of them taking the card (i.e., "Skeletons appear in the dungeon", "The dungeon grows larger", "Treasure appears in the dungeon depths", etc.; basically, enough to get an idea of what it does but not enough to know precisely what it does without prior knowledge). Those dungeon effects will remain in play until the card is removed from the player's deck.
+[Post-Prototype] Whenever the player opens a booster pack, they will be able to choose from a selection of three cards (potentially more or less based on the effects of their cards) to add to their deck. Each card will list what it does as well as a description of its Dungeon Effect (i.e., "Skeletons appear in the dungeon", "The dungeon grows larger", "Treasure appears in the dungeon depths", etc.; basically, enough to get an idea of what it does but not enough to know precisely what it does without prior knowledge). Once the player selects a card, the Dungeon Master (a computer-controlled AI) will select one of the remaining two cards to add to the Dungeon Deck. The last card is then discarded. Some sideboard items may alter the sequence in which drafting cards takes place.
 
 ### Bosses
 
