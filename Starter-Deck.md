@@ -1,7 +1,5 @@
 # Starter Deck
 
-10 Cards, since fast paced game means lots of card draw. 10 cards will give 2 full hands before shuffling.
-
 - Slash — Basic melee attack, deals 1x damage. / Skeleton — An enemy appears in the dungeon.
 - Slash — Basic melee attack, deals 1x damage. / Skeleton — An enemy appears in the dungeon.
 - Slash — Basic melee attack, deals 1x damage. / Skeleton — An enemy appears in the dungeon.
