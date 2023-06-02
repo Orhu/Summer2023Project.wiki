@@ -10,8 +10,6 @@
 - Mana Bullet — Basic ranged attack, deals 1x damage. / Slime — An enemy appears in the dungeon.
 - Bomb — Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles. / Rock — An obstacle appears in the dungeon.
 - Bomb — Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles. / Rock — An obstacle appears in the dungeon.
-- Brace — Nullifies the next damage you receive. / Pit — An obstacle appears in the dungeon.
-- Refresh — Draw a new hand of cards / Shop — A new room appears in the dungeon.
 
 ## Card Descriptions
 
