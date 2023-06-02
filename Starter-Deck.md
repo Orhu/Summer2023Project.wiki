@@ -9,7 +9,7 @@
 - Mana Bullet — Basic ranged attack, deals 1x damage. / Slime — An enemy appears in the dungeon.
 - Mana Bullet — Basic ranged attack, deals 1x damage. / Slime — An enemy appears in the dungeon.
 - Bomb — Create a bomb on the ground where you are standing. Deals 2x damage and destroys some obstacles. / Rock — An obstacle appears in the dungeon.
-- + 2 booster packs
+- \+ 2 booster packs
 
 ## Card Descriptions
 
