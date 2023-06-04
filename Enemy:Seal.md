@@ -4,10 +4,6 @@ Seals are not directly hostile to the player. Instead, they leave behind a trail
 
 ## Base Stats
 
-| Type   | Damage | Health | Defense | Speed       | Value | Modifiers           |
-|--------|--------|--------|---------|-------------|-------|---------------------|
-| Basic  | 2 DMG  | 12 HP  | 0       | 3 tiles/s   | 2     | Traction, Ice Trail |
-
 Traction: Does not slip on ice.
 
 Ice Trail: Leaves a trail of ice on any tile it touches.
@@ -21,10 +17,6 @@ Seals will randomly move in straight lines until they collide with an obstacle/w
 ## Attacks
 
 ### On Touch
-
-| Damage    | Range   |
-|-----------|---------|
-| 1x        | 0 tiles |
 
 If the seal touches the player, deal damage.
 
