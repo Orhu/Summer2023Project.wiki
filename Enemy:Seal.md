@@ -2,8 +2,6 @@
 
 Seals are not directly hostile to the player. Instead, they leave behind a trail of ice wherever they move, making the ground slippery and more difficult for the player to navigate. Despite not being hostile, seals will still deal damage if the player walks into them and must be killed in order to clear any room they appear in.
 
-## Base Stats
-
 Traction: Does not slip on ice.
 
 Ice Trail: Leaves a trail of ice on any tile it touches.
