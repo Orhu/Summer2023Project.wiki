@@ -18,15 +18,38 @@ Black: Cards that actively damage the player. (Curses)
 
 ## Card Keywords
 
-Augment n [card type]: Applies the listed effect to the next n cards played if they are of the given type.
+Bouncy: Spell bounces off of walls and obstacles.
 
-[multiplier]x damage: Deals damage equal to the multiplier times the player's attack stat.
+Burn: Applies the burning status effect.
+
+Exhaust X: After casting this card, become exhausted for X seconds.
+
+Explosive: Spell deals explosive damage that can destroy some obstacles.
+
+Homing X: Spell has a homing strength of X. 
+
+Phantasmal: Spell can pass through obstacles.
+
+Poison: Applies the poisoned status effect.
+
+Shield: Spell's projectiles destroy incoming attacks.
+
+Slow: Applies the slowed status effect.
+
+Stun: Applies the stunned status effect.
+
+Tick: This spell applies damage repeatedly over time.
+
+
+### Currently Unused Keywords
+
+Augment n [card type]: Applies the listed effect to the next n cards played if they are of the given type.
 
 Focus: Playing a card while this one is active will interrupt it.
 
 Forget: Remove this card from your deck for the rest of the encounter.
 
-Ignites: Applies the burning status effect.
+Harmonic: This spell becomes more powerful when it is cast as a part of a chord.
 
 Purge: Remove this card from your deck permanently when played.
 
@@ -34,13 +57,7 @@ Singleton n: Playing this card locks all card slots for n seconds.
 
 Slippery: This card will be played immediately when its slot is off cooldown.
 
-Slows: Applies the slow status effect.
-
 Stuck: Applies the stuck status effect.
-
-Stuns: Applies the stunned status effect on target\*.
-
-\* *Target meaning anything that is affected by this card.*
 
 ## Chording
 
