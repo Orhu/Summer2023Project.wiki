@@ -20,7 +20,7 @@ Black: Cards that actively damage the player. (Curses)
 
 Bouncy: Spell bounces off of walls and obstacles.
 
-Burn: Applies the burning status effect.
+Burn X: Applies X stacks of the burning status effect.
 
 Exhaust X: After casting this card, become exhausted for X seconds.
 
@@ -30,13 +30,13 @@ Homing X: Spell has a homing strength of X.
 
 Phantasmal: Spell can pass through obstacles.
 
-Poison: Applies the poisoned status effect.
+Poison X: Applies X stacks of the poisoned status effect.
 
 Shield: Spell's projectiles destroy incoming attacks.
 
-Slow: Applies the slowed status effect.
+Slow X: Applies X stacks of the slowed status effect.
 
-Stun: Applies the stunned status effect.
+Stun X: Stuns hit enemies for X seconds.
 
 Tick: This spell applies damage repeatedly over time.
 
