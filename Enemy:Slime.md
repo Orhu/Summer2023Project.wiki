@@ -2,14 +2,6 @@
 
 The slime is a basic enemy that comes in several sizes. With the exception of the small slime, a slime will split into two smaller slimes when killed. When facing several larger slimes at once, this can easily become overwhelming if you attack recklessly.
 
-## Base Stats
-
-| Type   | Damage | Health | Defense | Speed     | Value | Modifiers                 |
-|--------|--------|--------|---------|-----------|-------|---------------------------|
-| Large  | 2 DMG  | 24 HP  | 0       | 2 tiles/s | 4     | Splits (2x Medium Slimes) |
-| Medium | 2 DMG  | 12 HP  | 0       | 3 tiles/s | 2     | Splits (2x Small Slimes)  |
-| Small  | 1 DMG  | 4 HP   | 0       | 6 tiles/s | 1     | None                      |
-
 # Behaviors
 
 ## Movement
@@ -19,10 +11,6 @@ Slimes must see the player in order to detect them. Slimes cannot see through so
 ## Attacks
 
 ### On Touch
-
-| Damage    | Range   |
-|-----------|---------|
-| 1x damage | 0 tiles |
 
 If the slime touches the player (via walking into them/being walked into), deal damage. While the slime is in contact with the player, it will not move.
 
