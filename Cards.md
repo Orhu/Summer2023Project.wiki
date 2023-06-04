@@ -59,13 +59,13 @@ Items in [square brackets] are not yet designed and are basic ideas. They appear
 
 ## Red
 
-* Slash — Basic melee attack, deals 1x damage.
+* Slash — Summon a spectral blade, deals 1x damage.
   * Chording Effect: + 1x damage
   * Detailed Description: Attacks in a 120 degree arc in front of the player (the player automatically faces towards targeted enemies). 2s Cooldown. Duplicate chording stacks damage and attack arc (to a max of 3 copies, after which only damage increases).
 
-* Shield Bash — Basic melee attack, deals 0.5x damage, stuns.
+* Shield Bash — Create a shielding barrier, deals 0.5x damage, stuns.
   * Chording Effect: + stuns
-  * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time).
+  * Detailed Description: Attacks in a 90 degree arc in front of the player stunning any enemies hit by the attack, 4s cooldown. Duplicate chording results in multiple subsequent shield bashes, applying stun once for each attack that lands (multiplying the stun time). Also destroys any projectiles it comes into contact with.
 
 * Fireball — Summon a fireball that deals 1x damage and ignites.
   * Chording Effect: + ignites
