@@ -2,14 +2,6 @@
 
 The bat is a flying enemy that typically appear in swarms. They try to swarm the player, flying nearby them and periodically swooping in to attack. Bats will attack more frequently the more bats there are in the room, so players should aim to take out swarms quickly.
 
-## Base Stats
-
-| Type   | Damage | Health | Defense | Speed     | Value | Modifiers |
-|--------|--------|--------|---------|-----------|-------|-----------|
-| Basic  | 2 DMG  | 4 HP   | 0       | 5 tiles/s | 0.5   | Flying    |
-
-Flying: Can move through obstacles and does not trigger ground-based traps.
-
 # Behaviors
 
 ## Movement
@@ -22,17 +14,9 @@ While within attacking range of the player (1 tile), bats will enter their attac
 
 ### Dive
 
-| Damage    | Range   | Cooldown                       |
-|-----------|---------|--------------------------------|
-| N/A       | 1 tile  | 6s, -1s/bat in room down to 2s |
-
 When surrounding the player, bats will attack the player one at a time. Bats share a cooldown for this attack, so only one bat would attack each time the attack is off cooldown. Each bat there is in the room will reduce the cooldown by 1 second to a minimum of 2 seconds.
 
 ### On Touch
-
-| Damage    | Range   |
-|-----------|---------|
-| 1x        | 0 tiles |
 
 If the bat touches the player (typically during a dive attack), deal damage.
 
