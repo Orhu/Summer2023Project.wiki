@@ -2,8 +2,6 @@
 
 The imp is a flying enemy that shoots burning fireballs at the player. They will try to move to a position 2-4 tiles away from the player and shoot fireballs at them. They do not move around constantly, though, giving the player some opportunities to attack.
 
-## Base Stats
-
 Flying: Can move through obstacles and does not trigger ground-based traps.
 
 # Behaviors
