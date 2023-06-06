@@ -30,7 +30,7 @@
 
 ## Introduction
 
-Project Card Crawler is a 3rd person top-down dungeon crawler/deck builder game. The player ventures into a dungeon to defeat the Dungeon Master using magical cards with the power to create powerful spells and the power to change the very world around them. Within the dungeon, the player gathers cards and builds a deck with the Dungeon Master, who builds his own deck along with the player, invoking his powers to alter the dungeon as the player delves deeper within.
+Cardificer is a 3rd person top-down dungeon crawler/deck builder game. The player ventures into a dungeon to defeat the Dungeon Master using magical cards with the power to create powerful spells and the power to change the very world around them. Within the dungeon, the player gathers cards and builds a deck with the Dungeon Master, who builds his own deck along with the player, invoking his powers to alter the dungeon as the player delves deeper within.
 
 ## Design Pillars
 
