@@ -143,9 +143,9 @@ Each floor's boss is determined when the floor is generated and is shown to the 
 
 Each card has a name, a description, an easily identifiable icon, and an ability attached to it. Abilities can be things like "shoot a fireball projectile at an enemy", "dash forwards", or "heal 5 HP", but could also be negative effects like "lose 1 HP", or "slow yourself for 3 seconds". 
 
-Cards also come in several different colors (currently 4): Gray, Red, Blue, Green. With the exception of Gray cards, cards may only be chorded with cards of the same color. Green cards cannot be chorded at all.
+Cards also come in several different colors (currently 3): Red, Blue, Green. Chording mechanics are only applicable to red cards, as blue cards are casted automatically upon being selected and green cards do not enter the player's hand.
 
-Gray cards (colorless cards) provide general effects that are generally unhelpful on their own and lend themselves more towards being chorded into other cards. Red cards are offensive and are used to damage enemies or apply status effects, or generally to interact with enemies or obstacles in some way (attacks, status inflicting abilities, etc.). Blue cards are defensive or skill cards and do not directly deal damage, typically interacting with the player in some way (blocking, movement abilities, etc.). Green cards are support cards and buffs/debuffs (stat boosts, buff effects, healing, card draw, etc.).
+Red cards are offensive and are used to damage enemies or apply status effects, or generally to interact with enemies or obstacles in some way (attacks, status inflicting abilities, etc.). Blue cards are buff/debuffs or support abilities that help the player in some way without directly creating an attack. Green cards are permanent upgrades that are added to the player's sideboard and have passive effects tied to them that aid the player (stat boosts, permanent buff effects, improving card draw, etc.).
 
 Some cards may incorporate aspects characteristic of cards of other colors, like an attack that also heals or a block that also deals damage. The importance of color is primarily to restrict what kinds of cards can be chorded together, since the behaviors of some cards may be difficult to translate universally to all other cards (i.e., a card that boosts damage would not be particularly useful on a dodging ability).
 
