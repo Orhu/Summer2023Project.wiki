@@ -10,9 +10,9 @@ Each card type is represented by a different color. Red cards can be chorded, al
 
 Red: Cards that deal damage to enemies or move the player around (or both!). (Attacks/Maneuvers)
 
-Green: Cards that apply buffs/debuffs. (Support)
+Blue: Cards that apply buffs/debuffs/support the player. (Support/Utility)
 
-[Tentative Subtype of Green] Gold: Cards that give permanent upgrades, but are removed from your deck once played. (Upgrades)
+Green: Permanent upgrades. (Sideboard Cards)
 
 Black: Cards that actively damage the player. (Curses)
 
