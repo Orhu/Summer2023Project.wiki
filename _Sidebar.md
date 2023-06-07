@@ -18,7 +18,7 @@
 * [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies)
 * [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)
 * [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
-* [Sideboard Items](https://github.com/Orhu/Summer2023Project/wiki/Sideboard-Items)
+* [Shops](https://github.com/Orhu/Summer2023Project/wiki/Shops)
 * [Status Effects](https://github.com/Orhu/Summer2023Project/wiki/Status-Effects)
 
 **Helpful Pages**
