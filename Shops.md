@@ -4,7 +4,7 @@ Shops are a class of special room that contain items the player can purchase usi
 
 Only one of each shop type may spawn per floor, effectively capping the number of shops that can spawn to 4. However, in order for shops to spawn at all, the dungeon deck must contain a card with one of the corresponding dungeon effects ("Raccoon's Shop", "Crow's Gallery", "Foil Forge", and "Card Printer").
 
-# Shops
+# Shop Types
 
 There are four kinds of shops in the game: Raccoon's Shop, Crow's Gallery, the Foil Forge, and the Card Printer.
 
