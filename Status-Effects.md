@@ -22,7 +22,6 @@ The duration limits on different status effects can be negated by various cards,
 * **Flowing**: Flowing entities have +0.5 tiles/s of movement speed. Each stack increases the entity's speed by an additional 0.5 tiles/s (0.5 -> 1 -> 1.5 -> ...).
 * **Fortified**: Fortified entities take half damage when hit, rounded down. Attacks that deal 1 HP instead deal 0 HP. Each stack increases the duration of the effect by 2s up to a maximum of 10s.
 * **Poisoned**: Poisoned entities suffer ticking damage that increases for every stack applied.
-* **Poisonous**: Poisonous entities apply one stack of poison status effect for each stack of poisonous on them whenever another entity touches them. If the player becomes poisonous, they do not suffer on touch damage while they are poisonous.
 * **Purified**: Purified entities cannot suffer any status effects. Each stack increases the duration of the effect by 2s up to 10s.
 * **Rooted**: Rooted entities cannot move.
 * **Silenced**: Cannot play cards or attack.
