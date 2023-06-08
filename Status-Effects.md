@@ -12,7 +12,6 @@ The duration limits on different status effects can be negated by various cards,
 
 ## Normal Status Effects
 
-* **Blazing**: Anything that comes into contact with a blazing entity suffers one stack of the burned status effect in addition to any on touch damage. Blazing entities do not take damage from on touch sources.
 * **Bleeding**: Bleeding enemies suffer ticking damage. Bleeding is automatically removed whenever the player is healed, but cannot be removed by being cleansed. Bleeding can be inflicted on purified entities.
 * **Burning**: Burning entities suffer ticking damage. Burn can be put out by being soaked or cleansed.
 * **Charged**: Entities that pass within a tile of charged entities take 1 HP of damage every second. With each stack, the range of this area increases by 1 tile and the damage rate is halved (1s -> 0.5s -> 0.25s). (Note: The Thunder Beast spawns with three permanent stacks of this status effect)
@@ -25,13 +24,14 @@ The duration limits on different status effects can be negated by various cards,
 * **Poisoned**: Poisoned entities suffer ticking damage that increases for every stack applied.
 * **Poisonous**: Poisonous entities apply one stack of poison status effect for each stack of poisonous on them whenever another entity touches them. If the player becomes poisonous, they do not suffer on touch damage while they are poisonous.
 * **Purified**: Purified entities cannot suffer any status effects. Each stack increases the duration of the effect by 2s up to 10s.
-* **Regenerating**: Regenerating entities heal 1 HP every 0.5s. Each stack of regenerating increases the amount of HP healed per tick by 1.
 * **Rooted**: Rooted entities cannot move.
 * **Silenced**: Cannot play cards or attack.
 * **Slowed**: Reduces movement speed.
 * **Soaked**: Soaked entities automatically receive 2x stacks of a status effect when inflicted. Each stack increases the duration of the effect by 2s up to 10s.
 * **Stunned**: Stunned entities cannot move and are unable to attack/play cards (rooted and silenced).
 * **Sturdy**: Sturdy entities cannot be knocked back by attacks.
+* **Thorns**: Entities with thorns deal 1 dmg to any entities that damage them with on touch attacks (not projectiles). Each stack of thorns increases the damage dealt by 1 dmg.
+* **Warmed**: Warmed entities heal 1 HP every 0.5s. Each stack of warmed increases the amount of HP healed per tick by 1.
 
 
 ## Special Status Effects
