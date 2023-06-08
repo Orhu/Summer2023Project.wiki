@@ -37,6 +37,6 @@ The duration limits on different status effects can be negated by various cards,
 ## Special Status Effects
 
 * **Charmed**: (enemies only, no bosses) Charmed enemies will attack other enemies instead of the player.
-* Exhausted: Exhausted entities become cursed, rooted, and silenced. (only applied to self via actions)
+* **Exhausted**: Exhausted entities become cursed, rooted, and silenced. (only applied to self via actions)
 * **Frightened**: (enemies only, no bosses) Frightened enemies will try to run away from the player (essentially, this just means they will move the opposite direction they normally want to).
-* Intangible: Intangible entities cannot be hit by attacks or damaged. (only applied to self via actions)
+* **Intangible**: Intangible entities cannot be hit by attacks or damaged. (only applied to self via actions)
