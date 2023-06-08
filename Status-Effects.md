@@ -19,9 +19,9 @@ The duration limits on different status effects can be negated by various cards,
 * **Chilling**: Chilling entities slow any other entity within 1 tile of them. Each stack of chilling expands this region by 1 tile.
 * **Cursed**: Cursed entities take double damage. Each stack of curse extends the duration of the status effect by 1s up to 5s. (dark-)
 * **Electrified**: Electrified entities are slowed dramatically until they make contact with another entity, at which point 2 DMG is dealt to both entities.
+* **Enlightened**: Cooldown recovery speeds are doubled while invigorated (i.e., every 1 second that passes counts as 2 seconds passing for the cooldown).
 * **Flowing**: Flowing entities have +0.5 tiles/s of movement speed. Each stack increases the entity's speed by an additional 0.5 tiles/s (0.5 -> 1 -> 1.5 -> ...).
 * **Fortified**: Fortified entities take half damage when hit, rounded down. Attacks that deal 1 HP instead deal 0 HP. Each stack increases the duration of the effect by 2s up to a maximum of 10s.
-* **Invigorated**: Cooldown recovery speeds are doubled while invigorated (i.e., every 1 second that passes counts as 2 seconds passing for the cooldown).
 * **Poisoned**: Poisoned entities suffer ticking damage that increases for every stack applied.
 * **Poisonous**: Poisonous entities apply one stack of poison status effect for each stack of poisonous on them whenever another entity touches them. If the player becomes poisonous, they do not suffer on touch damage while they are poisonous.
 * **Purified**: Purified entities cannot suffer any status effects. Each stack increases the duration of the effect by 2s up to 10s.
