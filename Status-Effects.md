@@ -16,6 +16,7 @@ The duration limits on different status effects can be negated by various cards,
 * **Burning**: Burning entities suffer ticking damage. Burn can be put out by being soaked or cleansed.
 * **Charged**: Entities that pass within a tile of charged entities take 1 HP of damage every second. With each stack, the range of this area increases by 1 tile and the damage rate is halved (1s -> 0.5s -> 0.25s). (Note: The Thunder Beast spawns with three permanent stacks of this status effect)
 * **Chilling**: Chilling entities slow any other entity within 1 tile of them. Each stack of chilling expands this region by 1 tile.
+* **Contagious**: Any enemies that pass within 1 tile of you acquire all status effects you have (including this one). (poison--)
 * **Cursed**: Cursed entities take double damage. Each stack of curse extends the duration of the status effect by 1s up to 5s. (dark-)
 * **Electrified**: Electrified entities are slowed dramatically until they make contact with another entity, at which point 2 DMG is dealt to both entities.
 * **Enlightened**: Cooldown recovery speeds are doubled while invigorated (i.e., every 1 second that passes counts as 2 seconds passing for the cooldown).
