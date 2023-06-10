@@ -1,5 +1,5 @@
 **Need to decide on roles/titles for everyone**
-* Malcolm - Concept Design, Mechanic Design, etc.
+* Malcolm - Game Concept Design, Mechanic Design, entire flippin' design, etc.
 * Zak - Enemy Programming
 * Liam - Lead Programming
 * Mabel - Programming
