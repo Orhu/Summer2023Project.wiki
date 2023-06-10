@@ -1,4 +1,6 @@
-# Version 0.1.0.0
+# Changelog
+
+## Version 0.1.0.0
 
 First build of the game
 
