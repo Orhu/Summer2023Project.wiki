@@ -1,12 +1,12 @@
 **Need to decide on roles/titles for everyone**
-* Malcolm, “Design Decider”, Technical Designer/Interim Producer (Unity), Central Time
-* Zak, Technical Designer/Programmer (Unity), Eastern Time
-* Liam, Programmer/Technical Designer (Unreal/Godot), Mountain Time
-* Mabel, Programmer/Music Composition (Unreal), Mountain Time
-* Matt, Audio Designer, Pacific Time
-* Stephie, Concept/Character Artist/Tech Artist, Pacific Time
-* Tina, Concept Artist, Pacific Time
-* Roshelle, Narrative, Eastern Time
-* Sydney, Composer, Pacific Time
-* Alex, Programmer, Pacific Time
-* John, Producer, Eastern Time
+* Malcolm - Concept Design, Mechanic Design, etc.
+* Zak - Enemy Programming
+* Liam - Lead Programming
+* Mabel - Programming
+* Alex - UI Programming
+* Matt - Audio Design
+* Sydney - Music Composition
+* Stephie - Character Art and Character Animation
+* Tina - UI Art and Environment Art
+* Roshelle - Narrative Designer
+* John - Producer
