@@ -23,5 +23,5 @@
 
 **Helpful Pages**
 * [Glossary](https://github.com/Orhu/Summer2023Project/wiki/Glossary)
-* [Team Members](https://github.com/Orhu/Summer2023Project/wiki/Team-Members)
+* [Team Members](https://github.com/Orhu/Summer2023Project/wiki/Team-Members---Credits)
 --------------
