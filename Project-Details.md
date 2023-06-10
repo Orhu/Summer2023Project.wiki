@@ -4,13 +4,13 @@ Design: Malcolm McDonough
 
 Narrative and UX Design: Roshelle P
 
-Programming: Liam Healey, Mabel Reed, Zak Lembarra
+Programming: Liam Healey, Mabel Reed, Zak Lembarra, Alex Humphries
 
 Art: Stephie Hansen, Tina Lu
 
 Audio Design: Matt Callahan
 
-Music: Alex Cap
+Music: Sydney Roberts
 
 Production: John Kisner
 
