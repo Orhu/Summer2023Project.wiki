@@ -1,5 +1,5 @@
 **Need to decide on roles/titles for everyone**
-* Malcolm - Game Concept Design, Mechanic Design, entire flippin' design, etc.
+* Malcolm - Designer
 * Zak - Enemy Programming
 * Liam - Lead Programming
 * Mabel - Programming
@@ -8,5 +8,5 @@
 * Sydney - Music Composition
 * Stephie - Character Art and Character Animation
 * Tina - UI Art and Environment Art
-* Roshelle - Narrative Designer
+* Roshelle - Narrative
 * John - Producer
