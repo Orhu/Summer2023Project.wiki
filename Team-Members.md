@@ -1,3 +1,5 @@
+**Need to decide on roles/titles for everyone**
+
 Malcolm, “Design Decider”, Technical Designer/Interim Producer (Unity), Central Time
 
 Zak, Technical Designer/Programmer (Unity), Eastern Time
