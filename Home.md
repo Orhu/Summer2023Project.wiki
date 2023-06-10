@@ -32,6 +32,8 @@
 
 [Coding Standards](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards) outlines coding standards for the project.
 
+[Release Versions](https://github.com/Orhu/Summer2023Project/wiki/Release-Versions)
+
 ### Art/Audio
 
 [Art Hub](https://github.com/Orhu/Summer2023Project/wiki/Art-Hub) is the hub for the art team.
