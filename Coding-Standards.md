@@ -1,6 +1,15 @@
 # Overview
 This will contain commenting rules, style guides, naming conventions, and best practices/tips. The goal of this guide is to make it so that we can easily use and read each other's code as easily as possible.
 
+## Table of Contents
+- [Commenting](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#commenting)
+  - [Classes, Structs, Delegates, & Enumes](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#classes-structs-delegates--enums)
+  - [Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#functions)
+  - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties)
+- [Style Guide](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#style-guide)
+- [Best Practices](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices)
+  - [Other Resources](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#other-resources)
+
 # Commenting
 Comments should be added to every class, struct, enum, function, fields, and property. Comments should always be complete sentences ending in periods.
 
