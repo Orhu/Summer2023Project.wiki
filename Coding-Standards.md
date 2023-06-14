@@ -9,6 +9,7 @@ This will contain commenting rules, style guides, naming conventions, and best p
 - [Style Guide](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#style-guide)
   - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties-1)
   - [Class Layout](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#class-layout)
+  - [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas)
   - [Misc.](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#misc)
 - [Best Practices](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices)
   - [Other Resources](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#other-resources)
