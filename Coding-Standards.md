@@ -50,6 +50,8 @@ If a property has a backing field, the comment should be on the backing field on
 
 
 # Style Guide
+This guide is a set of general rules that are far from exhaustive or perfect, if a scenario comes up where these rules don't cover your scenario or would result in your code becoming less readable, use your best judgment and choose a new standard, and drop that standard in the programming discord.
+
 ## Fields & Properties
 Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SterilizedField]`, `[NotSterilized]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/d2e5daea-fa53-4e79-8281-ef5f053254d8)
@@ -102,6 +104,16 @@ See the SaveManager.cs file for a good example.
 | `3 Line Breaks`         |
 | functionally #region 3  |
 | ect...                  |
+
+
+
+
+## Lambdas
+Lambas in C# have no extra performance costs over normal functions and thus should be used over functions if the code is only called once like in a delegate binding or Linq functions. Lambda parameters should always be explicitly typed even if the parameter is never used. Lambdas should be inlined only if they are a simple function call, variable access, or single binary operator. The {} should never be excluded when inlined.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/118418b9-ccbb-40d4-ad70-ae721a127e3f)
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/0867a44c-38f2-40c0-894e-0c4c3a56793d)
+
 
 
 
