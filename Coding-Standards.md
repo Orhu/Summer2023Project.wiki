@@ -7,11 +7,17 @@ This will contain commenting rules, style guides, naming conventions, and best p
   - [Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#functions)
   - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties)
 - [Style Guide](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#style-guide)
+  - [Class Layout](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#class-layout)
 - [Best Practices](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices)
   - [Other Resources](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#other-resources)
 
+
+
+
 # Commenting
 Comments should be added to every class, struct, enum, function, fields, and property. Comments should always be complete sentences ending in periods.
+
+
 
 ## Classes, Structs, Delegates, & Enums
 Comments for these should be formatted using the auto-generated `///` and should describe what the class(or whatever it is) is used for. ex:
@@ -38,7 +44,28 @@ If a property has a backing field, the comment should be on the backing field on
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
 
+
+
+
 # Style Guide
+## Fields & Properties
+Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SterilizedField]`, `[NotSterilized]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/d2e5daea-fa53-4e79-8281-ef5f053254d8)
+
+If a property uses an auto-generated backing field it should be declared in a single line.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/a952f70a-249f-48c0-9b16-6d918085d0ea)
+
+Otherwise the set and get functions should each be on their own lines with set coming first. Set and get functions should only be inlined if their value can be obtained through a simple function call or variable reading. When inlined set/get should use the `=>` syntax.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/33c2c67d-89dc-4dc7-b3de-42f8130deb31)
+
+If a property has a custom backing field it should be declared on the line directly above the property.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
+
+
+
 ## Class layout
 Classes should contain things in the following order with the given number of line breaks. Every element within each of the categories should have a single line break after it.
 
@@ -74,10 +101,35 @@ See the SaveManager.cs file for a good example.
 | functionally #region 3  |
 | ect...                  |
 
+
+
+
+## Misc.
+### Access Specifiers
+Access specifiers should _**always**_ be included for everything, including variables, classes, and delegates.
+
+
+### Brackets
+Brackets should always be put on a new line, unless used to return a variable or 0 param function, continue, or break.
+
+```
+if (foo)
+{
+    DoSomething();
+    DoSomethingElse();
+}
+``` 
+```
+if (foo) { return GetSomething(); }
+```
+
+
+
 # Naming Conventions
 
-# Best Practices
 
+
+# Best Practices
 ## Other resources
 Here are some videos that very well explain some core concepts and give really good advice, and are the basis for how I code. Feel free to check out the other videos by this person, but they stray a bit from these coding standards.
 * [Naming Things in Code](https://youtu.be/-J3wNP6u5YU)
