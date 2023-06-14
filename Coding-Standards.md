@@ -51,7 +51,7 @@ If a property has a backing field, the comment should be on the backing field on
 
 
 # Style Guide
-This guide is a set of general rules that are far from exhaustive or perfect, if a scenario comes up where these rules don't cover your scenario or would result in your code becoming less readable, use your best judgment and choose a new standard, and drop that standard in the programming discord.
+This guide is a set of general rules that are far from exhaustive or perfect, if a scenario comes up where these rules don't cover your scenario or would result in your code becoming less readable, use your best judgment and choose a new standard or exception, and drop that standard in the programming discord with an @Programming.
 
 ## Fields & Properties
 Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SterilizedField]`, `[NotSterilized]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
@@ -71,7 +71,7 @@ If a property has a custom backing field it should be declared on the line direc
 
 
 
-## Class layout
+## Class Layout
 Classes should contain things in the following order with the given number of line breaks. Every element within each of the categories should have a single line break after it.
 
 Regions should be used frequently and should be nested if that helps. If you are debating between creating a region and not, make one. There are two ways to structure your regions: 
