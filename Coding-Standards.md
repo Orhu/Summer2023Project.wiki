@@ -123,6 +123,9 @@ if (foo)
 if (foo) { return GetSomething(); }
 ```
 
+### Namespaces
+Everything in the project should be wrapped in the `Cardificer` namespace so that we avoid conflicts with Unity and .NET. Avoid using sub-namespaces unless absolutely necessary.
+
 
 
 # Naming Conventions
