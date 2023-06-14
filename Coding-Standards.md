@@ -39,6 +39,36 @@ If a property has a backing field, the comment should be on the backing field on
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
 
 # Style Guide
+## Class/Region layout
+Classes and regions should contain things in the following order with the given number of line breaks. Every element within each of the categories should have a single line break after it.
+
+See the SaveManager.cs file for a good example.
+| Category                |
+| ----------------------- |
+| public const Fields     |
+| private const Fields    |
+| `2 Line Breaks`         |
+| serialized public Vars  |
+| serialized private Vars |
+| `2 Line Breaks`         |
+| public static Vars      |
+| private static Vars     |
+| public Vars             |
+| private Vars            |
+| `3 Line Breaks`         |
+| public Inner Classes    |
+| private Inner Classes   |
+| `3 Line Breaks`         |
+| Constructors            |
+| public Functions        |
+| private Functions       |
+| `3 Line Breaks`         |
+| sub #region 1           |
+| `3 Line Breaks`         |
+| sub #region 2           |
+| `3 Line Breaks`         |
+| sub #region 3           |
+| ect...                  |
 
 # Naming Conventions
 
