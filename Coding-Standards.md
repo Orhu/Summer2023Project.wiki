@@ -2,6 +2,32 @@
 This will contain commenting rules, style guides, naming conventions, and best practices/tips. The goal of this guide is to make it so that we can easily use and read each other's code as easily as possible.
 
 # Commenting
+Comments should be added to every class, struct, enum, function, fields, and property. Comments should always be complete sentences ending in periods.
+
+## Classes, Structs, Delegates, & Enums
+Comments for these should be formatted using the auto-generated `///` and should describe what the class(or whatever it is) is used for. ex:
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/9b07ba8c-2db6-4f54-9fa5-14ee384349c9)
+
+
+Comments for these should always be added unless only used for a single private serialized variable to make the inspector view more user-friendly like this PlayTime enum:
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/df5a3f6d-026c-4b83-9536-f24a3f4379eb)
+
+
+## Functions
+Functions should always be commented using the auto-generated `///` comments. The summary should describe what the function does, but avoid explanations of parameters, or when and how the function is used. The parameter descriptions should describe how the parameter values affect what the function does, and any restrictions on the parameter values. Make sure to add spaces after the period on parameter descriptions and similar.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/8079009c-ab37-4cc7-a69c-be79bbbedb03)
+
+## Fields & Properties
+Fields and properties should be commented using a single-line comment, and should describe the data stored. If it is serialized a tooltip attribute should be used instead of a comment. When possible any value restrictions should be specified using attributes instead of being described in comments.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/e90c8867-fe0e-44c8-977c-e82d9ada68e0)
+
+If a property has a backing field, the comment should be on the backing field only.
+
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
 
 # Style Guide
 
