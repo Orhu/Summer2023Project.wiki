@@ -53,7 +53,9 @@ If a property has a backing field, the comment should be on the backing field on
 ## In Your Code
 In general, you do not need to comment the actual functional part of your code; however, there are a few scenarios where commenting can be helpful. 
 * Comments explaining your logic should be added when you have a particularly long line of code, or are using a complex math function. 
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/cc401d0a-9e38-487c-9005-47d3e26b69de)
 * Comments explaining what a lambda does and its parameters should be added if the lambda is too complex to be inlined. (See [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas))
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/f99e922a-c0d2-4d05-b133-7776de1fcebe)
 * Comments delineating blocks of related code within a single function. For example:
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/3e37ee09-f095-45c4-bf82-670993da7e75)
 
