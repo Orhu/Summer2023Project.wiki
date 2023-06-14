@@ -6,6 +6,7 @@ This will contain commenting rules, style guides, naming conventions, and best p
   - [Classes, Structs, Delegates, & Enumes](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#classes-structs-delegates--enums)
   - [Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#functions)
   - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties)
+  - [In Your Code](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#in-your-code)
 - [Style Guide](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#style-guide)
   - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties-1)
   - [Class Layout](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#class-layout)
@@ -46,6 +47,15 @@ Fields and properties should be commented using a single-line comment, and shoul
 If a property has a backing field, the comment should be on the backing field only.
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
+
+
+
+## In Your Code
+In general, you do not need to comment the actual functional part of your code; however, there are a few scenarios where commenting can be helpful. 
+* Comments explaining your logic should be added when you have a particularly long line of code, or are using a complex math function. 
+* Comments explaining what a lambda does and its parameters should be added if the lambda is too complex to be inlined. (See [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas))
+* Comments delineating blocks of related code within a single function. For example:
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/3e37ee09-f095-45c4-bf82-670993da7e75)
 
 
 
