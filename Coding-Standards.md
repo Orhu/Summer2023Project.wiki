@@ -39,8 +39,12 @@ If a property has a backing field, the comment should be on the backing field on
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
 
 # Style Guide
-## Class/Region layout
-Classes and regions should contain things in the following order with the given number of line breaks. Every element within each of the categories should have a single line break after it.
+## Class layout
+Classes should contain things in the following order with the given number of line breaks. Every element within each of the categories should have a single line break after it.
+
+Regions should be used frequently and should be nested if that helps. If you are debating between creating a region and not, make one. There are two ways to structure your regions: 
+* To separate chunks of each of the below categories into related categories but without changing the order of categories. For example, if you have a bunch of variables relating to movement and physics on a projectile you should wrap them all in a region.
+* To group functions and variables only used by those functions by grouping them together into what I'll call a functionality region. This will change the order of things; however, within a functionality region things will be organized as if they are within an inner class. An example of this could be creating a region for an interface implementation that requires you to make variables not used throughout the rest of the class, and putting those variables at the top of the region.
 
 See the SaveManager.cs file for a good example.
 | Category                |
@@ -63,11 +67,11 @@ See the SaveManager.cs file for a good example.
 | public Functions        |
 | private Functions       |
 | `3 Line Breaks`         |
-| sub #region 1           |
+| functionally #region 1  |
 | `3 Line Breaks`         |
-| sub #region 2           |
+| functionally #region 2  |
 | `3 Line Breaks`         |
-| sub #region 3           |
+| functionally #region 3  |
 | ect...                  |
 
 # Naming Conventions
