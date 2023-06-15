@@ -7,6 +7,7 @@ Fonts without Italics
 * [Changa](https://fonts.google.com/specimen/Changa?preview.text=Cardificer%20CARDIFICER%20Summon%20arrow%20that%20hurts&preview.text_type=custom&category=Sans+Serif,Handwriting)
 * [Berkshire Swash](https://fonts.google.com/specimen/Berkshire+Swash?preview.text=CARDIFICER%20Cardificer%20Summon%20arrow%20that%20hurts%20and%20also%20poisons%20you&preview.text_type=custom&category=Sans+Serif,Handwriting)
 * [Ubuntu Condensed](https://fonts.google.com/specimen/Ubuntu+Condensed?preview.text=Summon%20arrow%20that%20hurts%20and%20also%20poisons%20you&preview.text_type=custom&category=Sans+Serif,Handwriting)
+(Good for card text)
 
 
 _Fonts with Italics_
