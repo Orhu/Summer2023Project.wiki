@@ -13,6 +13,7 @@ This will contain commenting rules, style guides, naming conventions, and best p
   - [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas)
   - [Misc.](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#misc)
 - [Best Practices & Tips](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices--tips)
+  - [Useful C# Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#useful-c-functions)
   - [Other Resources](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#other-resources)
 
 
