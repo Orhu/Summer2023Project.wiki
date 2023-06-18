@@ -12,7 +12,7 @@ This will contain commenting rules, style guides, naming conventions, and best p
   - [Class Layout](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#class-layout)
   - [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas)
   - [Misc.](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#misc)
-- [Best Practices](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices)
+- [Best Practices & Tips](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices--tips)
   - [Other Resources](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#other-resources)
 
 
@@ -157,12 +157,34 @@ if (foo) { return GetSomething(); }
 Everything in the project should be wrapped in the `Cardificer` namespace so that we avoid conflicts with Unity and .NET. Avoid using sub-namespaces unless absolutely necessary.
 
 
+### Naming Conventions
+In our project, we use only use `PascalCase`, `camelCase`, `_camelCase`, and `SCREAMING_SNAKE_CASE`. 
+* `PascalCase` is the default, so if something is not explicitly mentioned here then it should be named using `PascalCase`. 
+* `camelCase` is used for all properties and fields by default. 
+* `_camelCase` is used only for backing fields. A backing field is a private field that is **only** ever used within the get and set methods of a single property.
+* `SCREAMING_SNAKE_CASE` is used only for const fields.
 
-# Naming Conventions
+### Things to Avoid
+* When declaring variables do not use `var` as it makes things harder to read.
 
+# Best Practices & Tips
+## Useful C# Functions
+Here is a list of useful C# things, if you stumble across a neat feature, please add it here and @programming on the discord.
 
+### Declaring Variables in `if` Statements
+In C# it is possible to create variables inside statements while checking for type and validity by using [C#7's Pattern Matching](https://blogs.msdn.microsoft.com/dotnet/2017/03/09/new-features-in-c-7-0/) (A very powerful tool with many other uses) using the following syntax:
+```
+if (varToTest is Type localVar)
+{
+    localVar.DoSomething();
+}
+```
+Ex:
 
-# Best Practices
+![image](https://github.com/Orhu/Summer2023Project/assets/56327428/5eec6edb-b24d-4cbb-a0f0-16a457bc61eb)
+
+Note: There are other syntaxes like `if (varToTest is { } localVar)` and `if (varToTest is var localVar)`, but I would avoid using them as they make this already somewhat hard-to-read pattern even harder to read.
+
 ## Other resources
 Here are some videos that very well explain some core concepts and give really good advice, and are the basis for how I code. Feel free to check out the other videos by this person, but they stray a bit from these coding standards.
 * [Naming Things in Code](https://youtu.be/-J3wNP6u5YU)
