@@ -70,7 +70,8 @@ In general, you do not need to comment the actual functional part of your code; 
 This guide is a set of general rules that are far from exhaustive or perfect, if a scenario comes up where these rules don't cover your scenario or would result in your code becoming less readable, use your best judgment and choose a new standard or exception, and drop that standard in the programming discord with an @Programming.
 
 ## Fields & Properties
-Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SerializeField]`, `[NotSerialize]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
+Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SerializeField]`, `[NonSerialized]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
+
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/d2e5daea-fa53-4e79-8281-ef5f053254d8)
 
 If a property uses an auto-generated backing field it should be declared in a single line.
