@@ -162,7 +162,7 @@ Everything in the project should be wrapped in the `Cardificer` namespace so tha
 ### Naming Conventions
 In our project, we use only use `PascalCase`, `camelCase`, `_camelCase`, and `SCREAMING_SNAKE_CASE`. 
 * `PascalCase` is the default, so if something is not explicitly mentioned here then it should be named using `PascalCase`. 
-* `camelCase` is used for all properties and fields by default. 
+* `camelCase` is used for all properties, fields, and local variables by default. 
 * `_camelCase` is used only for backing fields. A backing field is a private field that is **only** ever used within the get and set methods of a single property.
 * `SCREAMING_SNAKE_CASE` is used only for const fields.
 
