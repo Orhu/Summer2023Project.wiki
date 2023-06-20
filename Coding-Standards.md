@@ -5,10 +5,10 @@ This will contain commenting rules, style guides, naming conventions, and best p
 - [Commenting](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#commenting)
   - [Classes, Structs, Delegates, & Enumes](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#classes-structs-delegates--enums)
   - [Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#functions)
-  - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties)
+  - [Fields, Properties, & Local Variables](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields-properties--local-variables)
   - [In Your Code](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#in-your-code)
 - [Style Guide](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#style-guide)
-  - [Fields & Properties](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields--properties-1)
+  - [Fields, Properties, & Local Variables](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields-properties--local-variables-1)
   - [Class Layout](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#class-layout)
   - [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas)
   - [Misc.](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#misc)
@@ -69,7 +69,7 @@ In general, you do not need to comment the actual functional part of your code; 
 # Style Guide
 This guide is a set of general rules that are far from exhaustive or perfect, if a scenario comes up where these rules don't cover your scenario or would result in your code becoming less readable, use your best judgment and choose a new standard or exception, and drop that standard in the programming discord with an @Programming.
 
-## Fields & Properties
+## Fields, Properties, & Local Variables
 Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SerializeField]`, `[NonSerialized]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/d2e5daea-fa53-4e79-8281-ef5f053254d8)
