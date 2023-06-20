@@ -40,7 +40,7 @@ Functions should always be commented using the auto-generated `///` comments. Th
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/8079009c-ab37-4cc7-a69c-be79bbbedb03)
 
-## Fields & Properties
+## Fields, Properties, & Local Variables
 Fields and properties should be commented using a single-line comment, and should describe the data stored. If it is serialized a tooltip attribute should be used instead of a comment. When possible any value restrictions should be specified using attributes instead of being described in comments.
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/e90c8867-fe0e-44c8-977c-e82d9ada68e0)
