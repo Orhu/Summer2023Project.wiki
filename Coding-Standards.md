@@ -36,7 +36,7 @@ Comments for these should always be added unless only used for a single private 
 
 
 ## Functions
-Functions should always be commented using the auto-generated `///` comments. The summary should describe what the function does, but avoid explanations of parameters, or when and how the function is used. The parameter descriptions should describe how the parameter values affect what the function does, and any restrictions on the parameter values. Make sure to add spaces after the period on parameter descriptions and similar.
+Functions should always be commented using the auto-generated `///` comments. The summary should describe what the function does, but save explanations of parameters for the parameter section of the comment, or when and how the function is used. The parameter descriptions should describe how the parameter values affect what the function does, and any restrictions on the parameter values. Make sure to add spaces after the period on parameter descriptions and similar.
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/8079009c-ab37-4cc7-a69c-be79bbbedb03)
 
