@@ -10,15 +10,15 @@ There are four kinds of shops in the game: Raccoon's Shop, Crow's Gallery, the F
 
 ## Raccoon's Shop
 
-Raccoon's Shop sells 3 things: pickups (hearts), cards, and card sleeves. Raccoon's Shop is the only source of card sleeves in the game, which are upgrades for cards that permanently apply different chord effects onto the card placed in them when it is used as the root of a chord. There is a card sleeve for each red card, as well as a few additional ones that are not associated with any card and only red cards can be placed into sleeves. 
+Raccoon's Shop is a reliable source of stat boosts in the game. The Raccoon sells pickups like hearts, cards, and stat boosting items that raise max health, attack, movement speed, and cooldown rate. The shop sells 5 items at a time, 2 of which are always stat boosting items, 1 of which is always a full heart (and refreshes when the player buys it, allowing the player an unlimited source of hearts so long as they have gold to buy them), and the remaining 2 are a two single cards.
 
 ## Crow's Gallery
 
-Crow's Gallery sells special booster packs that the player is able to keep as many cards from as they want, but also will buy various cards from the player based on the Crow's Buylist. If the player has a card in the Crow's Buylist, the Crow will offer to buy the card off of the player for it's value. The crow will not buy any card, rather only buying cards that he is actively seeking, which is decided based on the cards in the player's deck during floor generation.
+Crow's Gallery sells special booster packs that the player is able to keep as many cards from as they want, but also will buy various cards from the player based on the Crow's Buylist which is generated when the player enters the shop for the first time. The Crow's Buylist is consists of 3 cards, two of which are random non-rare cards, and the third a rare card, either chosen from the rare cards in the player's deck or randomly if the player has no rare cards. If the player has a card in the Buylist, they can sell it for its sell value, determined by the card's base value minus 5% of its value for each time it has been played, up to a maximum of 80%. The Crow will only buy cards on the Buylist.
 
-## The Foil Forge
+## ~~The Foil Forge~~ [CUT]
 
-The Foil Forge is a shop where the player can upgrade ("foil") their cards, increasing their power in various ways. This comes at a flat cost to the player. Cards can only be foiled one time.
+~~The Foil Forge is a shop where the player can upgrade ("foil") their cards, increasing their power in various ways. This comes at a flat cost to the player. Cards can only be foiled one time.~~
 
 ## The Card Printer
 
