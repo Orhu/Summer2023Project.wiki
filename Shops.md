@@ -10,7 +10,7 @@ There are three kinds of shops in the game: Raccoon's Shop, Crow's Gallery, and 
 
 ## Raccoon's Shop
 
-Raccoon's Shop is a reliable source of stat boosts in the game. The Raccoon sells pickups like hearts, cards, and stat boosting items that raise max health, attack, movement speed, and cooldown rate. The shop sells 5 items at a time, 2 of which are always stat boosting items, 1 of which is always a full heart (and refreshes when the player buys it, allowing the player an unlimited source of hearts so long as they have gold to buy them), and the remaining 2 are a two single cards.
+Raccoon's Shop is a reliable source of stat boosts in the game. The Raccoon sells pickups like hearts, cards, and stat boosting items that raise max health, attack, movement speed, and cooldown rate. The shop sells 5 items at a time, 2 of which are always stat boosting items, 1 of which is always a full heart (and refreshes when the player buys it, allowing the player an unlimited source of hearts so long as they have gold to buy them), and the remaining 2 are a two single cards picked randomly from the pool of all unlocked cards (including rare cards).
 
 ## Crow's Gallery
 
