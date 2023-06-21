@@ -14,7 +14,7 @@ Raccoon's Shop is a reliable source of stat boosts in the game. The Raccoon sell
 
 ## Crow's Gallery
 
-Crow's Gallery sells special booster packs that the player is able to keep as many cards from as they want, but also will buy various cards from the player based on the Crow's Buylist which is generated when the player enters the shop for the first time. The Crow's Buylist is consists of 3 cards, two of which are random non-rare cards, and the third a rare card, either chosen from the rare cards in the player's deck or randomly if the player has no rare cards. If the player has a card in the Buylist, they can sell it for its sell value, determined by the card's base value minus 5% of its value for each time it has been played, up to a maximum of 80%. The Crow will only buy cards on the Buylist.
+Crow's Gallery sells special booster packs that the player is able to keep as many cards from as they want, but also will buy various cards from the player based on the Crow's Buylist which is generated when the player enters the shop for the first time. The Crow's Buylist is consists of 3 cards, two of which are random cards, and the third a random card from the player's deck. If the player has a card in the Buylist, they can sell it for 50% of its value. The Crow will only buy cards on the Buylist.
 
 ## ~~The Foil Forge~~ [CUT]
 
