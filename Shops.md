@@ -6,7 +6,7 @@ Only one shop may spawn per floor, effectively capping the number of shops that 
 
 # Shop Types
 
-There are four kinds of shops in the game: Raccoon's Shop, Crow's Gallery, the Foil Forge, and the Card Printer.
+There are three kinds of shops in the game: Raccoon's Shop, Crow's Gallery, and the Card Printer.
 
 ## Raccoon's Shop
 
