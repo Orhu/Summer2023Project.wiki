@@ -22,4 +22,4 @@ Crow's Gallery sells special booster packs that the player is able to keep as ma
 
 ## The Card Printer
 
-The Card Printer is a shop found in the post-boss room of each floor so long as the dungeon effect "Card Printer" is in play. The Card Printer allows the player to both remove cards from their deck and duplicate cards already in their deck, both in exchange for some gold.
+The Card Printer is a shop found in the post-boss room of each floor. The Card Printer allows the player to both remove cards from their deck and duplicate cards already in their deck, both in exchange for some gold.
