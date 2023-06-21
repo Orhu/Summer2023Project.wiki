@@ -2,7 +2,7 @@
 
 Shops are a class of special room that contain items the player can purchase using the gold they have collected while exploring the dungeon. There are three kinds of shops that spawn as special rooms in the dungeon and one shop which is found in the post-boss room on each floor, each of which serves a different purpose. 
 
-Only one of each shop type may spawn per floor, effectively capping the number of shops that can spawn to 4. However, in order for shops to spawn at all, the dungeon deck must contain a card with one of the corresponding dungeon effects ("Raccoon's Shop", "Crow's Gallery", "Foil Forge", and "Card Printer").
+Only one shop may spawn per floor, effectively capping the number of shops that can spawn to 2, with one spawning in the post-boss room of each floor. However, some dungeon effects (i.e. Marketplace) allow for all three shop types to spawn on a single floor.
 
 # Shop Types
 
