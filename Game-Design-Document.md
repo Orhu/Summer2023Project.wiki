@@ -164,7 +164,7 @@ There are also dungeon cards that alter the dungeon. These cards are selected at
 
 ## Controls
 
-Here is a general overview of the controls
+Here is a general overview of the controls:
 - W/A/S/D = Move
 - Mouse = Aim (via cursor on screen)
 - LShift/Q/E/R OR 1/2/3/4 = Select card (corresponds to hand slots ordered left to right)
