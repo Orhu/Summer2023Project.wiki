@@ -14,82 +14,68 @@ Enemies also have base stats. These stats are damage, health, and speed. These s
 
 **Please consult the [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines) page for a technical description of enemy behaviors.**
 
-Each enemy utilizes a state machine to control its logic. This means that all enemies will have various states (i.e. chasing the player, attacking the player, idling), each with behaviors and actions depending on the enemy type. 
+Each enemy utilizes a state machine to control its logic. This means that all enemies will have various states (i.e. chasing the player, attacking the player, idling), each with behaviors and actions depending on the enemy type. Additionally, some enemies may have other special behaviors that are not related to their logic. For example, the slime has the ability to divide into two smaller slimes on death. 
 
-Some enemies may have other special behaviors that are not related to their logic. For example, the slime has the ability to divide into two smaller slimes on death. These behaviors will be outlined in greater detail in each enemy's article.
+All of these behaviors will be outlined in greater detail in each enemy's article.
 
 Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article. 
 
 # Enemy List
-
 Below is a list of enemies organized by family. Each enemy has its own page where its behavior (as well as behaviors inherited from other enemies) are outlined.
+_Note: Links will be inserted as enemy wiki pages are created. If there is a missing link, and you are looking for info on that particular enemy, please reach out to Zak for the latest status._
 
-## Basic Enemies
-Note: Links will be inserted as enemy wiki pages are created. If there is a missing link, and you are looking for info on that particular enemy, please reach out to Zak for the latest status.
-### [Goblins]
-* [Miniboss: Goblin King]
-* [Spear Thrower]
-* [Miner]
-* [Alchemist]
-* [Bowler]
-* [Trapper]
+## Enemies 
+### Goblins
+* Legendary: Goblin King
+* Spear Thrower
+* Miner
+* Alchemist
+* Bowler
+* Trapper
 
-### [Sewer Dwellers]
-* [Miniboss: WIP]
-* [Large Slime]
-* [Medium Slime]
-* [Small Slime]
-* [Rat]
-* [Bat]
+### Sewer Dwellers
+* Legendary: WIP
+* Large Slime
+* Medium Slime
+* Small Slime
+* Rat
+* Bat
 
-### [Skeletons]
-* [Miniboss: WIP]
-* [Spiky Skeleton]
-* [Bloody Skeleton]
-* [Soulbound Skeleton]
-* [Skeleton Archer]
-* [Skeleton Soul Collector]
+### Skeletons
+* Legendary: WIP
+* Spiky Skeleton
+* Bloody Skeleton
+* Soulbound Skeleton
+* Skeleton Archer
+* Skeleton Soul Collector
 
-### [Cosmic Cultists]
-* [Miniboss: Cosmic Beast]
-* [Phantom Mage]
-* [Moon Cultist]
-* [Sun Cultist]
-* [Unstable Vessel]
+### Cosmic Cultists
+* Legendary: Cosmic Beast
+* Phantom Mage
+* Moon Cultist
+* Sun Cultist
+* Unstable Vessel
 
-### [Winter Wonderland]
-* [Miniboss: WIP]
+### Winter Wonderland
+* Legendary: WIP
+* Troll
+* Snow Lizard
 
-### [Devils]
-* [Miniboss: WIP]
+### Devils
+* Legendary: WIP
+* Imp
 
-* [Bat](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Bat)
-* [Goblin](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Goblin)
-* [Imp](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Imp)
-* [Mole](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Mole)
-* [Seal](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Seal)
-* [Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Skeleton)
-* [Slime](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Slime)
-* [Phantom](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Phantom)
-* [Troll](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Troll)
-* [Rat](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Rat)
-
-## Legendary Enemies
-* [Thunder Beast](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Raiju)
-
-## Bosses
-
+## Floor Bosses
 * [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
+* Pot of Greed (name WIP)
+* The Dungeon Master (Final Boss)
 
 Tentative Ideas
 
 * Token Master (spawns minions, themed after token cards (like in MTG))
 * The Tarot Reader (Themed after tarot cards)
-
 * Casino/Playing Card Themed Boss
 * Chess Boss
-* Werewolf themed boss
+* Mafia/Werewolf themed boss (social deduction)
 * Sorry, Uno, Guess Who, Monopoly (chance/property cards)
 * Pictionary (they draw the card pictures and you have to use the corresponding card before they finish to counter their attack)
-
-* The Dungeon Master (Final Boss)
