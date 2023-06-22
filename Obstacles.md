@@ -2,9 +2,9 @@
 
 ## General
 
-Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: containers, blockers, turrets, floor traps, and pits. Each obstacle category has a generic form that spawns when there are no cards that give guidance to the type of obstacle to spawn.
+Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: containers, blockers, turrets, floor traps, and pits. 
 
-Obstacles are placed into templates by category (i.e. blockers are placed in as blockers rather than specific obstacles) as "generic obstacles". They may have preferred forms, basically a specific obstacle of the category that the template wants to make the generic obstacle into. If that preferred form is not accounted for in the dungeon deck (the dungeon cards associated with the cards in the player's deck), then the obstacle will be set as the generic obstacle of it's category. If there is no preferred form for an obstacle, its form will be selected at random from the pool of cards created by all cards in the dungeon deck for obstacles of the generic obstacle's category.
+~~Obstacles are placed into templates by category (i.e. blockers are placed in as blockers rather than specific obstacles) as "generic obstacles". They may have preferred forms, basically a specific obstacle of the category that the template wants to make the generic obstacle into. If that preferred form is not accounted for in the dungeon deck (the dungeon cards associated with the cards in the player's deck), then the obstacle will be set as the generic obstacle of it's category. If there is no preferred form for an obstacle, its form will be selected at random from the pool of cards created by all cards in the dungeon deck for obstacles of the generic obstacle's category.~~ [DEPRECATED]
 
 (OPTION: We may choose to randomly assign the obstacles with preferred forms based on a random selection like with obstacles without preferred forms. This may be a time consuming to have play out during room generation, though, so just setting each obstacle to a generic form is probably preferable.)
 
