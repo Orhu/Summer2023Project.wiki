@@ -59,7 +59,7 @@ In Transition 2, if we evaluate false on the Decision, then we use a "Remain in 
 Generally speaking, as a rule of thumb, most of the time you will be using Remain in State. Explicitly switching to the same state you are already in should only be done in certain edge cases where it is important for the enemy's logic to work correctly.
 
 ## Targeting
-As of build 0.1.0.0, enemies use the same target for pathfinding and targeting. This is behavior that will change as I modify the state machine system. With that being said,
+~~As of build 0.1.0.0, enemies use the same target for pathfinding and targeting. This is behavior that will change as I modify the state machine system.~~ Enemies currently use different targets for pathfinding and attacking.
 
 When designing new enemies, specifically mention whether you want to set the "Pathfinding Target" or the "Attack Target". Generally speaking, Pathfinding Target should always target feet (since that is where the collider that can be pushed is), and Attack Target should always target center since you want enemies to shoot at the Player's center.
 
