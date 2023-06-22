@@ -10,3 +10,11 @@ _Note: These stats represent the family as a whole relative to other families, i
 * Damage: Average
 * AoE Capability: Low/None
 * Utility: Average
+
+## Members
+* Legendary: Goblin King
+* Spear Thrower
+* Miner
+* Alchemist
+* Bowler
+* Trapper
