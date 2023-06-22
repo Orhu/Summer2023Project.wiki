@@ -1,8 +1,8 @@
 # Skeletons (Enemy Family)
-Skeletons are risen undead from a twisted necromancer. While they may seem basic, they are imbued with various magical powers to defy and twist the concept of death itself. 
+Skeletons, animated by a sinister necromancer's dark arts, possess supernatural prowess that defies the very essence of mortality.
 
 ## Special Ability
-Curse of the Undying: Undead have a moderate chance to drop a Soul when killed. If the player does not defeat the Soul fast enough, the enemy will revive with full health.
+Undying Resurgence: Skeletons possess an otherworldly ability to cheat death itself. When defeated, there's a chance they'll leave behind a Soul. If the player fails to swiftly destroy this lingering essence, the skeleton will revive, restored to full health.
 
 ## Stats
 _Note: These stats represent the family as a whole relative to other families, individual enemies will have varying stats_
