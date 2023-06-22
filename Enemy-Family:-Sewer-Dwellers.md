@@ -1,13 +1,13 @@
 # Sewer Dwellers (Enemy Family)
-Sewer Dwellers lived in sewage all their life, and developed a host of deadly tools they can utilize to defeat the player. Sewer Dwellers utilize their large health pools and swarm tactics to make up for their lack of individual damage. Alone a Sewer Dweller does not pose much of a threat, but when many work together their numbers can become a deadly force.
+Sewer Dwellers, born and bred in the depths of sewage, developed a host of deadly tools they can utilize to become formidable adversaries. Sewer Dwellers compensate for their individual lack of damage with swarming tactics and large health pools. Though a solitary Sewer Dweller may not appear menacing, their combined numbers can quickly overwhelm any intruder.
 
 ## Special Ability
-Mutated: Sewer Dwellers have a small chance of becoming a mutated variant when they spawn from any source. This includes splitting, summoning, or any other form of spawning.
+Mutated: With each spawn, Sewer Dwellers possess a small chance of undergoing a powerful mutation. This mutation can occur during splitting, summoning, or any other form of emergence.
 ### Possible Mutations
-* Leaky: Intermittently fires a projectile in a random direction
-* Stinky: Intermittently fires a puff cloud that applies poison in a random direction
-* Sticky: Damage dealt to player applies a weak slow
-* Explosive: Immediately explodes on death
+* Leaky: Periodically shoots a projectile in a random direction
+* Stinky: Periodically releases a puff cloud that applies poison in a small area and lingers
+* Sticky: Inflicts a mild slow effect on the player upon dealing damage
+* Explosive: Triggers an explosion upon death
 
 ## Stats
 _Note: These stats represent the family as a whole relative to other families, individual enemies will have varying stats_
