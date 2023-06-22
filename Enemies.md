@@ -6,15 +6,15 @@
 
 ## General
 
-Enemies are AI-controlled entities that the player aims to kill in order to clear the dungeon's various rooms. Enemies each have their own behaviors and stats. Enemies come in three classes: basic enemies, legendary enemies, and bosses. Basic enemies spawn in rooms and aren't very difficult to defeat. Legendary enemies are high-value enemies that are challenging to defeat, with a maximum of one legendary enemy being able to spawn in any single room. Bosses are major enemies that guard the end of each floor (as well as some other places) and are a much larger challenge than other enemies. When they are killed, enemies can drop pickups like gold or healing items, but are not guaranteed to do so.
+Enemies are AI-controlled entities that the player aims to kill in order to clear the dungeon's various rooms. Enemies each have their own behaviors and stats. Enemies come in three classes: basic enemies, legendary enemies, and bosses. Basic enemies spawn in rooms and aren't very difficult to defeat. Legendary enemies (a.k.a. Minibosses) are high-difficulty enemies that are challenging to defeat, and only spawn in special rooms starting on the second floor. Bosses are major enemies that guard the end of each floor (as well as some other places) and are a much larger challenge than other enemies. When they are killed, enemies can drop pickups like gold or healing items, but are not guaranteed to do so.
 
-Enemies also have base stats. These stats are damage (measured in HP lost on hit, multiplied by some value for different attacks), health (measured in HP), defense (measured in points, modifies incoming damage based on a multiplier (1 defense = -1/4 hearts to incoming damage), speed (measured in tiles/second), and value (see [Generation](https://github.com/Orhu/Summer2023Project/wiki/Enemies#generation)).
+Enemies also have base stats. These stats are damage (measured in DMG (HP lost on hit), multiplied by some value based on the player's progress through the dungeon), health (measured in HP), and speed (measured in tiles/second). Enemies also have unique behaviors and, in some cases, special mechanics that influence how they should be approached.
 
 ## Behaviors
 
 Each enemy has three basic AI behaviors: a movement behavior which defines how they move around rooms, an attack behavior, which defines how they attack the player, and sometimes may have a special behavior that defines certain special behaviors of the enemy (i.e. a slime dividing into two smaller slimes on death). These are outlined for each enemy in greater detail in their article.
 
-Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article.
+Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article. [This is likely not accurate, please consult the [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines) page for a technical
 
 # Enemy List
 
