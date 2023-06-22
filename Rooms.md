@@ -19,8 +19,8 @@ Treasure rooms are rooms that contain a booster pack which have cards the player
 #### Shops
 Shops are special rooms where the player can spend gold they collect throughout the dungeon to buy cards, sideboard cards, and pick-up items. Shops do not appear naturally in the dungeon, however, there will always be a shop that spawns on the second floor after the boss room.
 
-#### Cursed Rooms
-Cursed Rooms are special variants of Treasure Rooms that contain cursed packs that add a cursed card to the players deck when interacted with (players cannot choose not to take a cursed card once they open the pack like they can with normal booster packs; this makes the cursed cards you pick up more random rather than giving the player the choice of whether to take a curse card based on which one it is, changing the choice from taking a curse card based on what it is to whether or not to take a curse card at all). For every curse card in the players deck, an additional Treasure Room will appear on each floor.
+#### ~~Cursed Rooms~~ [DEPRECATED]
+~~Cursed Rooms are special variants of Treasure Rooms that contain cursed packs that add a cursed card to the players deck when interacted with (players cannot choose not to take a cursed card once they open the pack like they can with normal booster packs; this makes the cursed cards you pick up more random rather than giving the player the choice of whether to take a curse card based on which one it is, changing the choice from taking a curse card based on what it is to whether or not to take a curse card at all). For every curse card in the players deck, an additional Treasure Room will appear on each floor.~~
 
 ### Boss Rooms
 Boss Rooms spawn once per floor. Boss rooms contain the floor boss and guard the entrance to the next floor of the dungeon. When the player defeats the boss, a few guaranteed pickups spawn, including a sideboard booster pack (the player can pick one of three cards), two card booster packs, and whatever drops spawn from the boss.
