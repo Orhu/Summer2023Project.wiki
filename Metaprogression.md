@@ -22,6 +22,7 @@ Max pack unlocks per floor:
 - Orbiter Shield: Unlocked during the tutorial (used to teach orbit spells). 
 - Fireball: Unlocked during the tutorial (used to teach status effects, chording). 
 - Bomb: Unlocked during the tutorial (used to teach bombs, self-damaging attacks, cool chording).
+
 (5 cards)
 
 
@@ -39,6 +40,7 @@ Max pack unlocks per floor:
 - Bolt of Light
 - Seedlings
 - Bolt of Night
+
 (12 cards)
 
 
@@ -118,3 +120,5 @@ Max pack unlocks per floor:
 
 - Pack 16:
   - ??? (it's a secret to everyone ;) )
+
+(44 cards)
