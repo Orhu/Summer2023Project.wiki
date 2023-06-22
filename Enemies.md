@@ -27,9 +27,9 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 ## Enemies 
 ### [Goblins](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:Goblins)
 * Legendary: Goblin King
-* Spear Thrower
-* Miner
-* Alchemist
+* [Spear Thrower](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Spear-Thrower)
+* [Miner](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Miner)
+* [Alchemist](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Alchemist)
 * Bowler
 * Trapper
 
