@@ -25,7 +25,7 @@ Below is a list of enemies organized by family. Each enemy has its own page wher
 _Note: Links will be inserted as enemy wiki pages are created. If there is a missing link, and you are looking for info on that particular enemy, please reach out to Zak for the latest status._
 
 ## Enemies 
-### Goblins
+### [Goblins](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:Goblins)
 * Legendary: Goblin King
 * Spear Thrower
 * Miner
@@ -33,7 +33,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Bowler
 * Trapper
 
-### Sewer Dwellers
+### [Sewer Dwellers](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Sewer-Dwellers)
 * Legendary: WIP
 * Large Slime
 * Medium Slime
@@ -41,7 +41,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Rat
 * Bat
 
-### Skeletons
+### [Skeletons](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Skeletons)
 * Legendary: WIP
 * Spiky Skeleton
 * Bloody Skeleton
@@ -49,7 +49,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Skeleton Archer
 * Skeleton Soul Collector
 
-### Cosmic Cultists
+### [Cosmic Cultists](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Cosmic-Cultists)
 * Legendary: Cosmic Beast
 * Phantom Mage
 * Moon Cultist
@@ -66,12 +66,11 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Imp
 
 ## Floor Bosses
-* [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
 * Pot of Greed (name WIP)
 * The Dungeon Master (Final Boss)
 
-Tentative Ideas
-
+# Tentative Ideas
+* [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
 * Token Master (spawns minions, themed after token cards (like in MTG))
 * The Tarot Reader (Themed after tarot cards)
 * Casino/Playing Card Themed Boss
