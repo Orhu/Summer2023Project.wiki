@@ -8,23 +8,60 @@
 
 Enemies are AI-controlled entities that the player aims to kill in order to clear the dungeon's various rooms. Enemies each have their own behaviors and stats. Enemies come in three classes: basic enemies, legendary enemies, and bosses. Basic enemies spawn in rooms and aren't very difficult to defeat. Legendary enemies (a.k.a. Minibosses) are high-difficulty enemies that are challenging to defeat, and only spawn in special rooms starting on the second floor. Bosses are major enemies that guard the end of each floor (as well as some other places) and are a much larger challenge than other enemies. When they are killed, enemies can drop pickups like gold or healing items, but are not guaranteed to do so.
 
-Enemies also have base stats. These stats are damage (measured in DMG (HP lost on hit), multiplied by some value based on the player's progress through the dungeon), health (measured in HP), and speed (measured in tiles/second). Enemies also have unique behaviors and, in some cases, special mechanics that influence how they should be approached.
+Enemies also have base stats. These stats are damage, health, and speed. These stats increase as the player progresses through the dungeon. Enemies also have unique behaviors and, in some cases, special mechanics that influence how they should be approached.
 
 ## Behaviors
 
-**This is likely not accurate, please consult the [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines) page for a technical description of enemy behaviors.**
+**Please consult the [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines) page for a technical description of enemy behaviors.**
 
-Each enemy has three basic AI behaviors: a movement behavior which defines how they move around rooms, an attack behavior, which defines how they attack the player, and sometimes may have a special behavior that defines certain special behaviors of the enemy (i.e. a slime dividing into two smaller slimes on death). These are outlined for each enemy in greater detail in their article.
+Each enemy utilizes a state machine to control its logic. This means that all enemies will have various states (i.e. chasing the player, attacking the player, idling), each with behaviors and actions depending on the enemy type. 
+
+Some enemies may have other special behaviors that are not related to their logic. For example, the slime has the ability to divide into two smaller slimes on death. These behaviors will be outlined in greater detail in each enemy's article.
 
 Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article. 
 
 # Enemy List
 
-**AS OF ZAK TAKING OVER ENEMY DESIGN, THIS LIST IS NO LONGER ACCURATE. PLEASE REACH OUT TO ZAK FOR MORE INFO ON CURRENT ENEMIES AND THEIR DESIGNS.**
-
-Below is a list of enemies organized by class. Each enemy has its own page where its behavior (as well as behaviors inherited from other enemies) are outlined.
+Below is a list of enemies organized by family. Each enemy has its own page where its behavior (as well as behaviors inherited from other enemies) are outlined.
 
 ## Basic Enemies
+Note: Links will be inserted as enemy wiki pages are created. If there is a missing link, and you are looking for info on that particular enemy, please reach out to Zak for the latest status.
+### [Goblins]
+* [Miniboss: Goblin King]
+* [Spear Thrower]
+* [Miner]
+* [Alchemist]
+* [Bowler]
+* [Trapper]
+
+### [Sewer Dwellers]
+* [Miniboss: WIP]
+* [Large Slime]
+* [Medium Slime]
+* [Small Slime]
+* [Rat]
+* [Bat]
+
+### [Skeletons]
+* [Miniboss: WIP]
+* [Spiky Skeleton]
+* [Bloody Skeleton]
+* [Soulbound Skeleton]
+* [Skeleton Archer]
+* [Skeleton Soul Collector]
+
+### [Cosmic Cultists]
+* [Miniboss: Cosmic Beast]
+* [Phantom Mage]
+* [Moon Cultist]
+* [Sun Cultist]
+* [Unstable Vessel]
+
+### [Winter Wonderland]
+* [Miniboss: WIP]
+
+### [Devils]
+* [Miniboss: WIP]
 
 * [Bat](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Bat)
 * [Goblin](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Goblin)
