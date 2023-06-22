@@ -32,6 +32,7 @@
 
 Cardificer is a 3rd person, top-down dungeon crawler/deck-builder game. The player plays as the Joker, a mysterious spellcaster who has been trapped within a cardboard dungeon by the Cardificer, an evil wizard with the power to turn anything into cards. The Joker aims to defeat the Cardificer who lurks deep within the dungeon, hoping to earn their freedom. As they explore the dungeon, the player will collect magic spell cards and use them to construct unique magic runes that augment the basic spells on the cards, building a wide range unique attacks.
 
+
 ## Design Pillars
 
 The Pillars of the games design are:
@@ -40,13 +41,16 @@ The Pillars of the games design are:
 
 Players must strategically choose which cards to add to their deck, considering simultaneously the consequences taking it will have on their deck and how it will synergize with the cards already within their deck.
 
+
 ### Learning through Experience
 
 Players will become more familiar with the game's mechanics, it's cards, and the behavior of enemies as they play. By learning across several runs, players will get better at the game.
 
+
 ### Replayability
 
 In each run, the player will unlock new cards, new dungeon modifiers, and other ways to interact with the game. These unlockables create new ways to interact with the game and open up new strategies for players to experiment with, giving incentive to play the game over and over rather than just trying to make it through once. Additionally, the dungeon's rooms and the cards you obtain are decided randomly, meaning no two runs of the game will be the same, providing even more incentive to play the game over and over.
+
 
 ## Key Features
 
@@ -62,15 +66,18 @@ The player begins the game with a deck of 7 cards selected via a short draft seq
 
 There are a total of 60 cards in the game, 12 of which are rare.
 
+
 ### Combat
 
 The player will fight against enemies throughout the dungeon, using a MOBA-esque ability system that maps each card in the player's hand to a key on the keyboard. Combat is fast-paced, so cards are represented by unique icons called "runes" that allow the player to easily identify what cards are in their hand without needing to read the cards' text. Players will also be moving around and dodging enemy attacks as they fight. This makes it extremely important for cards to be easily identifiable so that the player can split their attention easily between selecting cards and dodging attacks.
 
 Each card in the player's deck has a "Chord Effect", an effect that can be added onto other cards when two or more are played together. This system, called Chording, allows the player to play combos, using multiple cards at the same time to enhance the power of a "root" card. Chorded cards inherit the behavior of the "root card", the first card played in the chord, and additional cards in a chord will each apply their chord effect onto the root card. For example, a chord with a slash attack as its root and a fireball as an additional card will act as a slash attack normally would, but it will now inflict the burning status effect on any enemies it hits thanks to the fireball card. There are different behaviors that occur when a card is chorded with a duplicate of itself, essentially "leveling up" the spell and making it dramatically stronger, much more than chording it with another card would.
 
+
 ### The Dungeon
 
 The dungeon is a multi-floor labyrinth of rooms full of cards, enemies, hazards, and bosses. The dungeons generation is done procedurally, but can be influenced by Dungeon Effects (or Dungeon Modifiers) selected by the player before they proceed to the next floor after they defeat a boss. These cards may change the kinds of enemies that spawn on the next floor, augment enemy stats (i.e., causing more enemies to spawn, but reducing their overall health and damage), or alter the generation of the dungeon's layout (i.e., causing more treasure rooms to spawn on the floor).
+
 
 ### Metaprogression
 
@@ -83,46 +90,42 @@ not yet unlocked. These cards are then permanently added to the pool of cards av
 
 ## Core Gameplay
 
-The core gameplay of this game will involve players exploring a procedurally generated dungeon, fighting enemies, and gathering cards to build a deck and augment the dungeon in ways that benefit them strategically. Additionally, players will be able to unlock new cards across multiple runs, providing a means of progression across multiple runs of the game.
+The core gameplay involves players exploring a procedurally-generated dungeon, fighting enemies, and gathering cards to build the most powerful deck they can. Players unlock new cards across multiple runs, providing a means of progression over time.
 
-Deck Building in the game will take a unique approach to the mechanic. Cards are gained via a draft system in which the player and Dungeon Master take turns picking a card from every booster pack the player opens. Each time the player takes a card, they are changing the way their deck plays and removing ways the dungeon could generate that could make it more difficult for them to win later on. Players will aim to collect cards that not only suit their deck, but also force the Dungeon Master to select cards that benefit them and make the dungeon easier. The game relies on this relationship between building an effective deck and managing the challenges you are going to face as you move forward. Taking a good card may come at a steep cost, one which may prove too difficult to handle if the player hasn't built their deck in a way that equips them to face it.
+Deck Building in Cardificer functions via a card draft system. At the start of each run, the player drafts a deck of 8 cards, selected one at a time from different sets of three cards (though, the player can choose to start with the same starting deck as they did in their most recent run of the game). At the core of Cardificer is it's chording system, which offers a unique opportunity for players to think creatively, using cards in new, interesting ways that can create extremely powerful effects. This encourages players to try playing with new cards rather than sticking to the same basic decks each run.
 
-The game's combat plays similarly to a MOBA game, with the player having several ability slots representing the cards in their hand which they can play to activate the card's ability, and being able to move around to dodge enemy attacks. As an alternative to a mana system, after playing a card, the slot it was in will be locked for a short time based on the played card's cooldown time. Players can also play multiple cards at once, creating synergies that can be significantly stronger than playing cards one at a time.
+The game's combat plays similarly to an ability shooter (like Risk of Rain or Overwatch)/MOBA game (like League of Legends), with the player having several ability slots representing the cards in their hand. Players must also move around to dodge enemy attacks as they play. As an alternative to a mana system, after playing a card, the slot it was in will be locked for a short time based on the played card's cooldown time. Players can also play multiple cards at once, creating "chords", synergies that can be significantly stronger than playing cards one at a time. The player can also "channel" by holding down the right mouse button, increasing the speed of cooldowns (i.e., doubling the speed they tick down at), but reducing the player's movement speed, requiring them to strategically find times to channel where they are out of danger.
 
-Combat hinges on the player's ability to react quickly, both to the cards in their hand to attack effectively and the enemies they are fighting in order to not die. The player will not have time to read cards while dodging between enemies, so cards must be simple enough to understand with a single use and have an easily distinguishable icon that communicates what it will do at a quick glance.
+Combat hinges on the player's ability to react quickly, both to the cards that enter their hand in order to attack effectively and to the enemies they are fighting in order to effectively dodge their attacks. Players do not have time to read cards while dodging between enemies, so cards are represented by unique icons that make them easy to identify. Some mastery is required to fully understand the effects of playing each cards and how they affect one another, which lends itself to the roguelike nature of the game.
 
-Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex thanks to the chording system described above, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing. 
+Being the most engaging aspect of the game, combat is flashy, action-packed, and somewhat complex thanks to the chording system described above, rewarding players for experimenting and learning the underlying mechanics of the game in the same way that the deck building does, pushing the player to keep playing.
 
-Exploration, like combat, is affected by the cards in the player's deck. The player will have to build their deck not only to be powerful in combat, but also in a way that keeps the difficulty of the dungeon manageable. As each room's contents are generated when the player enters, the cards they choose have an immediate impact on the challenges they'll be facing.
 
 ## Game Loops
 
 Room Clearing Game Loop
-Explore Rooms -> Fight Enemies -> Get Rewards -> Repeat
+Explore rooms -> Fight enemies -> Get rewards -> Repeat
 
 Single Run Game Loop
-Clear Rooms until the player reaches the floor boss -> Fight Floor Boss -> Get Rewards/Edit Deck -> Go to Next Floor -> Repeat until final floor is cleared
+Explore rooms to gather cards and find the floor boss -> Fight floor boss -> Get rewards/Edit deck -> Go to next floor -> Repeat until final floor is cleared
 
 Outer Loop
 Complete runs -> Unlock new cards/abilities -> Get stronger -> Repeat
 
-(Will need to format this better later)
 
 ## Gameplay Elements
 
 ### The Player Character
 
-The player character has a health bar, a set hand size (which determines how many ability slots they have in combat), and several modifiers that adjust various stats (how long cooldowns are, speed, amount of damage taken when hit, amount of damage dealt by attacks, etc.). These can be upgraded during runs using sideboard cards, which are discussed below.
+The player character has a health bar, a set hand size (4 cards) (which determines how many ability slots they have in combat), and several modifiers that adjust various stats (how long cooldowns are, speed, amount of damage taken when hit, amount of damage dealt by attacks, etc.). These can be upgraded during runs via Boons, which are discussed below.
 
 ### The Deck
 
-The player builds a deck throughout each playthrough. They begin with a "starter deck" which has a number of basic cards that give basic definitions for the dungeon and give them a fair foundation to build off of as they gain new cards throughout the run. 
+The player builds a deck throughout each playthrough. The player builds a starter deck by drafting a series of eight booster packs at the start of a run (or choosing to use the starter deck from their previous run, or allowing the game to select cards at random). This gives the player a lot of control over their deck right away. They gain more cards throughout their run as they open booster packs during exploration.
 
-[Post Prototype] The player builds a starter deck by drafting a series of several booster packs at the start of a run. This gives the player some control over their starting deck and the dungeon right off the bat. They gain more cards throughout their run as they open booster packs during exploration.
+### Boons
 
-### The Sideboard
-
-The player also has a sideboard which contains items that have permanent effects that dramatically alter the player's abilities. Sideboard cards are given to the player as rare rewards independently from regular cards and do not effect the dungeon in any way. These function similarly to Relics in Slay the Spire. Unlike the player's deck, the sideboard has a maximum capacity.
+In addition to cards, the player will find various Boons throughout a run. Boons increase the player's core stats (max health, attack, movement speed, and cooldown time) and are extremely important to gather throughout the game to keep up with the dungeon's increasing difficulty. Boons can be found in treasure rooms, as rewards from defeating bosses and minibosses, and in shops where they can be purchased in exchange for gold that regularly drops from pots and enemies. When the player gains a Boon, they select which of their four main stats they want to increase. Rarely, the player may find a "Super Boon", which increases all of their stats at once.
 
 ### Exploring the Dungeon
 
@@ -132,13 +135,14 @@ Upon clearing a room, the player will be rewarded with gold and potentially a se
 
 ### Gaining Cards
 
-[Post-Prototype] Whenever the player opens a booster pack, they will be able to choose from a selection of three cards (potentially more or less based on the effects of their cards) to add to their deck. Each card will list what it does as well as a description of its Dungeon Effect (i.e., "Skeletons appear in the dungeon", "The dungeon grows larger", "Treasure appears in the dungeon depths", etc.; basically, enough to get an idea of what it does but not enough to know precisely what it does without prior knowledge). Once the player selects a card, the Dungeon Master (a computer-controlled AI) will select one of the remaining two cards to add to the Dungeon Deck. The last card is then discarded. Some sideboard items may alter the sequence in which drafting cards takes place.
+Whenever the player opens a booster pack, they choose one of three cards to add to their deck. Each card will list what it does as well as a rough description of it's Chord Effect (i.e., "+ Damage", "Create lightning", "Become bouncy", etc.; basically, enough to get a rough idea of what it does but not enough to know precisely what it does without experimentation).
 
-The player can also gain cards from shops, where they can buy cards in exchange for gold collected throughout the dungeon, and from Card Printers found after boss rooms, which allow the player to remove cards from their deck or print duplicates of cards in their deck in exchange for gold.
+The player can also gain cards from shops, where they can buy cards in exchange for gold collected throughout the dungeon, either as single cards or as special booster packs that allow the player to select any number of cards to add to their deck, and from Card Printers found after boss rooms, which allow the player to remove cards from their deck or create duplicate copies of cards already in their deck in exchange for gold.
 
 ### Bosses
 
-Each floor's boss is determined when the floor is generated and is shown to the player when they enter each floor. A floor's boss should help guide the player's approach to building their deck throughout the floor, but can be faced with any deck to varying degrees of success, preventing the player from having to build their deck specifically to face the floor boss. As players become more familiar with the game, they will learn how to best approach each boss.
+Each floor has a boss that guards it's exit. Floor bosses are always the same, so an experienced player will know the best way in which to prepare for each floor's boss as they progress through the floor (and potentially the entire game). As players become more familiar with the game, they will learn how to best approach each boss, learn their attacks, and what cards work best against them.
+
 
 ## Card Properties
 
@@ -158,9 +162,11 @@ There are also dungeon cards, which are all tied to cards in the player's deck, 
 
 Cards with offensive abilities (i.e., attacks) are typically tied dungeon effects like new enemy types appearing. Cards with defensive abilities (i.e., dodging) are typically tied to dungeon effects like new hazards appearing, but also can change things like the types of rooms that appear. Cards with support abilities (i.e. buffs or healing) are typically tied to dungeon effects that augment generation variables (like size of floors or number of enemies per room). Cards with negative effects generally have effects on the dungeon that benefit the player, while cards with positive or neutral effects generally raise the difficulty of the dungeon or add more variety to it.
 
+
 ## Enemy AI
 
 [TO DO]
+
 
 ## Controls
 
@@ -181,6 +187,7 @@ Cards with offensive abilities (i.e., attacks) are typically tied dungeon effect
 ## Art Assets
 
 ***
+
 
 # Audio
 
