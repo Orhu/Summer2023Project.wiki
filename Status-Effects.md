@@ -17,12 +17,12 @@ The duration limits on different status effects can be negated by various cards,
 * **Contagious**: Any enemies that pass within X tiles of you acquire all status effects you have (including this one), where X is the number of stacks of contagious you have.
 * **Cursed**: Cursed entities take double damage. Each stack of curse extends the duration of the status effect by 1s up to 5s. (dark-)
 * **Flowing**: Flowing entities have +0.5 tiles/s of movement speed. Each stack increases the entity's speed by an additional 0.5 tiles/s (0.5 -> 1 -> 1.5 -> ...).
-* **Focused**: Cooldown recovery speeds are doubled while invigorated (i.e., every 1 second that passes counts as 2 seconds passing for the cooldown).
-* **Freezing**: Reduces movement speed.
+* **Focused**: Cooldown recovery speeds are doubled while focused (i.e., every 1 second that passes counts as 2 seconds passing for the cooldown).
+* **Freezing**: Reduces movement speed. (Shatter is a modifier that causes entities with this status effect to instantly die on hit)
 * **Poisoned**: Poisoned entities suffer ticking damage that increases for every stack applied.
-* **Regeneration**: Warmed entities heal 1 HP every 0.5s. Each stack of warmed increases the amount of HP healed per tick by 1.
-* **Rooted**: Rooted entities cannot move.
-* **Silenced**: Cannot play cards or attack.
+* **Regeneration**: Regenerating entities heal 1 HP every 0.5s. Each stack of regen increases the amount of HP healed per tick by 1.
+* **Rooted**: Rooted entities cannot move. (this is also used as a way to lock the player in place while certain spells are being cast)
+* **Silenced**: Silenced entities cannot play cards or attack.
 * **Soaked**: Soaked entities automatically receive 2x stacks of a status effect when inflicted. Each stack increases the duration of the effect by 2s up to 10s.
 * **Stunned**: Stunned entities cannot move and are unable to attack/play cards (rooted and silenced).
 
