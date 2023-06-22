@@ -150,17 +150,11 @@ Each floor has a boss that guards it's exit. Floor bosses are always the same, s
 
 *Note: Eventually, this section will become a breakdown of all the different types of cards in the game. For the time being though, we will just list out some general ideas for card types.*
 
-Each card has a name, a description, an easily identifiable icon, and an ability attached to it. Abilities can be things like "shoot a fireball projectile at an enemy", "dash forwards", or "heal 5 HP", but could also be negative effects like "lose 1 HP", or "slow yourself for 3 seconds". 
+Each card has a name, a description, an easily identifiable icon, and an ability attached to it. Abilities can be things like "shoot a fireball projectile at an enemy", "create a black hole", etc. Cards have an element attached to it, but these elements serve only to give the player a general idea of the behavior of the card and what they can expect from it at a glance. Elements have no direct mechanical importance whatsoever.
 
-Cards also come in several different colors (currently 3): Red, Blue, Green. Chording mechanics are only applicable to red cards, as blue cards are casted automatically upon being selected and green cards do not enter the player's hand.
+All cards can be chorded with all other cards, creating an extremely large number of potential combos that can be created. 
 
-Red cards are offensive and are used to damage enemies or apply status effects, or generally to interact with enemies or obstacles in some way (attacks, status inflicting abilities, etc.). Blue cards are buff/debuffs or support abilities that help the player in some way without directly creating an attack. Green cards are permanent upgrades that are added to the player's sideboard and have passive effects tied to them that aid the player (stat boosts, permanent buff effects, improving card draw, etc.).
-
-Some cards may incorporate aspects characteristic of cards of other colors, like an attack that also heals or a block that also deals damage. The importance of color is primarily to restrict what kinds of cards can be chorded together, since the behaviors of some cards may be difficult to translate universally to all other cards (i.e., a card that boosts damage would not be particularly useful on a dodging ability).
-
-There are also dungeon cards, which are all tied to cards in the player's deck, that alter the dungeon. These cards are used to determine what enemies can be spawned, what kinds of obstacles can appear in rooms, and various other aspects of the dungeon's generation (number of treasure rooms per floor, for example).
-
-Cards with offensive abilities (i.e., attacks) are typically tied dungeon effects like new enemy types appearing. Cards with defensive abilities (i.e., dodging) are typically tied to dungeon effects like new hazards appearing, but also can change things like the types of rooms that appear. Cards with support abilities (i.e. buffs or healing) are typically tied to dungeon effects that augment generation variables (like size of floors or number of enemies per room). Cards with negative effects generally have effects on the dungeon that benefit the player, while cards with positive or neutral effects generally raise the difficulty of the dungeon or add more variety to it.
+There are also dungeon cards that alter the dungeon. These cards are selected at the end of each floor and augment the next floor of the dungeon in various ways, usually serving to the player's benefit if they are selected strategically. These cards are used to determine what enemies can be spawned, what kinds of obstacles can appear in rooms, and various other aspects of the dungeon's generation (number of treasure rooms, for example).
 
 
 ## Enemy AI
@@ -170,7 +164,14 @@ Cards with offensive abilities (i.e., attacks) are typically tied dungeon effect
 
 ## Controls
 
-[TO DO]
+Here is a general overview of the controls
+- W/A/S/D = Move
+- Mouse = Aim (via cursor on screen)
+- LShift/Q/E/R OR 1/2/3/4 = Select card (corresponds to hand slots ordered left to right)
+- Mouse1 = Fire Spell
+- Mouse2 = Channel
+- ESC = Open Pause Menu
+- Tab = Open Map/Card Menu
 
 ***
 
