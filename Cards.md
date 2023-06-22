@@ -6,18 +6,6 @@ This page houses general information on cards, including a working list of cards
 
 # Mechanics
 
-## Card Types
-
-Each card type is represented by a different color. Red cards can be chorded, all other card types cannot be.
-
-Red: Cards that deal damage to enemies or move the player around (or both!). (Attacks/Maneuvers)
-
-Blue: Cards that apply buffs/debuffs/support the player. (Support/Utility)
-
-Green: Permanent upgrades. (Sideboard Cards)
-
-Black: Cards that actively damage the player. (Curses)
-
 ## Card Keywords
 
 Bouncy: Spell bounces off of walls and obstacles.
