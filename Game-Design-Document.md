@@ -30,7 +30,7 @@
 
 ## Introduction
 
-Cardificer is a 3rd person top-down dungeon crawler/deck builder game. The player ventures into a dungeon to defeat the Dungeon Master using magical cards with the power to create powerful spells and the power to change the very world around them. Within the dungeon, the player gathers cards and builds a deck with the Dungeon Master, who builds his own deck along with the player, invoking his powers to alter the dungeon as the player delves deeper within.
+Cardificer is a 3rd person, top-down dungeon crawler/deck-builder game. The player plays as the Joker, a mysterious spellcaster who has been trapped within a cardboard dungeon by the Cardificer, an evil wizard with the power to turn anything into cards. The Joker aims to defeat the Cardificer who lurks deep within the dungeon, hoping to earn their freedom. As they explore the dungeon, the player will collect magic spell cards and use them to construct unique magic runes that augment the basic spells on the cards, building a wide range unique attacks.
 
 ## Design Pillars
 
@@ -38,7 +38,7 @@ The Pillars of the games design are:
 
 ### Strategy
 
-Players must strategically choose which cards to add to their deck, considering simultaneously the consequences taking it will have on their deck and how it will change what they face in the dungeon as they move forward.
+Players must strategically choose which cards to add to their deck, considering simultaneously the consequences taking it will have on their deck and how it will synergize with the cards already within their deck.
 
 ### Learning through Experience
 
@@ -46,31 +46,36 @@ Players will become more familiar with the game's mechanics, it's cards, and the
 
 ### Replayability
 
-In each run, the player will unlock new cards, new dungeon aspects, and other new ways to interact with the game. These new things unlock new ways to interact with the game and create new strategies for players to try out, giving incentive to play the game several times rather than just trying to make it through once.
+In each run, the player will unlock new cards, new dungeon modifiers, and other ways to interact with the game. These unlockables create new ways to interact with the game and open up new strategies for players to experiment with, giving incentive to play the game over and over rather than just trying to make it through once. Additionally, the dungeon's rooms and the cards you obtain are decided randomly, meaning no two runs of the game will be the same, providing even more incentive to play the game over and over.
 
 ## Key Features
 
 ### Cards
 
-Throughout a run, the player will build a deck composed of cards they gather. These cards have "Player Effects", abilities tied to them that the player can use in combat, as well as a "Dungeon Effect" that has some effect on the dungeon, whether that be adding a new enemy type that can be spawned, adding new obstacles, or augmenting the way the dungeon generates by adding rooms or other features. 
+In each run, the player will build a deck composed of cards they gather from booster packs found throughout the dungeon. These cards each have a unique "base spell", an attack that defines all combos (called "chords") built using it as the base (or "root"). There are a huge range of spells in the game, ranging from a basic slashing attack to a fireball that burns anything it touches to summoning giant asteroids down from the sky. Within this system, there are over 13 million different possible combinations of cards that can be created, many of which will dramatically change the base spell.
 
-[Post-Prototype] Cards are gained in a card draft format. Cards are gained via booster packs found in treasure rooms throughout the dungeon. When opened, a booster pack shows the player 3 cards, allowing them to view both their Player Effect and Dungeon Effect. The player then selects one of the three cards to add to their deck. Then, of the remaining two cards, one is selected by the Dungeon Master to be added to the Dungeon Deck, causing its Dungeon Effect to immediately come into play. At the end of each floor (or as the player enters the boss room on the final floor), any unopened booster packs remaining on the floor are opened and the Dungeon Master selects a single card from each to add to the Dungeon Deck (the player does not gain any cards from these packs).
+All cards have a cooldown, a base spell, and a chord effect. The cooldown determines the amount of time the player must wait after casting a card to play another card in the same hand slot (see Combat section below). The base spell is the action that is played when the card is used as the root of a chord (or when played by itself). The chord effect is the effect that is applied onto the root card of a chord the card is used in.
 
-This mechanic creates a few interesting strategic options for the player. By choosing to take a powerful card, the player may allow the Dungeon Master to gain an equally powerful card that makes the dungeon more difficult to explore, or by choosing a card with a powerful dungeon effect to prevent the Dungeon Master from taking it, the player may lose the opportunity to take a powerful card. This lends itself to creating a wide range of strategic approaches players can take to the game.
+Cards are gained through a draft format. Whenever the player opens a standard booster pack, they must select one of three random cards to add to their deck. Providing the player with several options gives them much more control over the kind of deck they build, but also creates situations where the player must take a card they are not familiar with, encouraging experimentation, or a card that doesn't work well with their deck, creating some risk  when opening packs, especially later on in a run.
+
+The player begins the game with a deck of 7 cards selected via a short draft sequence where the player opens 8 booster packs. Throughout a normal run, the player will encounter, on average, 24 booster packs distributed throughout treasure rooms and boss rooms (with 2 appearing after each floor's boss is defeated and approximately 18 appearing in treasure rooms spread across all 4 floors of the dungeon). The player will also be able to gain cards from defeating minibosses, which grant rare cards, and in shops found on each floor, where the player can exchange gold gathered throughout the game for single cards and booster packs.
+
+There are a total of 60 cards in the game, 12 of which are rare.
 
 ### Combat
 
-The player will fight against enemies throughout the dungeon, using a MOBA-esque ability system that allows the player to play each card in their hand via specific keys the keyboard. Combat is fast-paced, so cards are represented by unique icons called "Sigils" that allow the player to easily identify what cards are in their hand without needing to read the cards' text. Players will also be moving around and dodging enemy attacks as they fight.
+The player will fight against enemies throughout the dungeon, using a MOBA-esque ability system that maps each card in the player's hand to a key on the keyboard. Combat is fast-paced, so cards are represented by unique icons called "runes" that allow the player to easily identify what cards are in their hand without needing to read the cards' text. Players will also be moving around and dodging enemy attacks as they fight. This makes it extremely important for cards to be easily identifiable so that the player can split their attention easily between selecting cards and dodging attacks.
 
-Each card in the player's deck has a "Chord Effect", an effect that can be added onto other cards when two or more are played together. This system, called Card Chording, allows the player to play combos, using multiple cards at the same time to enhance the power of a "root" card. Chorded cards inherit the behavior of the "root card", the first card played in the chord, and additional cards in a chord will each apply their chord effect onto the root card. For example, a chord with a slash attack as its root and a fireball as an additional card will act as a slash attack normally would, but it will now inflict the burning status effect on any enemies it hits thanks to the fireball card. There are different behaviors that occur when a card is chorded with a duplicate of itself, essentially "leveling up" the spell and making it dramatically stronger, moreso than chording it with another card would.
+Each card in the player's deck has a "Chord Effect", an effect that can be added onto other cards when two or more are played together. This system, called Chording, allows the player to play combos, using multiple cards at the same time to enhance the power of a "root" card. Chorded cards inherit the behavior of the "root card", the first card played in the chord, and additional cards in a chord will each apply their chord effect onto the root card. For example, a chord with a slash attack as its root and a fireball as an additional card will act as a slash attack normally would, but it will now inflict the burning status effect on any enemies it hits thanks to the fireball card. There are different behaviors that occur when a card is chorded with a duplicate of itself, essentially "leveling up" the spell and making it dramatically stronger, much more than chording it with another card would.
 
 ### The Dungeon
 
-The dungeon is a multi-floor labyrinth of rooms full of cards, enemies, hazards, and bosses. The dungeons generation is influenced by the cards the Dungeon Master takes, and via the game's deck drafting system, allows the player to have a higher degree of control and understanding of the dungeon they crawl through than other titles in the genre.
+The dungeon is a multi-floor labyrinth of rooms full of cards, enemies, hazards, and bosses. The dungeons generation is done procedurally, but can be influenced by Dungeon Effects (or Dungeon Modifiers) selected by the player before they proceed to the next floor after they defeat a boss. These cards may change the kinds of enemies that spawn on the next floor, augment enemy stats (i.e., causing more enemies to spawn, but reducing their overall health and damage), or alter the generation of the dungeon's layout (i.e., causing more treasure rooms to spawn on the floor).
 
-### ~~Roguelike Meta Progression~~
+### Metaprogression
 
-~~Across runs, the player will unlock new things that they'll be able to use in future playthroughs. These unlockables will alter the way players interact with the game, giving them new ways to play and allowing them to build stronger decks in each run.~~ [LIKELY CUT]
+Each time the player finishes a run, if certain milestones were reached, the player is able to open a booster pack containing three cards the player has 
+not yet unlocked. These cards are then permanently added to the pool of cards available in booster packs. These unlockable cards have more complex behavior than cards the player initially has available to them, offering a natural progression of complexity to the overall game as players continue playing.
 
 ***
 
