@@ -2,7 +2,7 @@
 
 ## General
 
-Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: containers, blockers, turrets, floor traps, and pits. 
+Obstacles are features placed into rooms, each of which has its own unique behaviors. Broadly, there are 5 categories of obstacles: containers, blockers, turrets, floor traps, and pits. Some obstacles may have "variants" which are alternate versions of the obstacle that can be randomly swapped in for the generic form of the obstacle (i.e., a golden pot).
 
 ~~Obstacles are placed into templates by category (i.e. blockers are placed in as blockers rather than specific obstacles) as "generic obstacles". They may have preferred forms, basically a specific obstacle of the category that the template wants to make the generic obstacle into. If that preferred form is not accounted for in the dungeon deck (the dungeon cards associated with the cards in the player's deck), then the obstacle will be set as the generic obstacle of it's category. If there is no preferred form for an obstacle, its form will be selected at random from the pool of cards created by all cards in the dungeon deck for obstacles of the generic obstacle's category.~~ [DEPRECATED]
 
@@ -14,23 +14,23 @@ Obstacles are features placed into rooms, each of which has its own unique behav
 
 ### Containers
 
-Container obstacles are obstacles that can be easily destroyed by the player with attacks and often drop pickups like hearts and gold. The generic container obstacle is a pot.
+Container obstacles are obstacles that can be easily destroyed by the player with attacks and often drop pickups like hearts and gold.
 
 ### Blockers
 
-Blockers are obstacles that are either difficult or impossible to destroy. Typically, if a blocker can be destroyed at all, it would only be able to be destroyed by explosive damage (i.e. bombs). The generic blocker is a rock.
+Blockers are obstacles that are either difficult or impossible to destroy. Typically, if a blocker can be destroyed at all, it would only be able to be destroyed by explosive damage (i.e. bombs). 
 
 ### Turrets
 
-Turrets are obstacles that fire projectiles. They are impossible to destroy. The manner in which the turret fires projectiles (i.e. on a trigger or automatically), the projectiles they fire, and their fire rate can be adjusted. The generic turret is the Magic Turret.
+Turrets are obstacles that fire projectiles. They are impossible to destroy. The manner in which the turret fires projectiles (i.e. on a trigger or automatically), the projectiles they fire, and their fire rate can be adjusted.
 
 ### Floor Traps
 
-Floor traps are floor-based obstacles that the player and enemies can move over. They cannot be destroyed. These traps may deal damage, apply status effects, or have other effects that trigger when the player walks over them. The generic floor trap is no floor trap (they will not spawn if there are no floor traps of the corresponding type in the deck).
+Floor traps are floor-based obstacles that the player and enemies can move over. They cannot be destroyed. These traps may deal damage, apply status effects, or have other effects that trigger when the player walks over them. 
 
 ### Pits
 
-Pits are floor-based obstacles that are impassible by the player. They cannot be destroyed but can be crossed over by flying entities and projectiles. The type of pit that spawns will be the same as all connected pits (i.e., if a pool of water is the type of pit, all connected pit obstacles are pools of water). The generic pit is a pit.
+Pits are floor-based obstacles that are impassible by the player. They cannot be destroyed but can be crossed over by flying entities and projectiles. The type of pit that spawns will be the same as all connected pits (i.e., if a pool of water is the type of pit, all connected pit obstacles are pools of water).
 
 # Obstacle List
 
