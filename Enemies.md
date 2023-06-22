@@ -12,11 +12,15 @@ Enemies also have base stats. These stats are damage (measured in DMG (HP lost o
 
 ## Behaviors
 
+**This is likely not accurate, please consult the [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines) page for a technical description of enemy behaviors.**
+
 Each enemy has three basic AI behaviors: a movement behavior which defines how they move around rooms, an attack behavior, which defines how they attack the player, and sometimes may have a special behavior that defines certain special behaviors of the enemy (i.e. a slime dividing into two smaller slimes on death). These are outlined for each enemy in greater detail in their article.
 
-Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article. [This is likely not accurate, please consult the [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines) page for a technical
+Bosses have a much more complex set of behaviors than regular enemies, with each being very distinct from one another, giving them their own special identities. Like with regular enemies, these behaviors are explored in detail in each boss' article. 
 
 # Enemy List
+
+**AS OF ZAK TAKING OVER ENEMY DESIGN, THIS LIST IS NO LONGER ACCURATE. PLEASE REACH OUT TO ZAK FOR MORE INFO ON CURRENT ENEMIES AND THEIR DESIGNS.**
 
 Below is a list of enemies organized by class. Each enemy has its own page where its behavior (as well as behaviors inherited from other enemies) are outlined.
 
