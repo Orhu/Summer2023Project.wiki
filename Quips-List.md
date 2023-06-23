@@ -5,3 +5,5 @@
 * It's your turn, to roll!
 * This is why we can't have nice things.
 * Get your quip on!
+* It's time to b-b-b-b-battle!
+* Go! Green Nose Purple Wyvern!
