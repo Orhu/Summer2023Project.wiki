@@ -1,0 +1,6 @@
+# Quips go here:
+* Let me give you my card!
+* Now in color!
+* Mathematical!
+* It's your turn, to roll!
+* This is why we can't have nice things.
