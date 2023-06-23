@@ -1,0 +1,10 @@
+# Overview
+
+This page records player stats and how they are upgraded over the course of a run. With the exception of Health, all stats can be upgraded 12 times, with each upgrade providing a linear growth to the stat. Health can be upgraded 13 times. 
+
+# List of Stats
+
+- **Health** — Max health determines the maximum amount of HP the player can have at any given time. The stat begins at **3 hearts (12 HP)** and maxes out at **16 Hearts (64HP)**. This stat increases by **+1 hearts (+4HP) per upgrade**, requiring 13 upgrades to max out. Whenever the player upgrades this stat, they also heal for 1 heart (4HP). Hearts are displayed in the top left corner of the main UI and, when health is maxed out, will contain 2 rows of eight hearts.
+- **Attack** — Attack is a multiplier that determines the amount of damage dealt by the player's attacks. Each attack the player casts will be multiplied by this value. This stat begins at **1** and maxes out at **4**. This stat increases by **+0.25 per upgrade**, requiring 12 upgrades to max out. If a player attack would deal a non-integer amount of damage when multiplied by the player's attack stat, the resulting value is rounded down to the nearest integer *after all other modifiers to attack have been applied*.
+- **Speed** — Speed determines how fast the player moves. The stat begins at **4 tiles/s** and maxes out at **7.96 (basically 8) tiles/s**. This stat increases by *0.33 tiles/s per upgrade**, requiring 12 upgrades to max out.
+- **Wisdom** — Wisdom applies a percentage reduction to all card cooldowns (*not action time*). This stat is tracked via points, each of which corresponds to a **percentage reduction in cooldown time**. This stat begins at **0 points (0%)** and maxes out at **12 points (60%)**. This stat increases by **1 point (5%) per upgrade**, requiring 12 upgrades to max out.
