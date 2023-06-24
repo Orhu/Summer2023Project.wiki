@@ -30,8 +30,8 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * [Spear Thrower](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Spear-Thrower)
 * [Miner](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Miner)
 * [Alchemist](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Alchemist)
-* Bowler
-* Trapper
+* [Bowler](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Bowler)
+* [Trapper](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Trapper)
 
 ### [Sewer Dwellers](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Sewer-Dwellers)
 * Legendary: WIP
