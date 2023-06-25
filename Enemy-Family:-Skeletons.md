@@ -1,7 +1,7 @@
 # Skeletons (Enemy Family)
 Skeletons, animated by a sinister necromancer's dark arts, possess supernatural prowess that defies the very essence of mortality.
 
-## Special Ability
+## Passive Ability
 Undying Resurgence: Skeletons possess an otherworldly ability to cheat death itself. When defeated, there's a chance they'll leave behind a Soul. If the player fails to swiftly destroy this lingering essence, the skeleton will revive, restored to full health.
 
 ## Stats
