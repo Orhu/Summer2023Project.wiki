@@ -66,13 +66,17 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Imp
 
 ## Floor Bosses
-* Pot of Greed (name WIP)
+* Cauldron of Desire ("Pot of Greed") (name WIP) (Floor 1 Boss)
+* [TBD] (Floor 2 Boss)
+* [TBD] (Floor 3 Boss)
 * The Dungeon Master (Final Boss)
 
 # Tentative Ideas
 * [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
+* Ancient Mew boss (iconic pokemon tcg card)
+* Dancer of the Dark Flower (Black Lotus reference) (iconic MTG card)
 * Token Master (spawns minions, themed after token cards (like in MTG))
-* The Tarot Reader (Themed after tarot cards)
+* Fortune Teller/The Tarot Reader (Themed after tarot cards)
 * Casino/Playing Card Themed Boss
 * Chess Boss
 * Mafia/Werewolf themed boss (social deduction)
