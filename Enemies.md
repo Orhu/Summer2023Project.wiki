@@ -43,11 +43,11 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 
 ### [Skeletons](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Skeletons)
 * Legendary: Reaper
-* Spiky Skeleton
-* Bloody Skeleton
-* Soulbound Skeleton
+* [Spiky Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Spiky-Skeleton)
+* [Bloody Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Bloody-Skeleton)
+* [Soulbound Skeleton](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Soulbound-Skeleton)
 * Skeleton Archer
-* Skeleton Soul Collector
+* [Skeleton Soul Collector](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Skeleton-Soul-Collector)
 
 ### [Cosmic Cultists](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Cosmic-Cultists)
 * Legendary: Cosmic Beast
