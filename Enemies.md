@@ -34,7 +34,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * [Trapper](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Trapper)
 
 ### [Sewer Dwellers](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Sewer-Dwellers)
-* Legendary: WIP
+* Legendary: Sludge Monster
 * Large Slime
 * Medium Slime
 * Small Slime
@@ -42,7 +42,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Bat
 
 ### [Skeletons](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Skeletons)
-* Legendary: WIP
+* Legendary: Reaper
 * Spiky Skeleton
 * Bloody Skeleton
 * Soulbound Skeleton
