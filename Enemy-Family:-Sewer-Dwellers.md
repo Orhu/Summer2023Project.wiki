@@ -1,7 +1,7 @@
 # Sewer Dwellers (Enemy Family)
 Sewer Dwellers, born and bred in the depths of sewage, developed a host of deadly tools they can utilize to become formidable adversaries. Sewer Dwellers compensate for their individual lack of damage with swarming tactics and large health pools. Though a solitary Sewer Dweller may not appear menacing, their combined numbers can quickly overwhelm any intruder.
 
-## Special Ability
+## Passive Ability
 Mutated: With each spawn, Sewer Dwellers possess a small chance of undergoing a powerful mutation. This mutation can occur during splitting, summoning, or any other form of emergence.
 ### Possible Mutations
 * Leaky: Periodically shoots a projectile in a random direction
