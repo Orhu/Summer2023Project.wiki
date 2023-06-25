@@ -187,6 +187,14 @@ Ex:
 
 Note: There are other syntaxes like `if (varToTest is { } localVar)` and `if (varToTest is var localVar)`, but I would avoid using them as they make this already somewhat hard-to-read pattern even harder to read.
 
+
+### Nullable Types
+Nullable types are a feature of C# that allows any value type (int, bool, etc) to null. This is useful for cases when you may or may not return a valid value from a function. For example, a find index function could be written like this `int? FindIndex(T item) { ... }` instead of saying that an arbitrary value like -1 is when nothing was found, instead you can use the HasValue function or the ?? operator. For more info see these pages:
+* https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/1t3y8s4s(v=vs.100)
+* https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/ms173224(v=vs.100)
+
+
+
 ## Other resources
 Here are some videos that very well explain some core concepts and give really good advice, and are the basis for how I code. Feel free to check out the other videos by this person, but they stray a bit from these coding standards.
 * [Naming Things in Code](https://youtu.be/-J3wNP6u5YU)
