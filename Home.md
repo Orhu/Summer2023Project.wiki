@@ -12,6 +12,8 @@
 
 [File Structure Guide](https://github.com/Orhu/Summer2023Project/wiki/File-Structure-Guide) details how files should be structured in the repository.
 
+[Problem Chord Reporting](https://github.com/Orhu/Summer2023Project/wiki/Problem-Chord-Reporting) is a list of chords that create problems in one way or another. If you encounter any problematic chords during a playthrough/playtest, report them here!
+
 ### Design
 
 [Design Hub](https://github.com/Orhu/Summer2023Project/wiki/Design-Hub) is the hub for the design team's pages.
