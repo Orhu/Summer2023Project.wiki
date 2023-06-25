@@ -1,7 +1,7 @@
 # Goblins (Enemy Family)
 Goblins are cunning and resourceful creatures, employing their wily tricks and ingenious tools to triumph over their adversaries. Though they may possess average health and damage, their versatility and unique set of abilities make them a formidable and adaptable enemy family, capable of excelling in any given situation.
 
-## Special Ability
+## Passive Ability
 Light Feet: Goblins utilize their nimble nature and lightning reflexes to evade ground-based traps. They will not trigger any activated traps, and are not dealt any damage by static traps (such as spikes).
 
 ## Stats
