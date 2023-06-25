@@ -35,11 +35,11 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 
 ### [Sewer Dwellers](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Sewer-Dwellers)
 * Legendary: Sludge Monster
-* Large Slime
-* Medium Slime
-* Small Slime
-* Rat
-* Bat
+* [Large Slime](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Large-Slime)
+* [Medium Slime](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Medium-Slime)
+* [Small Slime](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Small-Slime)
+* [Rat](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Rat)
+* [Bat](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Bat)
 
 ### [Skeletons](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:-Skeletons)
 * Legendary: Reaper
