@@ -21,7 +21,7 @@ The Cauldron of Desire can be positioned in one of 5 spots:
 The Cauldron of Desire draws one card at a time, revealing them to the player as they are drawn. The Cauldron of Desire draws three cards which determine its next attack pattern.
 
 ### Moving
-The Cauldron of Desire moves to one of its other positions. It must move during this phase (can't select the spot it is on currently).
+The Cauldron of Desire moves to one of its other positions. It must move during this phase (can't select the spot it is on currently). To move, it hops around in a manner reminiscent of the Iron Maiden enemy in Enter the Gungeon.
 
 ### Card Playing
 The Cauldron of Desire has several attacks depending on which cards are drawn. It plays them sequentially, waiting 10 seconds before playing the next attack.
