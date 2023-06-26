@@ -48,7 +48,7 @@ Fires several rewind orbs, in random directions.
 ### Plague Cloud
 Pushes out four slow moving clouds of poison gas in the cardinal directions, then four more in the diagonal directions.
 
-### TBD (may be too difficult to implement)
+### Wildfire (may be too difficult to implement)
 Creates prison-bar pattern of projectiles that the player must stand between to dodge the attack. This attack is telegraphed first with phantasmal projectiles that deal no damage. This attack can come from any of the 4 cardinal directions.
 
 ### Bubble
