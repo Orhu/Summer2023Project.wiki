@@ -22,7 +22,6 @@ The duration limits on different status effects can be negated by various cards,
 * **Poisoned**: Poisoned entities suffer ticking damage that increases for every stack applied.
 * **Regeneration**: Regenerating entities heal 1 HP every 0.5s. Each stack of regen increases the amount of HP healed per tick by 1.
 * **Rooted**: Rooted entities cannot move. (this is also used as a way to lock the player in place while certain spells are being cast)
-* **Silenced**: Silenced entities cannot play cards or attack.
 * **Soaked**: Soaked entities automatically receive 2x stacks of a status effect when inflicted. Each stack increases the duration of the effect by 2s up to 10s.
 * **Stunned**: Stunned entities cannot move and are unable to attack/play cards (rooted and silenced).
 
@@ -44,5 +43,6 @@ The duration limits on different status effects can be negated by various cards,
 * **Fortified**: Fortified entities take half damage when hit, rounded down. Attacks that deal 1 HP instead deal 0 HP. Each stack increases the duration of the effect by 2s up to a maximum of 10s.
 * **Frightened**: (enemies only, no bosses) Frightened enemies will try to run away from the player (essentially, this just means they will move the opposite direction they normally want to).
 * **Purified**: Purified entities cannot suffer any status effects. Each stack increases the duration of the effect by 2s up to 10s.
+* **Silenced**: Silenced entities cannot play cards or attack.
 * **Sturdy**: Sturdy entities cannot be knocked back by attacks.
 * **Thorns**: Entities with thorns deal 1 dmg to any entities that damage them with on touch attacks (not projectiles). Each stack of thorns increases the damage dealt by 1 dmg.
