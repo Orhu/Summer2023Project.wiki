@@ -74,7 +74,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 # Tentative Ideas
 * [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
 * The Lost Creature (Ancient Mew) boss (iconic Pokémon card)
-* Champion of Black Petals (Black Lotus reference) (iconic MTG card)
+* Hero of Black Petals (Black Lotus reference) (iconic MTG card)
 * Token Master (spawns minions, themed after token cards (like in MTG))
 * Fortune Teller/The Tarot Reader (Themed after tarot cards)
 * Casino/Playing Card Themed Boss
