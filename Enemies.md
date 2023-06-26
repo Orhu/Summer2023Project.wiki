@@ -66,7 +66,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * Imp
 
 ## Floor Bosses
-* Cauldron of Desire ("Pot of Greed") (name WIP) (Floor 1 Boss)
+* [Cauldron of Desire](https://github.com/Orhu/Summer2023Project/wiki/Floor-Boss:-Cauldron-of-Desire) (name WIP) (Floor 1 Boss)
 * [TBD] (Floor 2 Boss)
 * [TBD] (Floor 3 Boss)
 * The Dungeon Master (Final Boss)
