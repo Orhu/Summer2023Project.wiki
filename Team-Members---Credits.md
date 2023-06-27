@@ -9,3 +9,4 @@
 * Tina - UI Art and Environment Art
 * Roshelle - Narrative Design and Playtest Coordination
 * John - Producer
+* Sydney - Producer
