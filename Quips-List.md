@@ -7,3 +7,4 @@
 * Get your quip on!
 * It's time to b-b-b-b-battle! (honestly we could probably do duel)
 * Go! Green Nose Purple Wyvern!
+* Believe in the heart of the cards!
