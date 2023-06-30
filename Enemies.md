@@ -69,7 +69,7 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 * [Cauldron of Desire](https://github.com/Orhu/Summer2023Project/wiki/Floor-Boss:-Cauldron-of-Desire) (name WIP) (Floor 1 Boss)
 * [The Lost Creature](https://github.com/Orhu/Summer2023Project/wiki/Floor-Boss:-The-Lost-Creature) (Floor 2 Boss)
 * [Hero of Black Petals](https://github.com/Orhu/Summer2023Project/wiki/Floor-Boss:-Hero-of-Black-Petals) (Floor 3 Boss)
-* [The Cardificer](https://github.com/Orhu/Summer2023Project/wiki/Finsl-Boss:-The-Cardificer) (Final Boss)
+* [The Cardificer](https://github.com/Orhu/Summer2023Project/wiki/Final-Boss:-The-Cardificer) (Final Boss)
 
 # Tentative Ideas
 * [Master of Minions](https://github.com/Orhu/Summer2023Project/wiki/Enemy:Master-of-Minions)
