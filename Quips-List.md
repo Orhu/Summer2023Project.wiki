@@ -9,3 +9,4 @@
 * Go! Green Nose Purple Wyvern!
 * Believe in the heart of the cards!
 * Untap! Upkeep! Draw!
+* Pocachu! I choose you!
