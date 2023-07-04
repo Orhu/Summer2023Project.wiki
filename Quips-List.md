@@ -14,3 +14,6 @@
 * Deck-building, an essential part of a balanced breakfast!
 * The best time to wear a striped sweater, is when you dungeon crawl~
 * Take the cannoli!
+* Bears, Beets, Battlestar Galactica
+* You miss 100% of the shots you don't take - Wayne Gretszky - Michael Scott
+
