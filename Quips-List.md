@@ -10,3 +10,7 @@
 * Believe in the heart of the cards!
 * Untap! Upkeep! Draw!
 * Pocachu! I choose you!
+* Now with 20% less fat!
+* Deck-building, an essential part of a balanced breakfast!
+* The best time to wear a striped sweater, is when you dungeon crawl~
+* Take the cannoli!
