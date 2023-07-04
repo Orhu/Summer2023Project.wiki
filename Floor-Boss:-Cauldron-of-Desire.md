@@ -20,43 +20,31 @@ The Cauldron of Desire can be positioned in one of 5 spots:
 ### Card Picking
 The Cauldron of Desire draws one card at a time, revealing them to the player as they are drawn. The Cauldron of Desire draws three cards which determine its next attack pattern.
 
+### Card Playing
+The Cauldron of Desire has several attacks depending on which cards are drawn. It plays them sequentially, not all at once.
 ### Moving
 The Cauldron of Desire moves to one of its other positions. It must move during this phase (can't select the spot it is on currently). To move, it hops around in a manner reminiscent of the Iron Maiden enemy in Enter the Gungeon.
-
-### Card Playing
-The Cauldron of Desire has several attacks depending on which cards are drawn. It plays them sequentially, waiting 10 seconds before playing the next attack.
 
 ## Attacks
 The Cauldron of Desire's attacks are empowered versions of cards available to the player.
 
 ### Spectral Arrow
-Launches a small volley of spectral arrows in random directions. After a short delay, the spectral arrows begin homing towards the player until their lifetime ends. 
+Launches several small volleys of arrows over time. Each volley turns to the player after a short delay, and fires in that direction.
 
 ### Whirlpool
-Fires bullets in a whirlpool pattern that expand from its current position.
+Fires bullets in a whirlpool pattern that expand from the Cauldron's current position.
 
 ### Gamma Burst
 Creates 4 large large lasers that fill the room in the cardinal directions. Then, starts spinning slowly.
-_Simpler Alternative: Fires lasers on cardinal directions, then diagonals._
-
-### Icicle Spray
-Creates a moderate range cone of bullets aimed at the player.
-
-### Rewind Orb
-Fires several rewind orbs, in random directions.
 
 ### Plague Cloud
-Pushes out four slow moving clouds of poison gas in the cardinal directions, then four more in the diagonal directions.
+Puffs several slow moving clouds that linger, dealing damage to the player if inside.
 
-### Wildfire (may be too difficult to implement)
-Creates prison-bar pattern of projectiles that the player must stand between to dodge the attack. This attack is telegraphed first with phantasmal projectiles that deal no damage. This attack can come from any of the 4 cardinal directions.
+### Escape Velocity
+Summons an orbiting shield of asteroids that block incoming projectiles. After some delay, launch the remaining orbitals out from the pot's position.
 
-### Bubble
-Fires several Bubble attacks in random directions that move slowly and bounce around the room.
-
-### Orbiter Shield
-Summons an orbiting shield of bullets that block incoming projectiles. After some delay, launch the remaining orbitals out from the pot's position.
-
+### Echoing Shout
+Fires fast-moving projectiles in all directions originating at the Cauldron.
 
 ## Finite State Machine
 ```
