@@ -93,13 +93,13 @@ Each [Fight Card] adds various cards to this deck:
 	- Black-Petaled Flower — Copies the behavior of the Hero of Black Petals' [Sealing Circle] attack. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 20s)
 	
 ## Master of the Game
-- This version of the boss fight is meant to be extremely difficult. The Cardificer's health and movement speed are doubled if this card is selected. The boss also uses borderline cheaty cards that are not particularly fair to play against.
+- This version of the boss fight is meant to be extremely difficult. The Cardificer's health is doubled if this card is selected. The boss also uses borderline cheaty cards that are not particularly fair to play against.
 	Meta Cards:
 	- Golden Shield — Creates a permanent shield around the Cardificer that activates when more than 64 damage (subject to change) is dealt to the Cardificer in the span of 5 seconds. This card is automatically played at the start of the boss fight and is not present in the Cardificer's normal deck.	
 	- Time Warp — Causes the game's time scale to move back and forth between 0.5x and 1.5x for about 10 in-engine seconds. (CD = 25s)
 	- Wrath — Causes one corner of the room to be hit with what looks like a punching fist that appears from the sky. (CD = 15s)
 	- Spell Override — All active projectiles (not bombs) belonging to the player are destroyed and replaced by duplicate copies of said projectiles, now belonging to the Cardificer, aimed in the direction of the player.
- 	- Summon Foes — Spawns 8 completely random enemies of any quality and any family into the room (including minibosses). The Cardificer disengages from combat until these enemies are defeated. (CD = N/A)
+ 	- Summon Foes — Spawns 8 completely random enemies of any quality and any family into the room (including minibosses). The Cardificer disengages from combat until these enemies are defeated. (CD = N/A). All enemies have double their movement speed and health.
 	- Duplicate Card — The Cardificer duplicates the next spell you cast and adds it to his deck. (CD = 10s)
 	- Top Deck — The Cardificer draws a card to aid in the current situation of the fight: (CD = 5s)
 		- If the Cardificer has less than 5% HP, draw Second Wind (only one time)
