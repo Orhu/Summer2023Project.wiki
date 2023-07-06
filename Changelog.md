@@ -7,6 +7,7 @@ All notable changes between builds will be documented here.
 - Updated visuals on slash, icicle spray, lightning, bubble, poison blade, mana bullet, and ball lightning
 - Updated visuals on coin pickup items
 - Swapped $ in Gold counter in UI for a picture of a coin
+- Fixed weird lighting on floors
 
 ## v0.1.0 - 2023-07-05
 
