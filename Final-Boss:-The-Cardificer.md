@@ -52,7 +52,6 @@ Each [Fight Card] adds various cards to this deck:
 	- Poison Blade
 	- Mana Bullet
 	- Plague Cloud
-	- Rewind Orb
 	- Fire Breath
 	- Burning Air
 	- Spectral Arrow
