@@ -84,8 +84,8 @@ Each [Fight Card] adds various cards to this deck:
 ## Master of Champions
 - This adds the following cards:
 	Floor Boss Cards:
-	- Cauldron of Desire — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (CD = 20s)
-	- The Lost Creature — Copies the behavior of The Lost Creature's [Reflect] attack, fizzling player attacks for a brief period of time and firing them back at the player. The animation for using this card places a (legally distinct version of a) Pokémon TCG card into the Cardificer's hand. (CD = 20s)
+	- Avaricious Pot — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (CD = 20s)
+	- Ancient Hieroglyphs — Copies the behavior of The Lost Creature's [Reflect] attack, fizzling player attacks for a brief period of time and firing them back at the player. The animation for using this card places a (legally distinct version of a) Pokémon TCG card into the Cardificer's hand. (CD = 20s)
 	- Black-Petaled Flower — Copies the behavior of the Hero of Black Petals' [Sealing Circle] attack. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 20s)
 	
 ## Master of the Game
