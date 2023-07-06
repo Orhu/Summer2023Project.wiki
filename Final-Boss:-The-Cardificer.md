@@ -74,7 +74,7 @@ Each [Fight Card] adds various cards to this deck:
 	- Bolt of Night
 	- Gamma Burst
 	- Leeching Touch
-	- Clusterbombs
+	- Clusterbomb
 - Note that these don't get chorded and several may need slight tweaks to scale up to the size of the Cardificer, but are otherwise identical to the versions of these cards that the player has.
 - Also worth noting that the Cardificer can have cards the player hasn't unlocked, so this is a really cool way to tease locked cards to the player.
 
