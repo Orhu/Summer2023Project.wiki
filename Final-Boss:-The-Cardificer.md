@@ -27,7 +27,7 @@
 	- Darkness — The boss room is darkened for 15s. (CD = 6s)
 	- Channel — After 5 seconds, all card slots are immediately reopened. (CD = 5s)
 	- Counterspell — If present in the Cardificer's hand, this card is not played. Instead it is saved until the player casts a Rare spell, or the 10th spell they cast after this card enters the Cardificer's hand, and played in response, causing the spell to fizzle. (CD = 8s)
-        - Board Wipe — All active projectiles and effects on all entities are instantly destroyed/removed. (CD = 15s) (done via cleansing all entities in the room and destroying all active projectiles)
+    - Board Wipe — All active projectiles and effects on all entities are instantly destroyed/removed. (CD = 15s) (done via cleansing all entities in the room and destroying all active projectiles)
 
 - The Cardificer does not move, but remains stationary in the center of the room for the duration of the fight.
 
