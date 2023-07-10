@@ -37,7 +37,7 @@ _Gap-closers who want to get up close and personal_
 _Mind their own business and wander, but throw projectiles when the player gets too close_
 * Spear Thrower
 * Bowler
-* Boomerang Wandering Ranged (name WIP)
+* Homing Wandering Ranged (name WIP)
 * Shotgun Wandering Ranged (name WIP)
 
 ### Targeted Ranged
@@ -62,29 +62,29 @@ _Trades movement speed for health (and vice versa), tries to close in on player 
 ### Pest
 _Doesn't care about the player. Freely wanders the room, providing a pseudo-environmental hazard_
 * Rat
-* Termite (name WIP) (summons another termite every X seconds)
+* Termite (name WIP)
+* Termite Queen (name WIP) (summons a Termite every X seconds)
 
 ### Trapper
 _Places environmental traps that take a while to lay. Runs away when the player gets too close_
 * Bear Trapper (name WIP)
 * Caltrops/Spike Trapper (name WIP)
-* Gas Trapper (name WIP)
-* Cobweb Trapper (name WIP)
+* Reflect Trapper (name WIP)
 * Engineer Trapper (name WIP) (places small turrets)
 
 ### Area Denial
 _Behave the same as Targeted Ranged but have powerful area denial attacks_
 * Hush Alchemist (name WIP)
 * Chilly/Cobweb Alchemist (name WIP)
-* Surfer Alchemist (name WIP)
 * Ghost Pepper Alchemist (name WIP)
+* Master Brewer (name WIP)
 
 ### Support
 _Behave the same as Targeted Ranged but attack their allies instead. Stands still while firing an attack, or directly buffing an ally. Runs away if player gets too close_
 * Cleansing Alchemist (name WIP)
 * Flowing Alchemist (name WIP)
 * Orbital Shield Support (name WIP)
-* Health Regen Support (name WIP)
+* Berserker Support (name WIP) (gives temporary movespeed, regen, and damage buff)
 
 ## Enemies (Outdated)
 ### [Goblins](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:Goblins)
