@@ -24,7 +24,68 @@ Bosses have a much more complex set of behaviors than regular enemies, with each
 Below is a list of enemies organized by family. Each enemy has its own page where its behavior (as well as behaviors inherited from other enemies) are outlined.
 _Note: Links will be inserted as enemy wiki pages are created. If there is a missing link, and you are looking for info on that particular enemy, please reach out to Zak for the latest status._
 
-## Enemies 
+## Enemies
+### Melee
+_Gap-closers who want to get up close and personal_
+* Basic Melee (name WIP)
+* Orbital Shield Melee (name WIP)
+* Directional Shield Melee (name WIP)
+* Reflect Melee (name WIP)
+
+### Wandering Ranged
+_Mind their own business and wander, but throw projectiles when the player gets too close_
+* Spear Thrower
+* Bowler
+* Boomerang Wandering Ranged (name WIP)
+* Shotgun Wandering Ranged (name WIP)
+
+### Targeted Ranged
+_Try to achieve line of sight for attacks, but run away if the player gets too close_
+* Basic Targeted Ranged (name WIP)
+* Burn Targeted Ranged (name WIP)
+* Freezing Targeted Ranged (name WIP)
+* Random Projectile Targeted Ranged (name WIP)
+
+### Teleporter
+_Quickly closes space on the player by remembering their position and moving there, denying the player from standing still for too long_
+* Miner
+* Dynamite Miner (name WIP)
+
+### Swarmer
+_Trades movement speed for health (and vice versa), tries to close in on player and deal on touch damage_
+* Medium Slime
+* Small Slime
+* Bat
+* Large Slime
+
+### Pest
+_Doesn't care about the player. Freely wanders the room, providing a pseudo-environmental hazard_
+* Rat
+* Termite (name WIP)
+
+### Trapper
+_Places environmental traps that take a while to lay. Runs away when the player gets too close_
+* Bear Trapper (name WIP)
+* Caltrops/Spike Trapper (name WIP)
+* Gas Trapper (name WIP)
+* Cobweb Trapper (name WIP)
+* Reflect Trapper (name WIP)
+
+### Area Denial
+_Behave the same as Targeted Ranged but have powerful area denial attacks_
+* Hush Alchemist (name WIP)
+* Chilly/Cobweb Alchemist (name WIP)
+* Surfer Alchemist (name WIP)
+* Ghost Pepper Alchemist (name WIP)
+
+### Support
+_Behave the same as Targeted Ranged but attack their allies instead. Stands still while firing an attack, or directly buffing an ally. Runs away if player gets too close_
+* Cleansing Alchemist (name WIP)
+* Flowing Alchemist (name WIP)
+* Orbital Shield Support (name WIP)
+* Health Regen Support (name WIP)
+
+## Enemies (Outdated)
 ### [Goblins](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:Goblins)
 * Legendary: Goblin King
 * [Spear Thrower](https://github.com/Orhu/Summer2023Project/wiki/Enemy:-Spear-Thrower)
