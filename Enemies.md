@@ -70,7 +70,7 @@ _Places environmental traps that take a while to lay. Runs away when the player 
 * Caltrops/Spike Trapper (name WIP)
 * Gas Trapper (name WIP)
 * Cobweb Trapper (name WIP)
-* Reflect Trapper (name WIP) (places 1x1 reflect shapes)
+* Engineer Trapper (name WIP) (places small turrets)
 
 ### Area Denial
 _Behave the same as Targeted Ranged but have powerful area denial attacks_
