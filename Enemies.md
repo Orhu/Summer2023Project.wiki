@@ -25,12 +25,13 @@ Below is a list of enemies organized by family. Each enemy has its own page wher
 _Note: Links will be inserted as enemy wiki pages are created. If there is a missing link, and you are looking for info on that particular enemy, please reach out to Zak for the latest status._
 
 ## Enemies
+Room Controllers are the final enemy in each category's list. For example, Melee's Room Controller is the Reflect Melee enemy.
 ### Melee
 _Gap-closers who want to get up close and personal_
 * Basic Melee (name WIP)
 * Orbital Shield Melee (name WIP)
 * Directional Shield Melee (name WIP)
-* Reflect Melee (name WIP)
+* Reflect Melee (name WIP) (has a large reflect shape surrounding it, forcing the player to get inside in order to attack)
 
 ### Wandering Ranged
 _Mind their own business and wander, but throw projectiles when the player gets too close_
@@ -47,8 +48,8 @@ _Try to achieve line of sight for attacks, but run away if the player gets too c
 * Random Projectile Targeted Ranged (name WIP)
 
 ### Teleporter
-_Quickly closes space on the player by remembering their position and moving there, denying the player from standing still for too long_
-* Miner
+_Quickly closes space on the player by remembering their position and quickly moving there, denying the player from standing still for too long_
+* Basic Miner (name WIP)
 * Dynamite Miner (name WIP)
 
 ### Swarmer
@@ -61,7 +62,7 @@ _Trades movement speed for health (and vice versa), tries to close in on player 
 ### Pest
 _Doesn't care about the player. Freely wanders the room, providing a pseudo-environmental hazard_
 * Rat
-* Termite (name WIP)
+* Termite (name WIP) (summons another termite every X seconds)
 
 ### Trapper
 _Places environmental traps that take a while to lay. Runs away when the player gets too close_
@@ -69,7 +70,7 @@ _Places environmental traps that take a while to lay. Runs away when the player 
 * Caltrops/Spike Trapper (name WIP)
 * Gas Trapper (name WIP)
 * Cobweb Trapper (name WIP)
-* Reflect Trapper (name WIP)
+* Reflect Trapper (name WIP) (places 1x1 reflect shapes)
 
 ### Area Denial
 _Behave the same as Targeted Ranged but have powerful area denial attacks_
