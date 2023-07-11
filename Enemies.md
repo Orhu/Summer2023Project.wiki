@@ -27,30 +27,32 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 ## Enemies
 Room Controllers are the final enemy in each category's list. For example, Melee's Room Controller is the Reflect Melee enemy.
 ### Melee
-_Gap-closers who want to get up close and personal_
+_Gap-closers who want to get up close and personal. Use a basic slash-style attack, not on touch. Knockback is half as effective._
 * Basic Melee (name WIP)
-* Orbital Shield Melee (name WIP)
-* Directional Shield Melee (name WIP)
+* Orbital Shield Melee (name WIP) (summons an orbital shield every X seconds that blocks projectiles. Should be enough to be difficult to break from afar without being irritating to play against. Also, the slash/orbital should behave such that the slash can be hit without the player being destroyed by the orbitals)
+* Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering; if possible, should instantly break via slash or other shield-immune projectiles, otherwise simply travelling through the shield works too)
 * Reflect Melee (name WIP) (has a large reflect shape surrounding it, forcing the player to get inside in order to attack)
 
 ### Wandering Ranged
-_Mind their own business and wander, but throw projectiles when the player gets too close_
-* Spear Thrower
-* Bowler
-* Homing Wandering Ranged (name WIP)
-* Shotgun Wandering Ranged (name WIP)
+_Mind their own business and wander, but throw projectiles when the player gets too close._
+* Spear Thrower (shoots a basic spear projectile)
+* Bowler (shoots a long-life bowling ball that knocks back anything in its path)
+* Homing Wandering Ranged (name WIP) (shoots a weakly homing projectile)
+* Shotgun Wandering Ranged (name WIP) (shoots a shotgun blast that can be quite threatening if ignored)
 
 ### Targeted Ranged
-_Try to achieve line of sight for attacks, but run away if the player gets too close_
-* Basic Targeted Ranged (name WIP)
-* Burn Targeted Ranged (name WIP)
-* Freezing Targeted Ranged (name WIP)
-* Random Projectile Targeted Ranged (name WIP)
+_Try to achieve line of sight for attacks, but run away if the player gets too close._
+* Basic Targeted Ranged (name WIP) (shoots a rock, spear, or other basic projectile)
+* Burn Targeted Ranged (name WIP) (shoots a burn basic projectile)
+* Freezing Targeted Ranged (name WIP) (shoots a freezing/slowing basic projectile)
+* Random Projectile Targeted Ranged (name WIP) (selects a random projectile from many possibilities)
 
 ### Teleporter
-_Quickly closes space on the player by remembering their position and quickly moving there, denying the player from standing still for too long_
-* Basic Miner (name WIP)
-* Dynamite Miner (name WIP)
+_Able to deny the player standing still by denying a position they were recently in, forcing the player to move. Immune to knockback._
+* Basic Miner (name WIP) (throws basic rock projectile)
+* Basic Teleporter (name WIP) (same as miner but instead of burrowing and moving to a location, simply has a flat blink duration before it teleports to its desired location)
+* Sleepy Miner (name WIP) (~3 random direction small bubbles that bounce once or twice)
+* Dynamite Miner (name WIP) (throws slow-moving dynamite sticks that explode on impact)
 
 ### Swarmer
 _Trades movement speed for health (and vice versa), tries to close in on player and deal on touch damage_
@@ -62,6 +64,7 @@ _Trades movement speed for health (and vice versa), tries to close in on player 
 ### Pest
 _Doesn't care about the player. Freely wanders the room, providing a pseudo-environmental hazard_
 * Rat
+* Fly (name WIP)
 * Termite (name WIP)
 * Termite Queen (name WIP) (summons a Termite every X seconds)
 
@@ -69,7 +72,7 @@ _Doesn't care about the player. Freely wanders the room, providing a pseudo-envi
 _Places environmental traps that take a while to lay. Runs away when the player gets too close_
 * Bear Trapper (name WIP)
 * Caltrops/Spike Trapper (name WIP)
-* Reflect Trapper (name WIP)
+* Reflect Trapper (name WIP) (places 1x1 reflect shapes)
 * Engineer Trapper (name WIP) (places small turrets)
 
 ### Area Denial
