@@ -27,7 +27,8 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 ## Enemies
 Room Controllers are the final enemy in each category's list. For example, Melee's Room Controller is the Reflect Melee enemy.
 ### Melee
-_Gap-closers who want to get up close and personal. Use a basic slash-style attack, not on touch. Knockback is half as effective._
+_Gap-closers who want to get up close and personal. Knockback is half as effective._
+If we want, we can flip this and make the fast enemy use the slash attack and all other melee enemies use on touch.
 * Basic Melee (name WIP)
 * On-Touch Melee (name WIP) (fast)
 * Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering. The shield is much wider than the enemy itself, meaning it can shield allies) (slow)
