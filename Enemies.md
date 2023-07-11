@@ -29,24 +29,21 @@ Room Controllers are the final enemy in each category's list. For example, Melee
 ### Melee
 _Gap-closers who want to get up close and personal. Use a basic slash-style attack, not on touch. Knockback is half as effective._
 * Basic Melee (name WIP)
-* Thorny Melee (name WIP) (same as basic melee but goes for on touch damage)
-* Orbital Shield Melee (name WIP) (summons an orbital shield every X seconds that blocks projectiles. Should be enough to be difficult to break from afar without being irritating to play against. Also, the slash/orbital should behave such that the slash can be hit without the player being destroyed by the orbitals)
-* Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering; if possible, should instantly break via slash or other shield-immune projectiles, otherwise simply travelling through the shield works too)
+* On-Touch Melee (name WIP) (fast)
+* Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering. The shield is much wider than the enemy itself, meaning it can shield allies) (slow)
 * Reflect Melee (name WIP) (has a large reflect shape surrounding it, forcing the player to get inside in order to attack)
 
 ### Wandering Ranged
 _Mind their own business and wander, but throw projectiles when the player gets too close._
 * Spear Thrower (shoots a basic spear projectile)
 * Bowler (shoots a long-life bowling ball that knocks back anything in its path)
-* Homing Wandering Ranged (name WIP) (shoots a weakly homing projectile)
-* Shotgun Wandering Ranged (name WIP) (shoots a shotgun blast that can be quite threatening if ignored)
+* Shotgun Wandering Ranged (name WIP) (shoots a wide shotgun blast that can be quite threatening if ignored)
 
 ### Targeted Ranged
-_Try to achieve line of sight for attacks, but run away if the player gets too close._
+_??? (Behavior not designed yet, waiting for Malcolm to clarify what he is looking for)_
 * Basic Targeted Ranged (name WIP) (shoots a rock, spear, or other basic projectile)
-* Burn Targeted Ranged (name WIP) (shoots a burn basic projectile)
-* Freezing Targeted Ranged (name WIP) (shoots a freezing/slowing basic projectile)
-* Random Projectile Targeted Ranged (name WIP) (selects a random projectile from many possibilities)
+* Freezing Targeted Ranged (name WIP) (shoots a freezing/slowing basic projectile, deals less damage than standard projectile)
+* ??? (Room Controller undecided)
 
 ### Teleporter
 _Able to deny the player standing still by denying a position they were recently in, forcing the player to move. Immune to knockback._
@@ -73,22 +70,20 @@ _Doesn't care about the player. Freely wanders the room, providing a pseudo-envi
 _Places environmental traps that take a while to lay. Runs away when the player gets too close_
 * Bear Trapper (name WIP)
 * Caltrops/Spike Trapper (name WIP)
-* Reflect Trapper (name WIP) (places 1x1 reflect shapes)
-* Engineer Trapper (name WIP) (places small turrets)
+* Engineer Trapper (name WIP) (places small turret enemies that can be destroyed)
 
 ### Area Denial
-_Behave the same as Targeted Ranged but have powerful area denial attacks_
+_??? (Behavior not designed yet, waiting for Malcolm to clarify what he is looking for)_
 * Hush Alchemist (name WIP)
 * Chilly/Cobweb Alchemist (name WIP)
-* Ghost Pepper Alchemist (name WIP)
-* Master Brewer (name WIP)
+* Ghost Pepper Alchemist (name WIP) (throws potions much less quickly than other alchemists)
 
 ### Support
 _Behave the same as Targeted Ranged but attack their allies instead. Stands still while firing an attack, or directly buffing an ally. Runs away if player gets too close_
 * Cleansing Alchemist (name WIP)
 * Flowing Alchemist (name WIP)
 * Orbital Shield Support (name WIP)
-* Berserker Support (name WIP) (gives temporary movespeed, regen, and damage buff)
+* Berserker Support (name WIP) (gives temporary movespeed, damage reduction, and damage buff)
 
 ## Enemies (Outdated)
 ### [Goblins](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:Goblins)
