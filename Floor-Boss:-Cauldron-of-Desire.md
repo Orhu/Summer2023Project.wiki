@@ -34,41 +34,14 @@ Launches several small volleys of arrows over time. Each volley turns to the pla
 ### Whirlpool
 Fires bullets in a whirlpool pattern that expand from the Cauldron's current position.
 
-### Gamma Burst
-Creates 4 large large lasers that fill the room in the cardinal directions. Then, starts spinning slowly.
-
-### Plague Cloud
-Puffs several slow moving clouds that linger, dealing damage to the player if inside.
-
-### Escape Velocity
-Summons an orbiting shield of asteroids that block incoming projectiles. After some delay, launch the remaining orbitals out from the pot's position.
-
 ### Echoing Shout
 Fires fast-moving projectiles in all directions originating at the Cauldron.
 
-## Finite State Machine
-```
-Cauldron of Desire Starts in Draw Card State
+### Gamma Burst
+Fires a laser in a random diagonal direction, then sweeps clockwise or counterclockwise 90 degrees. The same cardinal direction cannot be selected twice in a row during this attack. Fires several laser attacks one at a time.
 
-Draw Cards:
-	- On State Enter:
-		- Draw X cards (attack sequences) randomly, then display them to the player one at a time.
-	- Transitions:
-		- Have all cards been drawn?
-			- If true, switch to Attack Card state 
+### Poison Blade
+Fires several small volleys of daggers in the four cardinal directions, slowly rotating clockwise or counterclockwise with each volley fired.
 
-Play Cards:
-	- On State Enter:
-		- Play all drawn cards (X second delay between each attack sequence, Y second delay between each attack)
-	- Transitions 
-		- Have I played all drawn cards? 
-			- If true, switch to Move state 
-
-Move:
-	- On State Enter:
-		- Pathfinding Target one of the five positions that is not my current position 
-		- Request and follow path 
-	- Transitions: 
-		- Have I reached my destination?
-			- If true, switch to Draw Card state
-```
+### Icy Blast
+Fires a cone of icy projectiles at the player.
