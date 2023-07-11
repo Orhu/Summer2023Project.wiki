@@ -29,6 +29,7 @@ Room Controllers are the final enemy in each category's list. For example, Melee
 ### Melee
 _Gap-closers who want to get up close and personal. Use a basic slash-style attack, not on touch. Knockback is half as effective._
 * Basic Melee (name WIP)
+* Thorny Melee (name WIP) (same as basic melee but goes for on touch damage)
 * Orbital Shield Melee (name WIP) (summons an orbital shield every X seconds that blocks projectiles. Should be enough to be difficult to break from afar without being irritating to play against. Also, the slash/orbital should behave such that the slash can be hit without the player being destroyed by the orbitals)
 * Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering; if possible, should instantly break via slash or other shield-immune projectiles, otherwise simply travelling through the shield works too)
 * Reflect Melee (name WIP) (has a large reflect shape surrounding it, forcing the player to get inside in order to attack)
