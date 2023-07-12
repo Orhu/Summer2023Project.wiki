@@ -28,7 +28,7 @@
 	- Pot of Greed (1x)
 	- Ancient Mew (1x)
 	- Black Lotus (1x)
-	- Warhorn (1x)
+	- Construct (1x)
 - At the start of the second phase of the fight, the boss will use a card to cast [Golden Shield], a permanent effect that lasts for the remainder of the fight, which activates if the boss takes more than 64 damage over the course of 5s and nullifies all damage until at least 2s have passed without the boss getting hit.
 - Each card is represented by a rune similar to the ones for the player's cards, however each one is a unique color.
 
