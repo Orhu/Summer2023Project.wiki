@@ -4,9 +4,17 @@
 * Liam - Lead Programming
 * Mabel - Programming
 * Alex - UI Programming
-* Matt - Audio Design and Audio Implementation
 * Stephie - Character Art and Character Animation
 * Tina - UI Art and Environment Art
+* Niko
+* Huy
 * Roshelle - Narrative Design and Playtest Coordination
+* Josh
+* Alexa
+* Sean
 * John - Producer
 * Sydney - Producer
+
+
+* Matt - Audio Design and Audio Implementation
+* Melvin - QA
