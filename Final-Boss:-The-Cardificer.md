@@ -56,13 +56,6 @@
 - Construct — The Cardificer takes several trading cards out from under his cloak and throws them, spreading them to the corners of the room, where they turn into random (non-legendary) enemies that attack the player. (AT = 6s)
 
 
-
-
-
-
-
-
-
 # OLD
 
 - The Cardificer is a vastly different boss fight from the other fights in the game. The boss maintains a deck, with his own hand of cards that functions similarly to the player's. He has 4 card slots, which are shown by runes displayed in an arc over his head (kind of like the health bars were). These cards are notably not player cards, but cards unique to the Cardificer's deck. He is unable to chord cards like the player is.
