@@ -84,9 +84,9 @@ Each [Fight Card] adds various cards to this deck:
 ## Master of Champions
 - This adds the following cards:
 	Floor Boss Cards:
-	- Avaricious Pot — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (CD = 20s)
-	- Ancient Hieroglyphs — Copies the behavior of The Lost Creature's [Reflect] attack, fizzling player attacks for a brief period of time and firing them back at the player. The animation for using this card places a (legally distinct version of a) Pokémon TCG card into the Cardificer's hand. (CD = 20s)
-	- Black-Petaled Flower — Copies the behavior of the Hero of Black Petals' [Sealing Circle] attack. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 20s)
+	- Pot of Greed — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (CD = 20s)
+	- Ancient Mew — Copies the behavior of The Lost Creature's [Reflect] attack, fizzling player attacks and firing them back at the player. The animation for using this card places a (legally distinct version of a) Pokémon TCG card into the Cardificer's hand. (CD = 20s)
+	- Black Lotus — Copies the behavior of the Hero of Black Petals' [Sealing Circle] attack. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 20s)
 	
 ## Master of the Game
 - This version of the boss fight is meant to be extremely difficult. The Cardificer's health is doubled if this card is selected. The boss also uses borderline cheaty cards that are not particularly fair to play against.
