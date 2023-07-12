@@ -40,20 +40,20 @@
 - When the boss's deck and hand are both empty, he will shuffle his discard pile and draw a new hand of 4 cards. This provides a large, window for the player to safely attack the boss. This window lasts about 5 seconds, as opposed to the 2-3 second window they usually have when the boss draws cards.
 
 ## Attacks
-- Stardust — Summons a bunch of projectiles that hang in place around the room for a while until they decay (10s). (AT = 10s)
+- Stardust — Summons a bunch of projectiles that hang in place around the room for a while until they decay (15s). (AT = 5s)
 - Planar Walk — Summons lines of projectiles that are fired at trajectories that create a small safe spot in the room that rotates around the outside wall. (AT = 20s)
 - Cosmic Lance — The boss quickly glides to one of the walls of the room and throws a long projectile along the center of the room that spawns smaller, circular projectiles along either side which fire outwards. (AT = 6s)
 - Cursed Sword — Creates a sword that hangs above the player's head for 5 seconds before stabbing downwards (the player must be moving straight in any direction to dodge this). If they are hit by the sword, they suffer 1 stack of curse. (AT = 6s)
 - Verdict — Summons a swarm of slow-moving projectiles that home to the player (similar to judgement, but slower and with weaker homing. (AT = 7s)
 - Demolish — Fires several projectiles in all directions that explode on impact. These projectiles can damage the Cardificer and are not phantasmal. (AT = 4s)
-- Darkness — The boss room is darkened for 15s. (AT = 3s)
-- Channel — Boss discards and redraws his hand. (AT = 3s)
-- Counterspell — If present in the Cardificer's hand, this card is not played. Instead it is saved until the player casts a Rare spell, or the 10th spell they cast after this card enters the Cardificer's hand, and played in response, causing the spell to fizzle. (AT = 1s)
-- Board Wipe — All active projectiles and effects on all entities are instantly destroyed/removed. (AT = 4s) (done via cleansing all entities in the room and destroying all active projectiles)
-- Pot of Greed — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (AT = 20s (however long a single cycle of the cauldron's attacks last + 5s))
+- Darkness — The boss room is darkened for 15s. (AT = 3s) (should be done via a behavior)
+- Channel — Boss discards and redraws his hand. (AT = 3s) (should be done via a behavior)
+- Counterspell — If present in the Cardificer's hand, this card is not played. Instead it is saved until the player casts a Rare spell, or the 10th spell they cast after this card enters the Cardificer's hand, and played in response, causing the spell to fizzle. (AT = 1s) (if possible, this should be done via a behavior rather than an action, as I think we will want to interupt the cast rather than fizzling it once it happens)
+- Board Wipe — All active projectiles and effects on all entities are instantly destroyed/removed. (AT = 4s) (done via cleansing all entities in the room and destroying all active projectiles) (this should also be done via a special behavior that clears all active projectiles in the scene (including on destroy things))
+- Pot of Greed — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (AT = 20s (however long a single cycle of the cauldron's attacks last + 5s)) (this should be done via a behavior)
 - Ancient Mew — Copies the behavior of The Lost Creature's [Reflect] attack, fizzling player attacks and firing them back at the player. The animation for using this card places a (legally distinct version of a) Pokémon TCG card into the Cardificer's hand. (AT = 15s (reflect length + 5s))
-- Black Lotus — Copies the behavior of the Hero of Black Petals' [Illusory Clones] attack, 3 times in quick succession. The ghosts are substituted in for ghost versions of the Cardificer, rather than the Hero as in the original fight. The sword is the same, though. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 35s (illusory clones length * 3 + 5s)
-- Construct — The Cardificer takes several trading cards out from under his cloak and throws them, spreading them to the corners of the room, where they turn into random (non-legendary) enemies that attack the player. (AT = 6s)
+- Black Lotus — Copies the behavior of the Hero of Black Petals' [Illusory Clones] attack, 3 times in quick succession. The ghosts are substituted in for ghost versions of the Cardificer, rather than the Hero as in the original fight. The sword is the same, though. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 35s (illusory clones length * 3 + 5s)) (this should be done via a behavior, but I'll make the actual slash for the attack part)
+- Construct — The Cardificer takes several trading cards out from under his cloak and throws them, spreading them to the corners of the room, where they turn into random (non-legendary) enemies that attack the player. (AT = 6s) (this should be done via a behavior and not an action)
 
 
 # OLD
