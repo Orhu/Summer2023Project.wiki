@@ -28,7 +28,7 @@
 	- Pot of Greed (1x)
 	- Ancient Mew (1x)
 	- Black Lotus (1x)
-	- Wrath (1x)
+	- Warhorn (1x)
 - At the start of the second phase of the fight, the boss will use a card to cast [Golden Shield], a permanent effect that lasts for the remainder of the fight, which activates if the boss takes more than 64 damage over the course of 5s and nullifies all damage until at least 2s have passed without the boss getting hit.
 - Each card is represented by a rune similar to the ones for the player's cards, however each one is a unique color.
 
@@ -53,8 +53,7 @@
 - Pot of Greed — Copies the behavior of the Cauldron of Desire's card picking attack, summoning any one of its attacks. The animation for using this card places a (legally distinct version of a) YuGiOh card into the Cardificer's hand. (AT = 20s (however long a single cycle of the cauldron's attacks last + 5s))
 - Ancient Mew — Copies the behavior of The Lost Creature's [Reflect] attack, fizzling player attacks and firing them back at the player. The animation for using this card places a (legally distinct version of a) Pokémon TCG card into the Cardificer's hand. (AT = 15s (reflect length + 5s))
 - Black Lotus — Copies the behavior of the Hero of Black Petals' [Illusory Clones] attack, 3 times in quick succession. The ghosts are substituted in for ghost versions of the Cardificer, rather than the Hero as in the original fight. The sword is the same, though. The animation for using this card places a (legally distinct version of a) Magic: The Gathering card into the Cardificer's hand. (CD = 35s (illusory clones length * 3 + 5s)
-- Wrath — Causes skeletal fists to rain down from the sky to wherever the player is standing. The player has a short amount of time to move out of the way before they are punched. This is similar to the Hero's [Lightning Bolt] attack, but covering a larger area, lasting longer, and happening faster.
-
+- Construct — The Cardificer takes several trading cards out from under his cloak and throws them, spreading them to the corners of the room, where they turn into random (non-legendary) enemies that attack the player. (AT = 6s)
 
 
 
