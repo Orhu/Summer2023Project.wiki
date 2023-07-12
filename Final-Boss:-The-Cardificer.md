@@ -43,40 +43,18 @@ Each [Fight Card] adds various cards to this deck:
 
 ## Master of Spells
 - Add any 3 of the following spells to the deck
-	- Fireball
-	- Icicle Spray
-	- Lightning
-	- Bubble
-	- Orbiter Shield
-	- Thorn Swarm
-	- Poison Blade
-	- Mana Bullet
-	- Plague Cloud
-	- Fire Breath
-	- Burning Air
-	- Spectral Arrow
-	- Echoing Shout
-	- Wildfire
-	- Boulder Lob
-	- Acid Spit
-	- Shatterbone
-	- Icy Blast
-	- Haze
-	- Escape Velocity
-	- Freezing Wind
-	- Bolt of Light
-	- Glacier
-	- Shockwave
-	- Plasma
-	- Seedlings
-	- Sludgeball
-	- Sticky Bomb
-	- Bolt of Night
-	- Gamma Burst
-	- Leeching Touch
-	- Clusterbomb
-- Note that these don't get chorded and several may need slight tweaks to scale up to the size of the Cardificer, but are otherwise identical to the versions of these cards that the player has.
-- Also worth noting that the Cardificer can have cards the player hasn't unlocked, so this is a really cool way to tease locked cards to the player.
+	- Ball Lightning — The boss electrifies an area around the center of the room, which fires off bullets along its circumference.
+	- Asteroid Rain — Asteroids rain down in quick succession around the room at random locations.
+	- Polymorph — Target dummies appear around the outside of the room. Polymorph bullets are fired at them, turning them into rats. If they hit the player, they just deal normal damage. Any dummies remaining at the end of the attack withdraw from the room.
+	- Aqua Veil — Creates a barrier around the boss that destroys incoming projectiles and damages any hostiles it touches.
+	- Judgement — Same behavior as [Verdict], but with tighter homing that makes it more difficult to dodge.
+	- Devil Bomb — The boss throws a devil bomb at the player that explodes, applying curse to anything within the explosion's radius.
+	- Eviscerate — The boss summons a giant spinning sword that rotates around the outside of the room. It disappears after completing 1 full rotation.
+	- Bonfire — The boss fires a series of bullets in a checker pattern (swapping between cardinal directions and diagonals for each shot) that apply burn.
+	- Leeching Touch — The boss fires a series of projectiles in a spiral. Each attack that hits heals the boss.
+	- Pestilence — The boss fires a single bullet with strong homing that inflicts Toxic on the player.
+	- Clusterbomb — Tje boss throws clusterbombs in all cardinal directions.
+- It is worth noting that the Cardificer can have cards the player hasn't unlocked, so this is a really cool way to tease locked cards to the player.
 
 ## Master of Legends
 - This adds no cards, but spawns one legendary enemy in the room along with any enemies directly tied to that legendary enemy's encounter.
