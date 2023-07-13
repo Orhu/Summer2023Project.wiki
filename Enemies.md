@@ -50,7 +50,7 @@ _Able to deny the player standing still by denying a position they were recently
 * Basic Miner (name WIP) (throws basic rock projectile, immune to knockback due to being attached to ground)
 * Basic Teleporter (name WIP) (same as miner but instead of burrowing and moving to a location, simply has a flat blink duration before it teleports to its desired location)
 * Sleepy Miner (name WIP) (~3 random direction small bubbles that bounce once or twice, immune to knockback due to being attached to ground)
-* Zip & Zap (name WIP) (Zip behaves just like a miner that moves extremely quickly, but dies in only one or two attacks. When Zip is killed, Zap is summoned and frantically chases the player around trying to avenge his friend) (teleporter/melee duo)
+* Zip & Zap (name WIP) (Zip behaves just like a miner that moves extremely quickly, but dies in only one or two attacks. When Zip is killed, Zap is summoned and frantically chases the player around trying to avenge his friend) (teleporter/melee duo) (tries to summon in the 3x3 area surrounding Zip's death location. If none of them are valid (all pits/rocks), then Zap will not be spawned)
 
 ### Swarmer
 _Trades movement speed for health (and vice versa), tries to close in on player and deal on touch damage_
