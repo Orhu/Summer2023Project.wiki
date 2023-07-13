@@ -33,7 +33,7 @@ _Gap-closers who want to get up close and personal. Deal on-touch damage._
 * Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering. The shield is much wider than the enemy itself, meaning it can shield allies) (very slow, knockback is half as effective)
 
 Two potential directions for Room Controller:
-* Dueling Melee (name WIP) (has four wide projectiles (think wave) surrounding it at all times, in an X tile radius from the enemy. These wide projectiles reflect--or simply blocks--enemy bullets, forcing the player to get within the zone to fight the enemy)
+* Dueling Melee (name WIP) (has four wide projectiles (think wave) surrounding it at all times, in an X tile radius from the enemy. These wide projectiles block enemy bullets, forcing the player to get within the zone to fight the enemy)
 * Slippery Melee (name WIP) (starts very slow, but extremely fast acceleration with weak deceleration. This makes the enemy "charge" towards the player but can't slow itself down very fast, forcing it to slip around and awkwardly take turns. This enemy theoretically can become one of the fastest enemies in the game in a straightaway. Also might have a powerful flail attack at close ranges, which is very hard to achieve since he is so slippy and slidey)
 
 ### Wandering Ranged
