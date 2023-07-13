@@ -31,6 +31,7 @@ _Gap-closers who want to get up close and personal. Deal on-touch damage._
 * Basic Melee (name WIP) (tankier & slower, knockback half as effective)
 * Fast Melee (name WIP) (fast)
 * Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering. The shield is much wider than the enemy itself, meaning it can shield allies) (very slow, knockback is half as effective)
+
 Two potential directions for Room Controller:
 * Reflect Melee (name WIP) (has four wide projectiles (think wave) surrounding it at all times, in an X tile radius from the enemy. These wide projectiles reflect enemy bullets, forcing the player to get within the zone to fight the enemy)
 * Slippery Melee (name WIP) (starts very slow, but extremely fast acceleration with weak deceleration. This makes the enemy "charge" towards the player but can't slow itself down very fast, forcing it to slip around and awkwardly take turns. This enemy theoretically can become one of the fastest enemies in the game in a straightaway. Also might have a powerful flail attack at close ranges, which is very hard to achieve since he is so slippy and slidey)
@@ -39,6 +40,7 @@ Two potential directions for Room Controller:
 _Mind their own business and wander, but throw projectiles when the player gets too close._
 * Spear Thrower (shoots a basic spear projectile)
 * Bowler (shoots a long-life bowling ball that knocks back anything in its path)
+
 Two potential directions for Room Controller:
 * Alchemist (lobs a potion that explodes on impact, can apply various status effects such as Freezing, Flowing, or Silenced. Enemies can also be affected by these AoEs)
 * Ima Firin Mah Laser (name WIP) (long charge telegraph, fires an infinite-range laser in the direction of the player. The player must kill the enemy or obstruct its line of sight to avoid the attack. Once the telegraph begins, the attack will be launched, regardless of range or line of sight. The laser cannot pierce obstacles, shields, or other blockers)
