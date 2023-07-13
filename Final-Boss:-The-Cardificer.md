@@ -44,7 +44,7 @@
 - Planar Walk — Summons lines of projectiles that are fired at trajectories that create a small safe spot in the room that rotates around the outside wall. (AT = 20s)
 - Cosmic Lance — The boss quickly glides to one of the walls of the room and throws a long projectile along the center of the room that spawns smaller, circular projectiles along either side which fire outwards. (AT = 6s)
 - Cursed Sword — Creates a sword that hangs above the player's head for 5 seconds before stabbing downwards (the player must be moving straight in any direction to dodge this). If they are hit by the sword, they suffer 1 stack of curse. (AT = 6s)
-- Verdict — Summons a swarm of slow-moving projectiles that home to the player (similar to judgement, but slower and with weaker homing. (AT = 7s)
+- Verdict — Summons a swarm of slow-moving projectiles that home to the player (similar to judgement, but slower and with weaker homing. (AT = 20s)
 - Demolish — Fires several projectiles in all directions that explode on impact. These projectiles can damage the Cardificer and are not phantasmal. (AT = 4s)
 - Darkness — The boss room is darkened for 15s. (AT = 3s) (should be done via a behavior)
 - Channel — Boss discards and redraws his hand. (AT = 3s) (should be done via a behavior)
