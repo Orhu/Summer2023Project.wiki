@@ -27,31 +27,28 @@ _Note: Links will be inserted as enemy wiki pages are created. If there is a mis
 ## Enemies
 Room Controllers are the final enemy in each category's list. For example, Melee's Room Controller is the Reflect Melee enemy.
 ### Melee
-_Gap-closers who want to get up close and personal. Knockback is half as effective._
-If we want, we can flip this and make the fast enemy use the slash attack and all other melee enemies use on touch.
-* Basic Melee (name WIP)
-* On-Touch Melee (name WIP) (fast)
-* Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering. The shield is much wider than the enemy itself, meaning it can shield allies) (slow)
-* Reflect Melee (name WIP) (has a large reflect shape surrounding it, forcing the player to get inside in order to attack)
+_Gap-closers who want to get up close and personal. Deal on-touch damage._
+* Basic Melee (name WIP) (tankier & slower, knockback half as effective)
+* Fast Melee (name WIP) (fast)
+* Directional Shield Melee (name WIP) (directional shield that always faces forward, blocks X projectiles before shattering. The shield is much wider than the enemy itself, meaning it can shield allies) (very slow, knockback is half as effective)
+Two potential directions for Room Controller:
+* Reflect Melee (name WIP) (has four wide projectiles (think wave) surrounding it at all times, in an X tile radius from the enemy. These wide projectiles reflect enemy bullets, forcing the player to get within the zone to fight the enemy)
+* Slippery Melee (name WIP) (starts very slow, but extremely fast acceleration with weak deceleration. This makes the enemy "charge" towards the player but can't slow itself down very fast, forcing it to slip around and awkwardly take turns. This enemy theoretically can become one of the fastest enemies in the game in a straightaway. Also might have a powerful flail attack at close ranges, which is very hard to achieve since he is so slippy and slidey)
 
 ### Wandering Ranged
 _Mind their own business and wander, but throw projectiles when the player gets too close._
 * Spear Thrower (shoots a basic spear projectile)
 * Bowler (shoots a long-life bowling ball that knocks back anything in its path)
-* Shotgun Wandering Ranged (name WIP) (shoots a wide shotgun blast that can be quite threatening if ignored)
-
-### Targeted Ranged
-_??? (Behavior not designed yet, waiting for Malcolm to clarify what he is looking for)_
-* Basic Targeted Ranged (name WIP) (shoots a rock, spear, or other basic projectile)
-* Freezing Targeted Ranged (name WIP) (shoots a freezing/slowing basic projectile, deals less damage than standard projectile)
-* ??? (Room Controller undecided)
+Two potential directions for Room Controller:
+* Alchemist (lobs a potion that explodes on impact, can apply various status effects such as Freezing, Flowing, or Silenced. Enemies can also be affected by these AoEs)
+* Ima Firin Mah Laser (name WIP) (long charge telegraph, fires an infinite-range laser in the direction of the player. The player must kill the enemy or obstruct its line of sight to avoid the attack. Once the telegraph begins, the attack will be launched, regardless of range or line of sight. The laser cannot pierce obstacles, shields, or other blockers)
 
 ### Teleporter
-_Able to deny the player standing still by denying a position they were recently in, forcing the player to move. Immune to knockback._
-* Basic Miner (name WIP) (throws basic rock projectile)
+_Able to deny the player standing still by denying a position they were recently in, forcing the player to move._
+* Basic Miner (name WIP) (throws basic rock projectile, immune to knockback due to being attached to ground)
 * Basic Teleporter (name WIP) (same as miner but instead of burrowing and moving to a location, simply has a flat blink duration before it teleports to its desired location)
-* Sleepy Miner (name WIP) (~3 random direction small bubbles that bounce once or twice)
-* Dynamite Miner (name WIP) (throws slow-moving dynamite sticks that explode on impact)
+* Sleepy Miner (name WIP) (~3 random direction small bubbles that bounce once or twice, immune to knockback due to being attached to ground)
+* Zip & Zap (name WIP) (Zip behaves just like a miner that moves extremely quickly, but dies in only one or two attacks. When Zip is killed, Zap is summoned and frantically chases the player around trying to avenge his friend) (teleporter/melee duo)
 
 ### Swarmer
 _Trades movement speed for health (and vice versa), tries to close in on player and deal on touch damage_
@@ -63,28 +60,22 @@ _Trades movement speed for health (and vice versa), tries to close in on player 
 ### Pest
 _Doesn't care about the player. Freely wanders the room, providing a pseudo-environmental hazard_
 * Rat
-* Fly (name WIP)
-* Termite (name WIP)
-* Termite Queen (name WIP) (summons a Termite every X seconds)
+* Flying Rat
+* Regal Rat (name WIP) (summons a smaller, weaker than normal rat every X seconds, up to some cap)
 
 ### Trapper
-_Places environmental traps that take a while to lay. Runs away when the player gets too close_
+_Places environmental traps that take a while to lay. Runs away when the player gets too close. Traps all naturally decay such that each trapper can only have 0-2 traps on the screen at a time._
 * Bear Trapper (name WIP)
 * Caltrops/Spike Trapper (name WIP)
-* Engineer Trapper (name WIP) (places small turret enemies that can be destroyed)
-
-### Area Denial
-_??? (Behavior not designed yet, waiting for Malcolm to clarify what he is looking for)_
-* Hush Alchemist (name WIP)
-* Chilly/Cobweb Alchemist (name WIP)
-* Ghost Pepper Alchemist (name WIP) (throws potions much less quickly than other alchemists)
+* Turret (name WIP) (can't move, very low HP, moderate-low range. If player is in range and the turret has line of sight, fire a projectile at the player every X seconds)
+* Engineer Trapper (name WIP) (places a Turret on the ground)
 
 ### Support
-_Behave the same as Targeted Ranged but attack their allies instead. Stands still while firing an attack, or directly buffing an ally. Runs away if player gets too close_
-* Cleansing Alchemist (name WIP)
-* Flowing Alchemist (name WIP)
-* Orbital Shield Support (name WIP)
-* Berserker Support (name WIP) (gives temporary movespeed, damage reduction, and damage buff)
+_Behave the same as Targeted Ranged but attack their allies instead. Stands still for the full duration of their summoned orbitals. Runs away if player gets too close_
+* Orbital Shield Support (name WIP) (phantasmal, shielded orbits, normal amount)
+* Reflect Orbital Support (name WIP) (phantasmal, reflect orbits, much less than normal amount)
+* Power Orbits Support (non-phantasmal, shielded orbits, normal amount but deal extra damage)
+* Conjure Familiar Orbital Support (name WIP) (phantasmal unbreakable orbit, only one, orbit fires a non-phantasmal basic projectile at the player every X seconds)
 
 ## Enemies (Outdated)
 ### [Goblins](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Family:Goblins)
