@@ -73,7 +73,7 @@ _Places environmental traps that take a while to lay. Runs away when the player 
 * Engineer Trapper (name WIP) (places a Turret on the ground)
 
 ### Support
-_Behave the same as Targeted Ranged but attack their allies instead. Stands still for the full duration of their summoned orbitals. Runs away if player gets too close_
+_Walk towards nearest enemy until within X tiles, then buffs that enemy with orbitals. Stands still for the full duration of their summoned orbitals. Attempts to run away if player gets too close._
 * Orbital Shield Support (name WIP) (phantasmal, shielded orbits, normal amount)
 * Reflect Orbital Support (name WIP) (phantasmal, reflect orbits, much less than normal amount)
 * Power Orbits Support (non-phantasmal, shielded orbits, normal amount but deal extra damage)
