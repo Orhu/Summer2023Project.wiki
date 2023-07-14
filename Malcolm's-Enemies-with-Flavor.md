@@ -33,7 +33,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Bowler
 - Gobbo Bowler (Tank Ranger) — A member of the Gobbo Tribe, this gobbo has extreme upper body strength, allowing it to lob massive boulders around rooms. In an effort to develop their boulder lobbing skills, these gobbos have begun a casual bowling league that meets on Saturdays in the Atelier's Grand Study.
-- Gobbo Excavator (Bowler Variant that throws boulders that deal more damage but don't bounce) — Taking upper body strength to another level, these gobbos literally wield entire boulders. Usually, the Cardificer uses these creatures to aid in construction efforts when he expands the Atelier, but it would seem he has them serving a different purpose thanks to all the unwelcome visitors.
+- Excavator Bowler (Bowler Variant that throws boulders that deal more damage but don't bounce) — Taking upper body strength to another level, these gobbos literally wield entire boulders. Usually, the Cardificer uses these creatures to aid in construction efforts when he expands the Atelier, but it would seem he has them serving a different purpose thanks to all the unwelcome visitors.
 
 ## Troll
 - Troll (Passive Tank) — A relative of the Gobbo Tribe, these creatures are almost always asleep. Their snot forms bubbles that create an extreme force when it pops, making them quite a dangerous threat, despite their lack of consciousness.
@@ -60,14 +60,14 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Paladin
 - Paladin (Shielding Targeted Ranged) — Another magi, this one adept in the defensive arts. This magi will create a shield of magical energy around itself, repelling most attacks.
-- Paladin Blademaster (Paladin Variant that makes reflecting bullets) — A master of both blades and spells, this magi is quite the fearsome foe, able to create a shield of magical blades around itself that reflect most attacks back at their casters.
+- Blademaster Paladin (Paladin Variant that makes reflecting bullets) — A master of both blades and spells, this magi is quite the fearsome foe, able to create a shield of magical blades around itself that reflect most attacks back at their casters.
 [Note, Magi all float off the ground, and thus have Flying]
 
 ### BELOW THIS LINE IS LESS REFINED/THOUGHT OUT DESIGNS/DESIGNS I YOINKED FROM ZAK
 
 ## Miner
 - Gobbo Miner (Burrowing Teleporter) — ???
-- Gobbo Earthbreaker (Miner Variant that creates an AoE attack around where it pops up) — 
+- Earthbreaker Miner (Miner Variant that creates an AoE attack around where it pops up) — 
 - Sleepy Miner (Miner Variant with a projectile similar to the Troll) — ???
 
 ## Phantom
