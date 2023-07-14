@@ -1,0 +1,131 @@
+# Enemies
+
+Enemies are grouped based on what they are variants of. Being a variant doesn't necessarily mean it has the same root behavior.
+
+## Walker
+- Walker (Basic Melee) — Once a mighty sentry defending the Cardificer's Atelier, now claimed by the Cardboard Rot that plagues the Cardificer's neglected minions. Their cardboard body rotted and decayed with mildew, this creature has turned to an undead monster shambles through the keep's lower levels still trying to fend off the odd intruder, for defending this place is all they've ever known.
+- Runner (Walker Variant with boosted speed) — A walker that has clung to some hope, not as damaged by Rot as most of their fellows. They are much faster than walkers and thusly more dangerous. One would do best to keep their distance, so far as they can.
+- Lantern Bearer (Walker Variant that leaves stationary projectiles behind) — A walker that clings to an old lantern. Curiously, the lantern leaves behind a trail of flames that only harm intruders.
+- Dribbler (Walker Variant that occasionally fires a bullet in a random direction) — Some of the oldest walkers have begun to exhibit strange symptoms of the Rot, namely a strange purge that flies off of their bodies. This is likely the reason the Rot has been able to spread to the upper floors of the Atelier.
+- Sentry (Walker Variant with fast movement and the ability to dodge) — One might notice that this soldier bares a striking resemblance to the walker. Indeed, this is what the walkers used to be, noble sentries defending the inner sanctum of the Atelier. Be careful when fighting these creatures as they are far more dangerous than any walker.
+
+## Hobgobbo
+- Hobgobbo (Tank Melee) — A massive gobbo that gorges on food, growing into a massive, fat beast. This monster can only move slowly due to its weight, but takes a lot of damage to kill and may get in the way of other enemies, serving as both a meat shield and a massive roadblock.
+- Hobgoblem (Hobgobbo Variant that is undamagable) — An "improvement" on the Hobgobbo made by the Cardificer as a solution to his problem with the Hobgobbos getting stuck in doorways, causing massive traffic jams throughout the Atelier. This beast is made out of rock instead of cardboard, but due to the Cardificier's lack of familiarity with the material, he was unable to get it to properly attack intruders and to stay on when nobody is around. However, due to their completely indestructable nature (so long as someone is present in the room to keep it turned on), these creatures have proven themselves to be quite the capable guards.
+- [Hobgobbo Variant C?]
+
+## Shieldbearer
+- Gobbo Shieldbearer (Directional Shield Melee) — One of the Cardificer's many gobbo warriors, this one equipped with a large shield that can block projectiles. Thankfully, the goblins are far too small to wield or see over the shield, so they wander aimlessly hoping they happen bump into someone and crush them.
+- [Shieldbearer Variant B (???)]
+- [Shieldbearer Variant C (Gobbo Sentinel) (A gobbo that can actually wield the shield effectively)]
+
+## Mini-taur
+- Mini-taur (Charger Melee) — Modeled after a monster the Cardificer discovered in an ancient tome, these monsters charge in straight lines whenever they see an enemy. Most advise moving in circles when fighting these foes, as they are completely unable to turn once they've begun to charge.
+- Cleat Mini-taur (Mini-taur Variant that can stop one time mid-charge) — An improvement on the Minitaur, the Cleat Minitaur weares shoes with strong spikes built into them that allow the beast to change direction mid-charge. Thankfully, it hasn't figured out how to do this more than once in a single charge.
+- Slippery Mini-taur (Mini-taur Variant that slips around) — The antithesis of the Cleated Minitaur, these creatures are unable stop charging due to their feet having been replaced with ice! Unfortunately, this has allowed them to become much better at changing their trajectory while charging, allowing them to change directions somewhat, though their lack of traction leaves a lot to be desired.
+
+## Throwers
+- Gobbo Spear Thrower (Line-Of-Sight Ranger) — A member of the Gobbo Tribe that wields a makeshift javelin. This gobbo will aimlessly wander a room and lob spears at any enemy it sees. Due to its terrible hearing and horrible short term memory, though, it will only ever see what is directly in front of itself and will usually forget it saw anyone and return to wandering after it spots someone. 
+- Gobbo Spear Flinger (Spear Thrower Variant that fires significantly faster) — A gobbo that cares for nothing more than speed. It has practiced countless hours to lob spears as fast as a cardboard creature is able. Where it gets all the spears from, who knows...
+- Gobbo Tracker (Spear Thrower Variant that tries to chase down the player) — One of the few spear throwers blessed with functional short term memory. This gobbo will try to hunt down anyone it sees, but if they are able to hide, or just run around a second corner, the Tracker will likely give up.
+- Gobbo Grenadier (Spear Thrower Variant that throws explosive projectiles) — Nobody knows how it managed to get its hand on black powder, but one things for sure: it sure knows how to use it.
+- Gobbo Magimancer (Spear Thrower Variant that fires a directional laser on sight) — There is a small sect of the Gobbo Tribe the Cardificer allows to access the Atelier's private armory. It would seem that they have gotten their hands on some of your spells... and figured out how to use them.
+
+## Bowler
+- Gobbo Bowler (Tank Ranger) — A member of the Gobbo Tribe, this gobbo has extreme upper body strength, allowing it to lob massive boulders around rooms. In an effort to develop their boulder lobbing skills, these gobbos have begun a casual bowling league that meets on Saturdays in the Atelier's Grand Study.
+- Gobbo Excavator (Bowler Variant that throws boulders that deal more damage but don't bounce) — Taking upper body strength to another level, these gobbos literally wield entire boulders. Usually, the Cardificer uses these creatures to aid in construction efforts when he expands the Atelier, but it would seem he has them serving a different purpose thanks to all the unwelcome visitors.
+
+## Troll
+- Troll (Passive Tank) — A relative of the Gobbo Tribe, these creatures are almost always asleep. Their snot forms bubbles that create an extreme force when it pops, making them quite a dangerous threat, despite their lack of consciousness.
+- [Troll Variant B?]
+
+## Horror
+- Horror (Pattern—Based Ranger) — The Cardificer failed many times trying to imbue the power of your spells into his creations before he eventually succeeded. This is one of those failures. These creatures repeatedly, involuntarily fire magic bullets in whatever direction they are facing. The mechanics of this are not clear, but no creature should have to live like this.
+- Rotting Horror (Horror Variant that vomits bullets (like acid spit)) — It is not unexpected that a horror, as stain on the Cardificer's reputation, would be something left to succumb to the Cardboard Rot. The Rot has turned the magic within the horror to a rancid poison, one which the horror will happily spew onto anyone who happens to be nearby at the right time.
+- Vengeful Horror (Horror Variant that fires in a shotgun spread) — The Cardificer dealt this horror the worst hand of all, giving it the gift of sentience before tossing it out with the rest. This horror harbors a resentment that causes the magic within it to grow stronger, making it fire several bullets at once rather than just one.
+- Overloading Horror (Horror Variant that explodes after a set amount of time) — A horror with more control than others. It is able to keep the energy within itself for longer, but if that energy builds to a point where it can no longer control it, the results will surely be explosive.
+
+## Apprentice
+- Apprentice (Single-Shot Targeted Ranger) — THIS IS NOT AN ENEMY ON ITS OWN. This enemy only spawns as variants. Each of the variants uses a slightly modified version of one of the player's spells.
+- Fire Apprentice — (Fireball) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one has been taught to cast a generic fireball spell, one you've doubtlessly mastered yourself.
+- Poison Apprentice — (Poison Blade) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one has been taught use throwing knives, for some reason, which it coats with a magical poison that is quite deadly to organic life.
+- Mana Apprentice — (Mana Bullet) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one has been taught to form balls of magic and launch them at enemies.
+- Shocker Apprentice — (Shockwave) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one has learned to weave its spells into unstable balls of electricity that launch sparks around itself.
+- Tideweaver Apprentice — (Waterspout) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one has mastered the art of manipulating water, allowing it to cast spells that can soak enemies.
+- Sludge Apprentice — (Sludgeball) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one, ever the trouble maker, has ventured down to the sewers, learning to manipulate the toxic sludge it finds down there.
+- Cosmic Apprentice — (Gamma Burst) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one is a true prodigy, having mastered the art of channeling the cosmos, allowing it to fire bursts of cosmic energy at its foes.
+
+## Magi
+- Magi (Multi-Shot Targeted Ranger) — One of the Cardificer's many magi, talented in the arts of magic, both offensive and defensive. This magi can shape its magic into unique patterns, posing a great threat to anyone unfamiliar with its spells.
+
+## Paladin
+- Paladin (Shielding Targeted Ranged) — Another magi, this one adept in the defensive arts. This magi will create a shield of magical energy around itself, repelling most attacks.
+- Paladin Blademaster (Paladin Variant that makes reflecting bullets) — A master of both blades and spells, this magi is quite the fearsome foe, able to create a shield of magical blades around itself that reflect most attacks back at their casters.
+[Note, Magi all float off the ground, and thus have Flying]
+
+### BELOW THIS LINE IS LESS REFINED/THOUGHT OUT DESIGNS/DESIGNS I YOINKED FROM ZAK
+
+## Miner
+- Gobbo Miner (Burrowing Teleporter) — ???
+- Sleepy Miner (Miner Variant with a projectile similar to the Troll) — ???
+- [Miner Variant C?]
+
+## Phantom
+- Phantom (Flying Teleporter) —
+- Cleaver Phantom (Phantom Variant that splits after each time it attacks) — A phantom that has the fearsome ability to divide itself into multiple identical copies. Fortunately, if any one of the phantoms takes damage, all its clones share the damage.
+- Rotting Phantom (Phantom Variant that vomits bullets (like the rotting horror)) — 
+
+## [Assault Teleporter]
+- ??? (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later)
+- [??? Variant B]
+- [??? Variant C]
+
+## [Pseudo-miniboss]
+- Zip & Zap (Tag Team Teleporters) — ???
+
+## Slime
+- Slime (Splitting Swarmer) — The Cardificer created these creatures to patrol more... undesirable areas of the Atelier. Slimes are born from sludge and being sludge, don't die from simply being hit by attacks like most. To kill a slime, one must break them into tiny pieces.
+- [Slime Variant B]
+- [Slime Variant C]
+- [Slime Variant D]
+[Slimes come in Large, Medium, Small, and Colossal (special)]
+
+## Bat
+- Bat (Flying Swarmer) 
+- [Bat Variant B]
+- [Bat Variant C]
+- [Bat Variant D]
+
+## Rat
+- Rat (Basic Pest) —
+- [Rat Variant B (flying rat)]
+- [Rat Variant C (regal rat)]
+- [Rat Variant D (giant rat (that makes all of the rules))]
+
+## Skull
+- Skull (Bouncy Pest) — [bounces around the room like the DVD logo and dies once the room is cleared]
+- [Skull Variant B (killable skull)]
+- [Skull Variant C (projectile firing skull)]
+
+## Sprite
+- Sprite (Perimeter Patrolling Pest) — [travels around the perimeter of the room and cannot be killed]
+- [Sprite Variant B (???)]
+- [Sprite Variant C?]
+
+## Spider
+- Spider (Pot-Hiding Pest) — [Hides in pots and pops out when they're broken]
+
+## Trapper
+- Gobbo Trapper (Basic Trapper) — [Lays traps that stick around]
+
+## [AoE Trapper]
+- [AoE Spreading Trapper]
+
+## Alchemist
+- Gobbo Alchemist — [Throws potions that linger]
+
+## [Direct Buffer]
+- [Direct Buffer]
+
+## [Player Disruptors]
+- [Player Disruptors]
