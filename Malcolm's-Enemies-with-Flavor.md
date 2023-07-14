@@ -126,4 +126,4 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Specials
 Enemies that are unique and have special behavior
 - Descendant — [Uses the Lost Creature's Ancient Power attack]
-- Sealing Magi (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
+- Petal Cleric (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
