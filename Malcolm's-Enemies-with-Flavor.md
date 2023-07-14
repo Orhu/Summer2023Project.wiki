@@ -13,11 +13,11 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Hobgobbo (Tank Melee) — A massive gobbo that gorges on food, growing into a massive, fat beast. This monster can only move slowly due to its weight, but takes a lot of damage to kill and may get in the way of other enemies, serving as both a meat shield and a massive roadblock.
 - Hobgoblem (Hobgobbo Variant that is undamagable) — An "improvement" on the Hobgobbo made by the Cardificer as a solution to his problem with the Hobgobbos getting stuck in doorways, causing massive traffic jams throughout the Atelier. This beast is made out of rock instead of cardboard, but due to the Cardificier's lack of familiarity with the material, he was unable to get it to properly attack intruders and to stay on when nobody is around. However, due to their completely indestructable nature (so long as someone is present in the room to keep it turned on), these creatures have proven themselves to be quite the capable guards.
 - Hobgobbo Rikishi (Hobgobbo Variant that is faster and occasionally plays an action that will push the player back) — 
+- Hobgobbo Shieldbearer (optional) (Hobgobbo/Shieldbearer variant that has a front-facing shield) — 
 
 ## Shieldbearer
 - Gobbo Shieldbearer (Directional Shield Melee) — One of the Cardificer's many gobbo warriors, this one equipped with a large shield that can block projectiles. Thankfully, the goblins are far too small to wield or see over the shield, so they wander aimlessly hoping they happen bump into someone and crush them.
-- [Shieldbearer Variant B (???)]
-- [Shieldbearer Variant C (Gobbo Sentinel) (A gobbo that can actually wield the shield effectively)]
+- Gobbo Shieldstrapper (Shieldbarer variant with shields on his front and back sides) — 
 
 ## Mini-taur
 - Mini-taur (Charger Melee) — Modeled after a monster the Cardificer discovered in an ancient tome, these monsters charge in straight lines whenever they see an enemy. Most advise moving in circles when fighting these foes, as they are completely unable to turn once they've begun to charge.
@@ -37,7 +37,6 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Troll
 - Troll (Passive Tank) — A relative of the Gobbo Tribe, these creatures are almost always asleep. Their snot forms bubbles that create an extreme force when it pops, making them quite a dangerous threat, despite their lack of consciousness.
-- [Troll Variant B?]
 
 ## Horror
 - Horror (Pattern—Based Ranger) — The Cardificer failed many times trying to imbue the power of your spells into his creations before he eventually succeeded. This is one of those failures. These creatures repeatedly, involuntarily fire magic bullets in whatever direction they are facing. The mechanics of this are not clear, but no creature should have to live like this.
@@ -68,18 +67,18 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Miner
 - Gobbo Miner (Burrowing Teleporter) — ???
+- Gobbo Earthbreaker (Miner Variant that creates an AoE attack around where it pops up) — 
 - Sleepy Miner (Miner Variant with a projectile similar to the Troll) — ???
-- [Miner Variant C?]
 
 ## Phantom
 - Phantom (Flying Teleporter) —
 - Cleaver Phantom (Phantom Variant that splits after each time it attacks) — A phantom that has the fearsome ability to divide itself into multiple identical copies. Fortunately, if any one of the phantoms takes damage, all its clones share the damage.
 - Rotting Phantom (Phantom Variant that vomits bullets (like the rotting horror)) — 
 
-## [Assault Teleporter]
-- ??? (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later)
-- [??? Variant B]
-- [??? Variant C]
+## Specter
+- Specter (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later)
+- [Specter Variant B?]
+- [Specter Variant C?]
 
 ## [Pseudo-miniboss]
 - Zip & Zap (Tag Team Teleporters) — ???
