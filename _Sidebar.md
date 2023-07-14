@@ -17,6 +17,7 @@
 * [Actions](https://github.com/Orhu/Summer2023Project/wiki/Actions)
 * [Cards](https://github.com/Orhu/Summer2023Project/wiki/Cards)
 * [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies)
+* [Floors](https://github.com/Orhu/Summer2023Project/wiki/Floors)
 * [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles)
 * [Rooms](https://github.com/Orhu/Summer2023Project/wiki/Rooms)
 * [Shops](https://github.com/Orhu/Summer2023Project/wiki/Shops)
