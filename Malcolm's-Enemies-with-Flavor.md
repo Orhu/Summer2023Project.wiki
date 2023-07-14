@@ -106,7 +106,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Skull
 - Skull (Bouncy Pest) — [bounces around the room like the DVD logo and dies once the room is cleared]
 - Charred Skull (Skull variant that can be killed) — 
-- [Skull Variant C (projectile firing skull)]
+- Sentry Skull
 
 ## Sprite
 - Sprite (Perimeter Patrolling Pest) — [travels around the perimeter of the room and cannot be killed]
