@@ -67,7 +67,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Miner
 - Gobbo Miner (Burrowing Teleporter) — ???
-- Earthbreaker Miner (Miner Variant that creates an AoE attack around where it pops up) — 
+- Earthbreaker Miner (Miner Variant that damages anything on the surface beneath where it is mining) — 
 - Sleepy Miner (Miner Variant with a projectile similar to the Troll) — ???
 
 ## Phantom
@@ -116,14 +116,28 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Trapper
 - Gobbo Trapper (Basic Trapper) — [Lays traps that stick around]
+- Spike Trapper (Trapper variant that places spikes) —
+- Engineer Trapper (Trapper variant that places turrets) —\
 
 ## Alchemist
 - Gobbo Alchemist — [Throws AoE potions that linger and apply negative status effects]
+- Volcanic Alchemist (Alchemist variant that throws burn potions) — 
+- Blizzard Alchemist (Alchemist that throws freezing potions) — 
+- Plague Alchemist (Alchemist that throws poison potions) — 
+- Hush Alchemist (Alchemist that throws silencing AoE potions) — 
+- Glacial Alchemist (Alchemist that throws slippery AoE potions) —
+- Typhoon Alchemist (Alchemist that throws soaking potions) —
+- Occult Alchemist (Alchemist that throws cursing AoE potions) — 
 
 ## Brewer
 - Gobbo Brewer — [Throws splash potions that apply positive statuses to anyone within range]
+- Sturdy Brewer (Brewer that throws a knockback resistance brew) — 
+- Haste Brewer (Brewer that throws a flowing inflicting brew) — 
+- Cleansing Brewer (Brewer that throws a cleansing brew) —
+- Ironskin Brewer (Brewer that throws a fortifying brew) — 
+- Purifying Brewer (Brewer that throws a purifying brew) — 
 
 ## Specials
 Enemies that are unique and have special behavior
-- Descendant — [Uses the Lost Creature's Ancient Power attack]
+- Creature Descendant — [Uses the Lost Creature's Ancient Power attack]
 - Petal Cleric (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
