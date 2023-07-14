@@ -56,7 +56,8 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Cosmic Apprentice — (Gamma Burst) An apprentice in the Magi Academy founded by the more magical of the Cardificer's creations. This one is a true prodigy, having mastered the art of channeling the cosmos, allowing it to fire bursts of cosmic energy at its foes.
 
 ## Magi
-- Magi (Multi-Shot Targeted Ranger) — One of the Cardificer's many magi, talented in the arts of magic, both offensive and defensive. This magi can shape its magic into unique patterns, posing a great threat to anyone unfamiliar with its spells.
+- Magi (Multi-Shot Stationary Ranger) — One of the Cardificer's many magi, talented in the arts of magic, both offensive and defensive. This magi can shape its magic into unique patterns, posing a great threat to anyone unfamiliar with its spells.
+- Archmagi (Magi variant that can move around) — 
 
 ## Paladin
 - Paladin (Shielding Targeted Ranged) — Another magi, this one adept in the defensive arts. This magi will create a shield of magical energy around itself, repelling most attacks.
@@ -85,32 +86,30 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Slime
 - Slime (Splitting Swarmer) — The Cardificer created these creatures to patrol more... undesirable areas of the Atelier. Slimes are born from sludge and being sludge, don't die from simply being hit by attacks like most. To kill a slime, one must break them into tiny pieces.
-- [Slime Variant B]
-- [Slime Variant C]
-- [Slime Variant D]
+- Rotting Slime (Slime variant that also fires projectiles randomly like a dribbler) — 
+- Cold Slime (Slime variant that slows the player on touch) — 
+- Blessed Slime (Slime variant that is immune to status effects) — 
 [Slimes come in Large, Medium, Small, and Colossal (special)]
 
 ## Bat
 - Bat (Flying Swarmer) 
-- [Bat Variant B]
-- [Bat Variant C]
-- [Bat Variant D]
+- Rotting Bat (Bat variant that fires projectiles like the dribbler) — 
+- Flaming Bat (Bat variant that applies burn on hit) — 
+- Mechanical Bat (Bat variant that can dodge attacks) — 
 
 ## Rat
 - Rat (Basic Pest) —
-- [Rat Variant B (flying rat)]
-- [Rat Variant C (regal rat)]
-- [Rat Variant D (giant rat (that makes all of the rules))]
+- Winged Rat (Rat variant that can fly) — 
+- Giant Rat (Rat variant that is large) — 
+- Regal Rat (Rat variant that spawns more rats over time) — 
 
 ## Skull
 - Skull (Bouncy Pest) — [bounces around the room like the DVD logo and dies once the room is cleared]
-- [Skull Variant B (killable skull)]
+- Charred Skull (Skull variant that can be killed) — 
 - [Skull Variant C (projectile firing skull)]
 
 ## Sprite
 - Sprite (Perimeter Patrolling Pest) — [travels around the perimeter of the room and cannot be killed]
-- [Sprite Variant B (???)]
-- [Sprite Variant C?]
 
 ## Spider
 - Spider (Pot-Hiding Pest) — [Hides in pots and pops out when they're broken]
@@ -118,14 +117,13 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Trapper
 - Gobbo Trapper (Basic Trapper) — [Lays traps that stick around]
 
-## [AoE Trapper]
-- [AoE Spreading Trapper]
-
 ## Alchemist
-- Gobbo Alchemist — [Throws potions that linger]
+- Gobbo Alchemist — [Throws AoE potions that linger and apply negative status effects]
 
-## [Direct Buffer]
-- [Direct Buffer]
+## Brewer
+- Gobbo Brewer — [Throws splash potions that apply positive statuses to anyone within range]
 
-## [Player Disruptors]
-- [Player Disruptors]
+## Specials
+Enemies that are unique and have special behavior
+- Descendant — [Uses the Lost Creature's Ancient Power attack]
+- Sealing Magi (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
