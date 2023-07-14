@@ -12,7 +12,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Hobgobbo
 - Hobgobbo (Tank Melee) — A massive gobbo that gorges on food, growing into a massive, fat beast. This monster can only move slowly due to its weight, but takes a lot of damage to kill and may get in the way of other enemies, serving as both a meat shield and a massive roadblock.
 - Hobgoblem (Hobgobbo Variant that is undamagable) — An "improvement" on the Hobgobbo made by the Cardificer as a solution to his problem with the Hobgobbos getting stuck in doorways, causing massive traffic jams throughout the Atelier. This beast is made out of rock instead of cardboard, but due to the Cardificier's lack of familiarity with the material, he was unable to get it to properly attack intruders and to stay on when nobody is around. However, due to their completely indestructable nature (so long as someone is present in the room to keep it turned on), these creatures have proven themselves to be quite the capable guards.
-- [Hobgobbo Variant C?]
+- Hobgobbo Rikishi (Hobgobbo Variant that is faster and occasionally plays an action that will push the player back) — 
 
 ## Shieldbearer
 - Gobbo Shieldbearer (Directional Shield Melee) — One of the Cardificer's many gobbo warriors, this one equipped with a large shield that can block projectiles. Thankfully, the goblins are far too small to wield or see over the shield, so they wander aimlessly hoping they happen bump into someone and crush them.
