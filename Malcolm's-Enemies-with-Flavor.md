@@ -86,7 +86,8 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Slime
 - Slime (Splitting Swarmer) — The Cardificer created these creatures to patrol more... undesirable areas of the Atelier. Slimes are born from sludge and being sludge, don't die from simply being hit by attacks like most. To kill a slime, one must break them into tiny pieces.
-- Rotting Slime (Slime variant that also fires projectiles randomly like a dribbler) — 
+- Rotten Slime (Slime variant that also fires projectiles randomly like a dribbler) — 
+- Fire Slime (Slime variant that applies burn on touch) — 
 - Cold Slime (Slime variant that slows the player on touch) — 
 - Blessed Slime (Slime variant that is immune to status effects) — 
 [Slimes come in Large, Medium, Small, and Colossal (special)]
