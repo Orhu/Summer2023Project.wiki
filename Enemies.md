@@ -2,7 +2,7 @@
 
 [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines)
 
-[Malcolm's List of Enemies w/ Some Flavor Text](https://github.com/Orhu/Summer2023Project/wiki/Malcolm's-Enemies-with-Flavor)
+[Enemy Compendium Flavor Text](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Compendium-Flavor-Text)
 
 # Mechanics
 
