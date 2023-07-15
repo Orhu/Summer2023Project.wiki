@@ -12,8 +12,8 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Hobgobbo
 - Hobgobbo (Tank Melee) — A massive gobbo that gorges on food, growing into a massive, fat beast. This monster can only move slowly due to its weight, but takes a lot of damage to kill and may get in the way of other enemies, serving as both a meat shield and a massive roadblock.
 - Hobgoblem (Hobgobbo Variant that is undamagable) — An "improvement" on the Hobgobbo made by the Cardificer as a solution to his problem with the Hobgobbos getting stuck in doorways, causing massive traffic jams throughout the Atelier. This beast is made out of rock instead of cardboard, but due to the Cardificier's lack of familiarity with the material, he was unable to get it to properly attack intruders and to stay on when nobody is around. However, due to their completely indestructable nature (so long as someone is present in the room to keep it turned on), these creatures have proven themselves to be quite the capable guards.
-- Hobgobbo Rikishi (Hobgobbo Variant that is faster and occasionally plays an action that will push the player back) — 
-- Hobgobbo Shieldbearer (optional) (Hobgobbo/Shieldbearer variant that has a front-facing shield) — 
+- Hobgobbo Rikishi (Hobgobbo Variant that is faster and occasionally plays an action that will push the player back) — A hobgobbo that has studied the art of shoving. These giant beasts have the unique ability to push away foes by simply stomping on the ground, making them an indispensable part of the Cardificer's army.
+- Hobgobbo Shieldbearer (optional) (Hobgobbo/Shieldbearer variant that has a front-facing shield) — A shield-carrying hobgobbo. There
 
 ## Shieldbearer
 - Gobbo Shieldbearer (Directional Shield Melee) — One of the Cardificer's many gobbo warriors, this one equipped with a large shield that can block projectiles. Thankfully, the goblins are far too small to wield or see over the shield, so they wander aimlessly hoping they happen bump into someone and crush them.
@@ -56,11 +56,14 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Magi
 - Magi (Multi-Shot Stationary Ranger) — One of the Cardificer's many magi, talented in the arts of magic, both offensive and defensive. This magi can shape its magic into unique patterns, posing a great threat to anyone unfamiliar with its spells.
-- Archmagi (Magi variant that can move around) — 
+- Magi Shaper (Magi variant that fires bullets in circles (like Echoing Shout)) — A magi that meditates on the concept of structure. These magi form their mana into circular structures that can instantly become a powerful destructive force.
+- Magi Runeweaver (Magi variant that fires bullets shaped like runes) — A magi that meditates on the concept of wisdom. These magi use their mana to build the shapes of magic runes. Be wary if you see one of these magi, as these runic structures can become unstable and transform into a barrage of deadly magic.
+- Magi Manawrecker (Magi variant that fires spirals of bullets) — A magi that meditates on the concept of power. These magi exude a destructive magical energy and can annihilate their foes without even opening their eyes.
+- Archmagi (Magi variant that can move around) — A magi that has completed all stages of their meditation. The Archmagi are powerful beyond measure and pose a great threat to any who intrude into the Atelier's inner sanctum.
 
 ## Paladin
-- Paladin (Shielding Targeted Ranged) — Another magi, this one adept in the defensive arts. This magi will create a shield of magical energy around itself, repelling most attacks.
-- Blademaster Paladin (Paladin Variant that makes reflecting bullets) — A master of both blades and spells, this magi is quite the fearsome foe, able to create a shield of magical blades around itself that reflect most attacks back at their casters.
+- Paladin (Shielding Targeted Ranged) — A paladin of the Magi Academy, adept in the defensive arts. This magical warrior will create a shield of magical energy around itself, repelling most attacks.
+- Blademaster Paladin (Paladin Variant that makes reflecting bullets) — A master of both blades and spells, this warrior is quite the fearsome foe, able to create a shield of magical blades around itself that reflect most attacks back at their casters.
 [Note, Magi all float off the ground, and thus have Flying]
 
 ### BELOW THIS LINE IS LESS REFINED/THOUGHT OUT DESIGNS/DESIGNS I YOINKED FROM ZAK
@@ -92,7 +95,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 [Slimes come in Large, Medium, Small, and Colossal (special)]
 
 ## Bat
-- Bat (Flying Swarmer) 
+- Bat (Flying Swarmer) — 
 - Rotting Bat (Bat variant that fires projectiles like the dribbler) — 
 - Flaming Bat (Bat variant that applies burn on hit) — 
 - Mechanical Bat (Bat variant that can dodge attacks) — 
@@ -106,7 +109,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Skull
 - Skull (Bouncy Pest) — [bounces around the room like the DVD logo and dies once the room is cleared]
 - Charred Skull (Skull variant that can be killed) — 
-- Sentry Skull
+- Sentry Skull (Skull variant that fires bullets on a regular interval) — 
 
 ## Sprite
 - Sprite (Perimeter Patrolling Pest) — [travels around the perimeter of the room and cannot be killed]
@@ -117,7 +120,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Trapper
 - Gobbo Trapper (Basic Trapper) — [Lays traps that stick around]
 - Spike Trapper (Trapper variant that places spikes) —
-- Engineer Trapper (Trapper variant that places turrets) —\
+- Gobbo Engineer (Trapper variant that places turrets) —
 
 ## Alchemist
 - Gobbo Alchemist — [Throws AoE potions that linger and apply negative status effects]
@@ -141,3 +144,16 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 Enemies that are unique and have special behavior
 - Creature Descendant — [Uses the Lost Creature's Ancient Power attack]
 - Petal Cleric (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
+
+## Minibosses
+Special enemies that have their own mid-floor boss fights
+- Rotting Abomination — 
+- Grand Magi — 
+- Gobbo Chieftain — 
+
+## Bosses
+Major enemies that end each floor
+- Cauldron of Desire — 
+- The Lost Creature (potential rename to Primordial Creature) — 
+- Hero of Black Petals (potential rename to Champion of Black Petals or Knight of Black Petals) — 
+- The Cardificer — 
