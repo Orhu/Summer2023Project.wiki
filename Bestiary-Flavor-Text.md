@@ -135,9 +135,9 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Specials
 Enemies that are unique and have special behavior
-- Creature Descendant — A creature said to have descended from the Lost Creature. 
-- Petal Cleric (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
-- Zip & Zap (Tag Team Teleporters) — ???
+- Creature Descendant — A creature said to have descended from the Lost Creature. It possesses powerful psychic abilities, allowing it to create and fling boulders with its mind.
+- Petal Cleric (formerly Sealing Cultist) — A worshipper of the Black-Petaled Flower. It has the ability to create a magic circle that can pacify any creature it touches.
+- Zip & Zap (Tag Team Teleporters) — Two miners 
 
 ## Minibosses
 Special enemies that have their own mid-floor boss fights
