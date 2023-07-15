@@ -147,7 +147,7 @@ Special enemies that have their own mid-floor boss fights
 
 ## Bosses
 Major enemies that end each floor
-- Cauldron of Desire — 
-- The Lost Creature (potential rename to Primordial Creature) — 
-- Hero of Black Petals (potential rename to Champion of Black Petals or Knight of Black Petals) — 
-- The Cardificer — 
+- Cauldron of Desire — One of the Cardificer's strongest creations, a massive cauldron filled with a magical brew. It is said that the Cardificer was inspired to create the Cauldron by an artifact he discovered during his travels. It possesses the rare ability to "draw 3 cards", whatever that means.
+- The Lost Creature (potential rename to Primordial Creature) — One of the Cardificer's strongest creations, a primordial creature rumored to have lived in the distant past. The Cardificer was rumored to have discovered a strange artifact that bears a striking resemblance to the Creature.
+- Hero of Black Petals (potential rename to Champion of Black Petals or Knight of Black Petals) — One of the Cardificer's strongest creations, a warrior that fights with a power given to him by the Black-Petaled Flower, an artifact of great power that the Cardificer recovered during his travels. Many hope to one day lay their eyes on the flower itself, though few have ever been so lucky.
+- The Cardificer — The Master of the Atelier. A legendary inventor with a mastery over magic, machines, and life itself. Pilgrims travel from around the world, hoping he will take them on as pupils, while others hope to get their hands on the legendary magic rumored to be kept in his workshop, said to command the infinite power of the Cosmos themselves.
