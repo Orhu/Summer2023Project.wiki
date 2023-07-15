@@ -16,8 +16,8 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Hobgobbo Shieldbearer (optional) (Hobgobbo/Shieldbearer variant that has a front-facing shield) — A shield-carrying hobgobbo capable of blocking attacks from the front. Due to its immense size, it struggles to defend attacks from the back and sides. Thankfully, their slow speed makes them easy to face and can often cause their allies to get stuck behind them, allowing a cunning fighter to dispatch entire squadrons of enemies with area-affecting attacks.
 
 ## Shieldbearer
-- Gobbo Shieldbearer (Directional Shield Melee) — One of the Cardificer's many gobbo warriors, this one equipped with a large shield that can block projectiles. Thankfully, the goblins are far too small to wield or see over the shield, so they wander aimlessly hoping they happen bump into someone and crush them.
-- Gobbo Shieldstrapper (Shieldbearer variant with shields on his front and back sides) — For some reason, some gobbo thought it would be a good idea to make armor out of the Shieldbearer's massive shields. This foe can only be damaged from the sides thanks to the two massive shields taped to their front and back sides.
+- Skeleton Shieldbearer (Directional Shield Melee) — One of the Cardificer's skeleton soldiers, this one equipped with a large shield that can block projectiles. Thankfully, the skeletons are far too weak to wield or see over the shield, so they wander aimlessly hoping they happen bump into someone and crush them.
+- Skeleton Shieldstrapper (Shieldbearer variant with shields on his front and back sides) — For some reason, someone thought it would be a good idea to make armor out of the Shieldbearer's massive shields. This foe can only be damaged from the sides thanks to the two massive shields taped to their front and back sides.
 
 ## Mini-taur
 - Mini-taur (Charger Melee) — Modeled after a monster the Cardificer discovered in an ancient tome, these monsters charge in straight lines whenever they see an enemy. Most advise moving in circles when fighting these foes, as they are completely unable to turn once they've begun to charge.
@@ -112,30 +112,30 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Spider (Pot-Hiding Pest) — A creature not native to the Atelier. Spiders hide in pots and will randomly emerge from them when they are broken.
 
 ## Trapper
-- Gobbo Trapper (Basic Trapper) — [Lays traps that stick around]
-- Spike Trapper (Trapper variant that places spikes) —
-- Gobbo Engineer (Trapper variant that places turrets) —
+- Gobbo Trapper (Basic Trapper) — A trap-laying hunter of the Gobbo Tribe. These gobbos will lay large traps throughout the Atelier, both to catch food for the tribe and to play pranks on unsuspecting victims wandering the halls.
+- Spike Trapper (Trapper variant that places spikes) — A spike-throwing gobbo that creates dangerous hazards. These gobbos are largely disliked due to their traps creating blockages in hallways and being the cause of many injuries.
+- Gobbo Engineer (Trapper variant that places turrets) — A very intelligent gobbo that has studied under the Cardificer, learning to create machines useful for defending the Atelier.
 
 ## Alchemist
 - Gobbo Alchemist — [Throws AoE potions that linger and apply negative status effects]
-- Volcanic Alchemist (Alchemist variant that throws burn potions) — 
-- Blizzard Alchemist (Alchemist that throws freezing potions) — 
-- Plague Alchemist (Alchemist that throws poison potions) — 
-- Hush Alchemist (Alchemist that throws silencing AoE potions) — 
-- Glacial Alchemist (Alchemist that throws slippery AoE potions) —
-- Typhoon Alchemist (Alchemist that throws soaking potions) —
-- Occult Alchemist (Alchemist that throws cursing AoE potions) — 
+- Volcanic Alchemist (Alchemist variant that throws burn potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Volcanic Alchemist uses a concoction of stabilized lava and fire essence to create burning puddles to melt their foes.
+- Blizzard Alchemist (Alchemist that throws freezing potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Blizzard Alchemist uses a mix of snow and liquid wind to create clouds of freezing air.
+- Plague Alchemist (Alchemist that throws poison potions) —  A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Plague Alchemist uses a bottle of concentrated Rot to poison their enemies and eat away at their vitality.
+- Hush Alchemist (Alchemist that throws silencing AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Hush Alchemist uses a potion of liquid silence to create a zone in which no magic can be cast.
+- Glacial Alchemist (Alchemist that throws slippery AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Glacial Alchemist uses a philter of blue ice and glacial water to instantly freeze a patch of ground where its potion lands.
+- Typhoon Alchemist (Alchemist that throws soaking potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Typhoon Alchemist uses a solution of rain-summoning herbs to create a soaking dome of storms wherever it tosses its potion.
+- Occult Alchemist (Alchemist that throws cursing AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting and the art of cursing, the Occult Alchemist uses a vile mixture of evil and hatred to create a field of curses that cripple anyone inside. 
 
 ## Brewer
-- Gobbo Brewer — [Throws splash potions that apply positive statuses to anyone within range]
-- Sturdy Brewer (Brewer that throws a knockback resistance brew) — 
-- Haste Brewer (Brewer that throws a flowing inflicting brew) — 
-- Cleansing Brewer (Brewer that throws a cleansing brew) —
-- Ironskin Brewer (Brewer that throws a fortifying brew) — 
+- Brewer — [Throws splash potions that apply positive statuses to anyone within range]
+- Sturdy Brewer (Brewer that throws a knockback resistance brew) — A reptillian creature made by the Cardificer long ago to create the greatest beverages in the realm. The Brewers have mastered the art of brewing refreshing beverages that can bolster the strength of anyone who so much as touches its liquid. The Sturdy Brewer's brew strengthens the legs of the drinker, causing them to become resistant to being pushed.
+- Haste Brewer (Brewer that throws a flowing inflicting brew) — A reptillian creature made by the Cardificer long ago to create the greatest beverages in the realm. The Brewers have mastered the art of brewing refreshing beverages that can bolster the strength of anyone who so much as touches its liquid. The Haste Brewer's brew causes the drinker's movements to quicken dramatically, causing them to move at increased speeds.
+- Cleansing Brewer (Brewer that throws a cleansing brew) — A reptillian creature made by the Cardificer long ago to create the greatest beverages in the realm. The Brewers have mastered the art of brewing refreshing beverages that can bolster the strength of anyone who so much as touches its liquid. The Cleansing Brewer's brew cleanses its drinker of all ailments as soon as the drink touches their body.
+- Ironclad Brewer (Brewer that throws a fortifying brew) — A reptillian creature made by the Cardificer long ago to create the greatest beverages in the realm. The Brewers have mastered the art of brewing refreshing beverages that can bolster the strength of anyone who so much as touches its liquid. The Ironclad Brewer's brew causes the drinker's skin to become tougher, causing them to instantly grow a natural armor that grants resistance to damage.
 
 ## Specials
 Enemies that are unique and have special behavior
-- Creature Descendant — [Uses the Lost Creature's Ancient Power attack]
+- Creature Descendant — A creature said to have descended from the Lost Creature. 
 - Petal Cleric (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
 - Zip & Zap (Tag Team Teleporters) — ???
 
