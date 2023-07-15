@@ -56,9 +56,9 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Magi
 - Magi (Multi-Shot Stationary Ranger) — One of the Cardificer's many magi, talented in the arts of magic, both offensive and defensive. This magi can shape its magic into unique patterns, posing a great threat to anyone unfamiliar with its spells.
-- Magi Shaper (Magi variant that fires bullets in circles (like Echoing Shout)) — A magi that meditates on the concept of structure. These magi form their mana into circular structures that can instantly become a powerful destructive force.
+- Magi Manashaper (Magi variant that fires bullets in circles (like Echoing Shout)) — A magi that meditates on the concept of structure. These magi form their mana into circular structures that can instantly become a powerful destructive force.
 - Magi Runeweaver (Magi variant that fires bullets shaped like runes) — A magi that meditates on the concept of wisdom. These magi use their mana to build the shapes of magic runes. Be wary if you see one of these magi, as these runic structures can become unstable and transform into a barrage of deadly magic.
-- Magi Manawrecker (Magi variant that fires spirals of bullets) — A magi that meditates on the concept of power. These magi exude a destructive magical energy and can annihilate their foes without even opening their eyes.
+- Magi Powerforger (Magi variant that fires spirals of bullets) — A magi that meditates on the concept of power. These magi exude a destructive magical energy and can annihilate their foes without even opening their eyes.
 - Archmagi (Magi variant that can move around) — A magi that has completed all stages of their meditation. The Archmagi are powerful beyond measure and pose a great threat to any who intrude into the Atelier's inner sanctum.
 
 ## Paladin
@@ -66,56 +66,50 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Blademaster Paladin (Paladin Variant that makes reflecting bullets) — A master of both blades and spells, this warrior is quite the fearsome foe, able to create a shield of magical blades around itself that reflect most attacks back at their casters.
 [Note, Magi all float off the ground, and thus have Flying]
 
-### BELOW THIS LINE IS LESS REFINED/THOUGHT OUT DESIGNS/DESIGNS I YOINKED FROM ZAK
-
 ## Miner
-- Gobbo Miner (Burrowing Teleporter) — ???
-- Earthbreaker Miner (Miner Variant that damages anything on the surface beneath where it is mining) — 
-- Sleepy Miner (Miner Variant with a projectile similar to the Troll) — ???
+- Gobbo Miner (Burrowing Teleporter) — A gobbo tasked with aiding in the excavation and renovation of the lower levels of the Atelier. These gobbos have the ability to quickly tunnel under the ground and will emerge unexpectedly to attack anything it believes to be hostile. 
+- Earthbreaker Miner (Miner Variant that damages anything on the surface beneath where it is mining) — A gobbo miner with much sloppier form, these gobbos will damage anything above them while they're tunneling beneath the surface. One would be wise to stay out of their path.
+- Sleepy Miner (Miner Variant with a projectile similar to the Troll) — A very overworked gobbo that really just wants to take a nap. They will often fall asleep on the job, creating dangerous hazards around any site they are working at.
 
 ## Phantom
-- Phantom (Flying Teleporter) —
+- Phantom (Flying Teleporter) — An spectral foe created by the Cardificer in an attempt to revive his fallen creations. The phantom is able to teleport around the Atelier at will, attacking unsuspecting victims seemingly at random. Teleporting seems to put some strain on the phantom, though, causing it to be left open to attacks before and after teleporting.
 - Cleaver Phantom (Phantom Variant that splits after each time it attacks) — A phantom that has the fearsome ability to divide itself into multiple identical copies. Fortunately, if any one of the phantoms takes damage, all its clones share the damage.
-- Rotting Phantom (Phantom Variant that vomits bullets (like the rotting horror)) — 
+- Rotting Phantom (Phantom Variant that vomits bullets (like the rotting horror)) — Even the dead are not immune to the Cardboard Rot. This phantom is yet another victim of the horrible plague, and will vomit a rotting ooze on anything it sees.
 
 ## Specter
-- Specter (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later)
-- [Specter Variant B?]
-- [Specter Variant C?]
-
-## [Pseudo-miniboss]
-- Zip & Zap (Tag Team Teleporters) — ???
+- Specter (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later) — Another of the Cardificer's attempts at reviving the dead, the specter takes a much more active approach to haunting it's victims. Specters form large groups and will charge at their victims one after another, hoping to overpower them through sheer numbers.
 
 ## Slime
 - Slime (Splitting Swarmer) — The Cardificer created these creatures to patrol more... undesirable areas of the Atelier. Slimes are born from sludge and being sludge, don't die from simply being hit by attacks like most. To kill a slime, one must break them into tiny pieces.
-- Rotten Slime (Slime variant that also fires projectiles randomly like a dribbler) — 
-- Fire Slime (Slime variant that applies burn on touch) — 
-- Cold Slime (Slime variant that slows the player on touch) — 
-- Blessed Slime (Slime variant that is immune to status effects) — 
-[Slimes come in Large, Medium, Small, and Colossal (special)]
+- Rotten Slime (Slime variant that also leaves a dense trail of projectiles behind itself) — A slime that has succumbed to the Cardboard Rot. These slimes drip an ooze that will leave behind a trail of rot wherever they go. One would be wise to keep their distance.
+- Fire Slime (Slime variant that applies burn on touch) — The Magi Academy is known to gather research subjects from the lower levels of the Atelier. This is the result of their experiments with fire: a slime that burns anything it touches. 
+- Cold Slime (Slime variant that slows the player on touch) — Another of the Magi Academy's slime experiments, this one fused with the essence of ice. This slime will begin to freeze anything it touches, allowing it to easily trap and surround its prey.
+- Blessed Slime (Slime variant that is immune to status effects) — A slime blessed with an immunity to all ailments. It was created by the Cardificer as a means of combatting the Cardboard Rot spreading throughout the Atelier, though it stands to be seen whether this creature is immune. 
+
+[All Slimes come in Large, Medium, Small, and Colossal (special)]
 
 ## Bat
-- Bat (Flying Swarmer) — 
-- Rotting Bat (Bat variant that fires projectiles like the dribbler) — 
-- Flaming Bat (Bat variant that applies burn on hit) — 
-- Mechanical Bat (Bat variant that can dodge attacks) — 
+- Bat (Flying Swarmer) — Winged vermin spawned from scraps created by the Cardificer's experiments. These creatures are formed from discarded pieces of cardboard and other miscellaneous materials, and congregate in the lower levels of the Atelier.
+- Rotting Bat (Bat variant that fires projectiles at the player rather than trying to touch them like other bats) — A bat constructed from pieces of other creatures that have rotted off of due to the Cardboard Rot. As a result, these bats are largely responsible for spreading the Cardboard Rot throughout the Atelier.
+- Flaming Bat (Bat variant that applies burn on hit) — A bat that has been lit on fire by some unknown creature. As it turns out, bats are immune to the effects of fire, and so they have remained engulfed in flames ever since.
+- Mechanical Bat (Bat variant that can dodge attacks) — Acknowledging the bats' ability to fend off intruders, the Cardificer created his own form of bat that is able to dodge around attacks in mid air. Perhaps one of the most fearsome bats that have ever been created. 
 
 ## Rat
-- Rat (Basic Pest) —
-- Winged Rat (Rat variant that can fly) — 
-- Giant Rat (Rat variant that is large) — 
-- Regal Rat (Rat variant that spawns more rats over time) — 
+- Rat (Basic Pest) — Vermin spawned from scraps created by the Cardificer's experiments. These creatures are formed from discarded pieces of cardboard and other miscellaneous materials, and congregate in the lower levels of the Atelier.
+- Winged Rat (Rat variant that can fly) — A rat with wings... Wait isn't that just a bat?
+- Giant Rat (Rat variant that is large) — A particularly large rat. Some say these rats are the leaders of rat society in the Atelier's sewers, known for making rules and policies the other rats must follow... or something like that.
+- Regal Rat (Rat variant that spawns more rats over time) — A rat that is composed of loosely-fitted together scraps. As a result, these rats create more rats from the pieces of them that fall off, causing a large number of rats to form if left to their own devices.
 
 ## Skull
-- Skull (Bouncy Pest) — [bounces around the room like the DVD logo and dies once the room is cleared]
-- Charred Skull (Skull variant that can be killed) — 
-- Sentry Skull (Skull variant that fires bullets on a regular interval) — 
+- Skull (Bouncy Pest) — A mysterious entity that aimlessly drifts around the Atelier, invulnerable to attacks. When left alone without allies, they tend to become unstable and fall apart.
+- Charred Skull (Skull variant that can be killed) — A burned skull that is vulnerable to attacks. These skulls uniquely are stable without allies around, unlike their unburned counterparts.
+- Sentry Skull (Skull variant that fires bullets on a regular interval) — A skull modified by the Cardificer to become a mobile drone-like sentry that fires projectiles on intruders.
 
 ## Sprite
-- Sprite (Perimeter Patrolling Pest) — [travels around the perimeter of the room and cannot be killed]
+- Sprite (Perimeter Patrolling Pest) — Another odd entity that drifts around the walls and obstacles of a room. They can become dangerous if one is not paying attention to their surroundings, but to most, sprites are fairly harmless.
 
 ## Spider
-- Spider (Pot-Hiding Pest) — [Hides in pots and pops out when they're broken]
+- Spider (Pot-Hiding Pest) — A creature not native to the Atelier. Spiders hide in pots and will randomly emerge from them when they are broken.
 
 ## Trapper
 - Gobbo Trapper (Basic Trapper) — [Lays traps that stick around]
@@ -138,12 +132,12 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Haste Brewer (Brewer that throws a flowing inflicting brew) — 
 - Cleansing Brewer (Brewer that throws a cleansing brew) —
 - Ironskin Brewer (Brewer that throws a fortifying brew) — 
-- Purifying Brewer (Brewer that throws a purifying brew) — 
 
 ## Specials
 Enemies that are unique and have special behavior
 - Creature Descendant — [Uses the Lost Creature's Ancient Power attack]
 - Petal Cleric (formerly Sealing Cultist) — [Uses the Hero of Black Petals' sealing circle attack]
+- Zip & Zap (Tag Team Teleporters) — ???
 
 ## Minibosses
 Special enemies that have their own mid-floor boss fights
