@@ -134,19 +134,19 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Ironclad Brewer (Brewer that throws a fortifying brew) — A reptillian creature made by the Cardificer long ago to create the greatest beverages in the realm. The Brewers have mastered the art of brewing refreshing beverages that can bolster the strength of anyone who so much as touches its liquid. The Ironclad Brewer's brew causes the drinker's skin to become tougher, causing them to instantly grow a natural armor that grants resistance to damage.
 
 ## Specials
-Enemies that are unique and have special behavior
+Enemies that are unique and have special behavior.
 - Creature Descendant — A creature said to have descended from the Lost Creature. It possesses powerful psychic abilities, allowing it to create and fling boulders with its mind.
 - Petal Cleric (formerly Sealing Cultist) — A worshipper of the Black-Petaled Flower. It has the ability to create a magic circle that can pacify any creature it touches.
 - Zip & Zap (Tag Team Teleporters) — A pair of gobbos that share an unbreakable bond of friendship. When one dies, the other will revive them shortly thereafter, unless they are quickly defeated.
 
 ## Minibosses
-Special enemies that have their own mid-floor boss fights
+Special, stronger enemies that have their own mid-floor boss fights.
 - Rotting Abomination — A mound of rot formed from the corpses of those lost to the rot. One would be careful when engaging this foe, as it is known to have the ability to spawn walkers from within its mushy body.
 - Grand Magi — The headmaster of the Magi Academy, master of magic arts, and the Cardificer's loyal advisor. Despite his age, the Grand Magi is not a foe that should be taken lightly, as his mastery of magic allows him to move quickly and attack viciously.
 - Gobbo Chieftain — The Chieftain of the Gobbo Tribe. The Chief rides upon his loyal bodyguards who defend him from within a stack, while propping him up to be taller than any other gobbo. When fighting the Cheiftain, one would do well to spread out their attacks, as only one level of the stack can be attacked at any time.
 
 ## Bosses
-Major enemies that end each floor
+Major enemies that end each floor.
 - Cauldron of Desire — One of the Cardificer's strongest creations, a massive cauldron filled with a magical brew. It is said that the Cardificer was inspired to create the Cauldron by an artifact he discovered during his travels. It possesses the rare ability to "draw 3 cards", whatever that means.
 - The Lost Creature (potential rename to Primordial Creature) — One of the Cardificer's strongest creations, a primordial creature rumored to have lived in the distant past. The Cardificer was rumored to have discovered a strange artifact that bears a striking resemblance to the Creature.
 - Hero of Black Petals (potential rename to Champion of Black Petals or Knight of Black Petals) — One of the Cardificer's strongest creations, a warrior that fights with a power given to him by the Black-Petaled Flower, an artifact of great power that the Cardificer recovered during his travels. Many hope to one day lay their eyes on the flower itself, though few have ever been so lucky.
