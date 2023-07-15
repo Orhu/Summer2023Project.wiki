@@ -2,7 +2,7 @@
 
 [Enemy Internal Design Guidelines](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Internal-Design-Guidelines)
 
-[Enemy Compendium Flavor Text](https://github.com/Orhu/Summer2023Project/wiki/Enemy-Compendium-Flavor-Text)
+[Bestiary Flavor Text](https://github.com/Orhu/Summer2023Project/wiki/Bestiary-Flavor-Text)
 
 # Mechanics
 
