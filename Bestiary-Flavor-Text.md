@@ -1,4 +1,4 @@
-# Enemies
+# Bestiary
 
 Enemies are grouped based on what they are variants of. Being a variant doesn't necessarily mean it has the same root behavior.
 
