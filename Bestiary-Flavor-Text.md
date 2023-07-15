@@ -137,13 +137,13 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 Enemies that are unique and have special behavior
 - Creature Descendant — A creature said to have descended from the Lost Creature. It possesses powerful psychic abilities, allowing it to create and fling boulders with its mind.
 - Petal Cleric (formerly Sealing Cultist) — A worshipper of the Black-Petaled Flower. It has the ability to create a magic circle that can pacify any creature it touches.
-- Zip & Zap (Tag Team Teleporters) — Two miners 
+- Zip & Zap (Tag Team Teleporters) — A pair of gobbos that share an unbreakable bond of friendship. When one dies, the other will revive them shortly thereafter, unless they are quickly defeated.
 
 ## Minibosses
 Special enemies that have their own mid-floor boss fights
-- Rotting Abomination — 
-- Grand Magi — 
-- Gobbo Chieftain — 
+- Rotting Abomination — A mound of rot formed from the corpses of those lost to the rot. One would be careful when engaging this foe, as it is known to have the ability to spawn walkers from within its mushy body.
+- Grand Magi — The headmaster of the Magi Academy, master of magic arts, and the Cardificer's loyal advisor. Despite his age, the Grand Magi is not a foe that should be taken lightly, as his mastery of magic allows him to move quickly and attack viciously.
+- Gobbo Chieftain — The Chieftain of the Gobbo Tribe. The Chief rides upon his loyal bodyguards who defend him from within a stack, while propping him up to be taller than any other gobbo. When fighting the Cheiftain, one would do well to spread out their attacks, as only one level of the stack can be attacked at any time.
 
 ## Bosses
 Major enemies that end each floor
