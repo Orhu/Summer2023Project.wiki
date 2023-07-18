@@ -4,17 +4,13 @@ All notable changes between builds will be documented here.
 
 ## Things done for next build
 
-- Updated visuals on coin pickup items
-- Swapped $ in Gold counter in UI for a picture of a coin
-- Fixed weird lighting on floors
+
 
 ## v0.2.0 - 2023-07-18
 
 Playtesting build to be deployed to external playtesters.
 
 ### Cards
-- The structure of cards have received a major visual overhaul.
-
 - The following cards have been added (though are currently inaccessible in-game): Explosion, Stagger, Black Hole, Acid Spit, Asteroid Rain, Antimatter Barrage, Thousand Blades, Shockwave, Aqua Veil, Devil Bomb, Bonfire.
 
 - The following changes have been made to cards:
@@ -58,6 +54,13 @@ Playtesting build to be deployed to external playtesters.
 - Several cards have received visual and audio updates.
 - Several cards have received new runes (no more writing the name in a circle!).
 
+### Enemies
+- Added Bat enemy.*
+- Added Rat enemy.*
+- Various improvements to pathfinding and logic.
+
+\* These enemies do not spawn but have their behavior implemented and present in game.
+
 ### Bosses
 - Cauldron of Desire:
   - Major overhauls to the boss fight.
@@ -66,12 +69,37 @@ Playtesting build to be deployed to external playtesters.
     - New Icy Blast Attack has been added, replacing the existing Escape Velocity Attack (now removed).
     - Reworked Gamma Burst attack to fire a sweeping lasers over random quadrants of the arena.
     - Adjusted projectile angles, velocity, and fire rate on Whirlpool Attack.
+  - Adjusted damage on several attacks.
+  - Removed knockback from all attacks.
 
 ### Generation
 - Added different-looking doors to indicate if a door leads to the boss room, a treasure room, or a shop.
 
+### UI
+- A credits screen has been added to the main menu.
+- Added a Deck Viewer menu that allows players to view all the cards in their deck.
+- Added a Game Over screen.
+- An instruction manual has been added to the main menu and pause screen (and appears automatically the first time you play the game).
+- Changed cooldown timers to be displayed via a depleting clock rather than a second-based timer.
+- Display of the player's hand has been moved from the bottom left corner (around rune viewer) to above the player.
+- Gold piece icon has replaced the $ symbol before the gold counter.
+- Minimap functionality has been implemented.
+- The structure of cards have received a major visual overhaul.
+
 ### Other Changes
+- Action Times have been reworked to accurately reflect the duration of active spellcasting.
+- Added a damage flash to enemies.
+- Added a delay on doors opening after clearing a room.
+- Added Cleansing, which removes all status effects from an entity.
+- Added more quips to the main menu.
+- Added several new status effects:
+  - Panicked: (Enemy-only) causes enemies to move the opposite direction of their intended movement.
+  - Purified: Purified entities cannot suffer status effects while under they have purified. Also, cleanses entities on inflict.
+  - Thorns: Deals damage to any entity that deals damage to an entity with thorns.
+- Channeling now increases the rate of cooldown timers rather than instantly refreshing all slots.
+- Coin sprites have been updated.
 - Removed (almost) all dependencies on precise mouse position, allowing for easier implementation of controller support in future versions.
+- Updated input system.
 
 ### Bugs
 - Fixed a bug causing PlayAction modifiers containing ApplyStatusEffect actions to apply status effects to the attack's projectile instead of the player.
@@ -80,6 +108,13 @@ Playtesting build to be deployed to external playtesters.
 - Fixed a bug causing projectile spread to lose all randomization.
 - Fixed a bug causing the Shatter modifier to work improperly.
 - Fixed a bug causing several single-use chord effects to fire every time a projectile was spawned.
+- Fixed a bug causing floors to be lit incorrectly.
+- Fixed a bug allowing cards to be selected and played while the game is paused.
+- Fixed a bug causing doors to stop you when you walk through them.
+- Fixed a bug causing the camera to occasionally be positioned improperly when moving between rooms.
+- Fixed a bug causing player animations to display improperly.
+- Fixed a bug causing cards to partially retain the damage icons from cards in previous booster packs.
+
 
 ## v0.1.0 - 2023-07-05
 
