@@ -4,7 +4,6 @@ All notable changes between builds will be documented here.
 
 ## Things done for next build
 
-- Updated visuals on slash, icicle spray, lightning, bubble, poison blade, mana bullet, and ball lightning
 - Updated visuals on coin pickup items
 - Swapped $ in Gold counter in UI for a picture of a coin
 - Fixed weird lighting on floors
@@ -16,7 +15,7 @@ Playtesting build to be deployed to external playtesters.
 ### Cards
 - The structure of cards have received a major visual overhaul.
 
-- The following cards have been added (though are currently inaccessible in-game): Explosion, Stagger, Black Hole, Acid Spit, Asteroid Rain, 
+- The following cards have been added (though are currently inaccessible in-game): Explosion, Stagger, Black Hole, Acid Spit, Asteroid Rain, Antimatter Barrage, Thousand Blades, Shockwave, Aqua Veil, Devil Bomb, Bonfire.
 
 - The following changes have been made to cards:
   - Slash:
@@ -77,10 +76,43 @@ Playtesting build to be deployed to external playtesters.
     - No longer follows the mouse and instead travels in a straight line.
   - Freezing Wind:
     - Added shield/reflect immunity.
+  - Bolt of Light:
+    - Homing and Aiming targets changed to target random enemies rather than ones near where the player is aiming.
+  - Plasma: 
+    - Added a charge time before spell is cast (1s).
+    - Added a slowed effect on player while attack is active.
+  - Judgement:
+    - Added chord effect: +Purified (1x)
+  - Gamma Burst:
+    - Added a charge time before spell is cast (0.5s).
+    - Status Inflicts: ~~None~~ --> +Poison (1x) (on self)
+    - Chord Effect: ~~x3 damage, x0.25 projectile lifetime~~ --> x3 damage, x0.25 projectile lifetime, Posion (1x) (on self)
+  - Eviscerate:
+    - Added shield/reflect immunity.
+    - Player now becomes rooted while attacking.
+  - Winter:
+    - Added shield/reflect immunity.
+  - Leeching Touch:
+    - Added reflect immunity.
+  - Clusterbomb:
+    - All tiers of clusterbomb now create damage-independent bombs.
+    - Damage: ~~4/2/1 DMG~~ -> 0 DMG
 
 - Several cards have received visual and audio updates.
 
 - Several cards have received new runes (no more writing the name in a circle!).
+
+### Bosses
+- Cauldron of Desire:
+  - Major overhauls to the boss fight.
+  - Attack Changes:
+    - New Poison Blade Attack has been added, replacing the existing Plague Cloud Attack (now removed).
+    - New Icy Blast Attack has been added, replacing the existing Escape Velocity Attack (now removed).
+    - Reworked Gamma Burst attack to fire a sweeping lasers over random quadrants of the arena.
+    - Adjusted projectile angles, velocity, and fire rate on Whirlpool Attack.
+
+### Generation
+- Added different-looking doors to indicate if a door leads to the boss room, a treasure room, or a shop.
 
 ### Other Changes
 - Removed (almost) all dependencies on precise mouse position, allowing for easier implementation of controller support in future versions.
@@ -89,6 +121,9 @@ Playtesting build to be deployed to external playtesters.
 - Fixed a bug causing PlayAction modifiers containing ApplyStatusEffect actions to apply status effects to the attack's projectile instead of the player.
 - Fixed aim direction causing various projectiles to be oriented incorrectly.
 - Fixed incorrectly-sized sprite on Plague Cloud's projectile.
+- Fixed a bug causing projectile spread to lose all randomization.
+- Fixed a bug causing the Shatter modifier to work improperly.
+- Fixed a bug causing several single-use chord effects to fire every time a projectile was spawned.
 
 ## v0.1.0 - 2023-07-05
 
