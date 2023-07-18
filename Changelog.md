@@ -74,15 +74,15 @@ Playtesting build to be deployed to external playtesters.
 - Added different-looking doors to indicate if a door leads to the boss room, a treasure room, or a shop.
 
 ### UI
-- A credits screen has been added to the main menu.
 - Added a Deck Viewer menu that allows players to view all the cards in their deck.
 - Added a Game Over screen.
 - An instruction manual has been added to the main menu and pause screen (and appears automatically the first time you play the game).
 - Changed cooldown timers to be displayed via a depleting clock rather than a second-based timer.
-- Display of the player's hand has been moved from the bottom left corner (around rune viewer) to above the player.
+- Credits screen has been added to the main menu.
 - Gold piece icon has replaced the $ symbol before the gold counter.
 - Minimap functionality has been implemented.
-- The structure of cards have received a major visual overhaul.
+- Player's hand has been moved from the bottom left corner (around rune viewer) to above the player.
+- Structure of cards have received a major visual overhaul.
 
 ### Other Changes
 - Action Times have been reworked to accurately reflect the duration of active spellcasting.
@@ -101,8 +101,8 @@ Playtesting build to be deployed to external playtesters.
 
 ### Bugs
 - Fixed a bug causing PlayAction modifiers containing ApplyStatusEffect actions to apply status effects to the attack's projectile instead of the player.
-- Fixed aim direction causing various projectiles to be oriented incorrectly.
-- Fixed incorrectly-sized sprite on Plague Cloud's projectile.
+- Fixed a bug causing aim direction causing various projectiles to be oriented incorrectly.
+- Fixed a bug causing the sprites of some projectiles to appear much larger than it's hitbox
 - Fixed a bug causing projectile spread to lose all randomization.
 - Fixed a bug causing the Shatter modifier to work improperly.
 - Fixed a bug causing several single-use chord effects to fire every time a projectile was spawned.
