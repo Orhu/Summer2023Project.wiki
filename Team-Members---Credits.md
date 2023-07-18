@@ -1,4 +1,5 @@
 **Need to decide on roles/titles for everyone**
+
 * Malcolm - Lead Designer 
 * Zak - Enemy Programming/Design
 * Liam - Lead Programming
@@ -6,15 +7,13 @@
 * Alex - UI Programming
 * Stephie - Character Art and Character Animation
 * Tina - UI Art and Environment Art
-* Niko
-* Huy
+* Niko - 
+* Huy -
 * Roshelle - Narrative Design, User Research
-* Josh
-* Alexa
-* Sean
+* Josh -
+* Alexa -
+* Sean -
 * John - Producer
 * Sydney - Producer
-
-
 * Matt - Audio Design and Audio Implementation
 * Melvin - QA
