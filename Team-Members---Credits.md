@@ -8,7 +8,7 @@
 * Tina - UI Art and Environment Art
 * Niko
 * Huy
-* Roshelle - Narrative Design and Playtest Coordination
+* Roshelle - Narrative Design, User Research
 * Josh
 * Alexa
 * Sean
