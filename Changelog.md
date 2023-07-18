@@ -18,88 +18,55 @@ Playtesting build to be deployed to external playtesters.
 - The following cards have been added (though are currently inaccessible in-game): Explosion, Stagger, Black Hole, Acid Spit, Asteroid Rain, Antimatter Barrage, Thousand Blades, Shockwave, Aqua Veil, Devil Bomb, Bonfire.
 
 - The following changes have been made to cards:
-  - Slash:
-    - Added shield/reflect immunity.
-  - Shield Bash:
-    - Added shield/reflect immunity.
   - Lightning:
     - Chord Effect: +Cast lightning on destroy --> +20% Homing Weight, +1s Homing Time
-  - Mystical Shield:
-    - Added shield/reflect immunity.
   - Thorn Swarm:
-    - Added shield/reflect immunity.
-    - Added a slowed effect on player while attack is active.
     - Chord Effect: ~~+2 tiles knockback~~ --> +Thorns (5s)
   - Ball Lightning:
-    - Added a charge time before spell is cast (1.1s)
     - Added chord effect: +Create lightning on hit (applied to first projectile only if dmg != 0)
   - Plague Cloud:
     - Added shield/reflect immunity.
   - Insect Swarm:
     - Major rework. Now creates several small orbiting flies that repeatedly damage enemies they come into contact with.
-    - Added shield/reflect immunity.
-    - Added a charge time before spell is cast (1s)
     - Duplicate Chord Effect: ~~Homing Weight +25%, Initial Velocity +2 tiles/s~~ --> Damage x2, Initial Velocity +2 tiles/s
   - Fire Breath:
-    - Added a charge time before spell is cast (1.5s)
     - Chord effect: ~~+Burn (1x), +Flowing on Player~~ --> +Repeatedly fire projectiles that apply burn (only on first 3 projectiles)
-  - Burning Air:
-    - Added shield/reflect immunity.
   - Spectral Arrow:
     - Chord effect: ~~+20% Homing Weight, +1s Homing~~ -> +Phantasmal
   - Echoing Shout: 
     - Added a region around the player that appears briefly after casting and applies a new panicked status effect on hit, causing enemies to move in the opposite direction their behavior tells them to.
     - Chord Effect: ~~+1 Pierce Count, x1.25 Projectile Scale~~ --> +Panic (1x)
   - Smite:
-    - Added reflect immunity.
     - Attack now automatically targets a random enemy in the room.
     - Projectile Lifetime: ~~0.01s~~ --> 0.32s
-  - Shatterbone:
-    - Chord effect no longer applies on projectiles with 0 damage
   - Icy Blast: 
     - Added a charge time before spell is cast (1.5s)
     - Added a slowed effect on player while attack is active.
-  - Haze:
-    - Added shield/reflect immunity.
   - Wave Crash: 
-    - Added shield/reflect immunity.
     - Damage: ~~8 DMG~~ --> 1 DMG
-  - Escape Velocity:
-    - Added shield/reflect immunity while orbiting player.
-  - Polymorph:
-    - Added reflect immunity.
-    - Chord effect is now limited to be applied one time and only by the first projectile fired by an attack.
   - Whirlpool:
-    - Added shield/reflect immunity.
-    - Added a charge time before spell is cast (1.5s).
     - Added a slowed effect on player while attack is active.
     - No longer follows the mouse and instead travels in a straight line.
-  - Freezing Wind:
-    - Added shield/reflect immunity.
   - Bolt of Light:
     - Homing and Aiming targets changed to target random enemies rather than ones near where the player is aiming.
-  - Plasma: 
-    - Added a charge time before spell is cast (1s).
+  - Plasma:
     - Added a slowed effect on player while attack is active.
   - Judgement:
     - Added chord effect: +Purified (1x)
   - Gamma Burst:
-    - Added a charge time before spell is cast (0.5s).
     - Status Inflicts: ~~None~~ --> +Poison (1x) (on self)
     - Chord Effect: ~~x3 damage, x0.25 projectile lifetime~~ --> x3 damage, x0.25 projectile lifetime, Posion (1x) (on self)
   - Eviscerate:
-    - Added shield/reflect immunity.
     - Player now becomes rooted while attacking.
-  - Winter:
-    - Added shield/reflect immunity.
-  - Leeching Touch:
-    - Added reflect immunity.
   - Clusterbomb:
     - All tiers of clusterbomb now create damage-independent bombs.
     - Damage: ~~4/2/1 DMG~~ -> 0 DMG
 
+- Added shield/reflect immunities to several cards.
+- Added charge times before spell is cast to several cards.
+- Limited several chord effects to activate a limited number of times/on a limited number of projectiles.
+- Several chord effects no longer activate on projectiles with 0 damage.
 - Several cards have received visual and audio updates.
-
 - Several cards have received new runes (no more writing the name in a circle!).
 
 ### Bosses
