@@ -1,17 +1,17 @@
-* Malcolm - Lead Designer 
-* Zak - Enemy Programming/Design
+* Alex - UI Programming
+* Alexa - Composer
+* Huy - Projectile Art
+* John - Producer
+* Josh - Composer
 * Liam - Lead Programming
 * Mabel - Programming
-* Alex - UI Programming
-* Stephie - Character Art, Animation
-* Tina - UI Art and Environment Art
-* Niko - Sprite Art
-* Huy - Projectile Art
-* Roshelle - Narrative Design, User Research
-* Josh - Composer
-* Alexa - Composer
-* Sean - Composer
-* John - Producer
-* Sydney - Producer
+* Malcolm - Lead Designer
 * Matt - Audio Design and Implementation
 * Melvin - QA
+* Niko - Sprite Art
+* Roshelle - Narrative Design, User Research
+* Sean - Composer
+* Stephie - Character Art, Animation
+* Sydney - Producer
+* Tina - UI Art and Environment Art
+* Zak - Enemy Programming/Design
