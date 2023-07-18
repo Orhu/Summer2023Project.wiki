@@ -55,11 +55,9 @@ Playtesting build to be deployed to external playtesters.
 - Several cards have received new runes (no more writing the name in a circle!).
 
 ### Enemies
-- Added Bat enemy.*
-- Added Rat enemy.*
+- Added Bat enemy.
+- Added Rat enemy.
 - Various improvements to pathfinding and logic.
-
-\* These enemies do not spawn but have their behavior implemented and present in game.
 
 ### Bosses
 - Cauldron of Desire:
