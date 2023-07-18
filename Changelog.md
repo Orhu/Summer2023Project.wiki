@@ -24,8 +24,6 @@ Playtesting build to be deployed to external playtesters.
     - Chord Effect: ~~+2 tiles knockback~~ --> +Thorns (5s)
   - Ball Lightning:
     - Added chord effect: +Create lightning on hit (applied to first projectile only if dmg != 0)
-  - Plague Cloud:
-    - Added shield/reflect immunity.
   - Insect Swarm:
     - Major rework. Now creates several small orbiting flies that repeatedly damage enemies they come into contact with.
     - Duplicate Chord Effect: ~~Homing Weight +25%, Initial Velocity +2 tiles/s~~ --> Damage x2, Initial Velocity +2 tiles/s
@@ -39,31 +37,22 @@ Playtesting build to be deployed to external playtesters.
   - Smite:
     - Attack now automatically targets a random enemy in the room.
     - Projectile Lifetime: ~~0.01s~~ --> 0.32s
-  - Icy Blast: 
-    - Added a charge time before spell is cast (1.5s)
-    - Added a slowed effect on player while attack is active.
   - Wave Crash: 
     - Damage: ~~8 DMG~~ --> 1 DMG
   - Whirlpool:
-    - Added a slowed effect on player while attack is active.
     - No longer follows the mouse and instead travels in a straight line.
   - Bolt of Light:
     - Homing and Aiming targets changed to target random enemies rather than ones near where the player is aiming.
-  - Plasma:
-    - Added a slowed effect on player while attack is active.
   - Judgement:
     - Added chord effect: +Purified (1x)
   - Gamma Burst:
     - Status Inflicts: ~~None~~ --> +Poison (1x) (on self)
     - Chord Effect: ~~x3 damage, x0.25 projectile lifetime~~ --> x3 damage, x0.25 projectile lifetime, Posion (1x) (on self)
-  - Eviscerate:
-    - Player now becomes rooted while attacking.
-  - Clusterbomb:
-    - All tiers of clusterbomb now create damage-independent bombs.
-    - Damage: ~~4/2/1 DMG~~ -> 0 DMG
 
 - Added shield/reflect immunities to several cards.
 - Added charge times before spell is cast to several cards.
+- Added active effects on several cards.
+- Adjusted several bombs to deal damage independent of the damage of the projectiles that created them.
 - Limited several chord effects to activate a limited number of times/on a limited number of projectiles.
 - Several chord effects no longer activate on projectiles with 0 damage.
 - Several cards have received visual and audio updates.
