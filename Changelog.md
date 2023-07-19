@@ -10,9 +10,9 @@ All notable changes between builds will be documented here.
 Hotfix to patch major bugs
 
 ### Bugs
-- Fixed a bug causing the Bowler to not fire its projectile.
-- Fixed a bug causing the Miner to not fire its projectile.
-- Fixed a bug causing the Miner to fire too many projectiles.
+- Fixed a bug causing the Gobbo Bowler to not fire its projectile.
+- Fixed a bug causing the Gobbo Miner to not fire its projectile.
+- Fixed a bug causing the Gobbo Miner to fire too many projectiles.
 
 ## v0.2.0 - 2023-07-18
 
