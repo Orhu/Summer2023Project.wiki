@@ -5,6 +5,14 @@ All notable changes between builds will be documented here.
 ## Things done for next build
 
 
+## v0.2.1 - 2023-07-18
+
+Hotfix to patch major bugs
+
+### Bugs
+- Fixed a bug causing the Bowler to not fire its projectile.
+- Fixed a bug causing the Miner to not fire its projectile.
+- Fixed a bug causing the Miner to fire too many projectiles.
 
 ## v0.2.0 - 2023-07-18
 
