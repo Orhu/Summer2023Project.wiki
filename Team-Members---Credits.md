@@ -2,7 +2,7 @@
 
 * Alex - UI Programming
 * Alexa - Composer
-* Huy - Projectile Art
+* Huy - Projectile Art and Animation
 * John - Producer
 * Josh - Composer
 * Liam - Lead Programming
