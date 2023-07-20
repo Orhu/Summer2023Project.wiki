@@ -1,3 +1,5 @@
+# Cardificer Team
+
 * Alex - UI Programming
 * Alexa - Composer
 * Huy - Projectile Art
@@ -15,3 +17,6 @@
 * Sydney - Producer
 * Tina - UI Art and Environment Art
 * Zak - Enemy Programming/Design
+
+# Playtesters
+* Jonny
