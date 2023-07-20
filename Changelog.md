@@ -4,6 +4,14 @@ All notable changes between builds will be documented here.
 
 ## Things done for next build
 
+## v0.2.2 - 2023-07-20
+
+Hotfix to patch major bugs
+
+### Bugs
+- Fixed a bug causing the Gobbo Spear Thrower to not fire its projectile.
+- Fixed a bug causing the Gobbo Trapper to not fire its projectile.
+- Player invincibility frames after being damaged: ~~0.25s~~ --> 1s
 
 ## v0.2.1 - 2023-07-18
 
