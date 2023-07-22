@@ -21,3 +21,4 @@
 # Playtesters
 * Jonny
 * Isaac
+* Sophie Nguyen
