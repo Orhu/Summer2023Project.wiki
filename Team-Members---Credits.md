@@ -22,3 +22,6 @@
 * Jonny
 * Isaac
 * Sophie Nguyen
+* Stevie Larsen
+* Nerdonomic
+* SashimiGirl
