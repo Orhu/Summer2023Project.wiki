@@ -42,7 +42,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Horror (Pattern—Based Ranger) — The Cardificer failed many times trying to imbue the power of your spells into his creations before he eventually succeeded. This is one of those failures. These creatures repeatedly, involuntarily fire magic bullets in whatever direction they are facing. The mechanics of this are not clear, but no creature should have to live like this.
 - Rotting Horror (Horror Variant that vomits bullets (like acid spit)) — It is not unexpected that a horror, as stain on the Cardificer's reputation, would be something left to succumb to the Cardboard Rot. The Rot has turned the magic within the horror to a rancid poison, one which the horror will happily spew onto anyone who happens to be nearby at the right time.
 - Vengeful Horror (Horror Variant that fires in a shotgun spread) — The Cardificer dealt this horror the worst hand of all, giving it the gift of sentience before tossing it out with the rest. This horror harbors a resentment that causes the magic within it to grow stronger, making it fire several bullets at once rather than just one.
-- Overloading Horror (Horror Variant that explodes after a set amount of time) — A horror with more control than others. It is able to keep the energy within itself for longer, but if that energy builds to a point where it can no longer control it, the results will surely be explosive.
+- ~~Overloading Horror (Horror Variant that explodes after a set amount of time) — A horror with more control than others. It is able to keep the energy within itself for longer, but if that energy builds to a point where it can no longer control it, the results will surely be explosive.~~
 
 ## Apprentice
 - Apprentice (Single-Shot Targeted Ranger) — THIS IS NOT AN ENEMY ON ITS OWN. This enemy only spawns as variants. Each of the variants uses a slightly modified version of one of the player's spells.
@@ -73,11 +73,11 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Phantom
 - Phantom (Flying Teleporter) — An spectral foe created by the Cardificer in an attempt to revive his fallen creations. The phantom is able to teleport around the Atelier at will, attacking unsuspecting victims seemingly at random. Teleporting seems to put some strain on the phantom, though, causing it to be left open to attacks before and after teleporting.
-- Cleaver Phantom (Phantom Variant that splits after each time it attacks) — A phantom that has the fearsome ability to divide itself into multiple identical copies. Fortunately, if any one of the phantoms takes damage, all its clones share the damage.
+- ~~Cleaver Phantom (Phantom Variant that splits after each time it attacks) — A phantom that has the fearsome ability to divide itself into multiple identical copies. Fortunately, if any one of the phantoms takes damage, all its clones share the damage.~~
 - Rotting Phantom (Phantom Variant that vomits bullets (like the rotting horror)) — Even the dead are not immune to the Cardboard Rot. This phantom is yet another victim of the horrible plague, and will vomit a rotting ooze on anything it sees.
 
 ## Specter
-- Specter (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later) — Another of the Cardificer's attempts at reviving the dead, the specter takes a much more active approach to haunting it's victims. Specters form large groups and will charge at their victims one after another, hoping to overpower them through sheer numbers.
+- ~~Specter (Assault Teleporter, teleports in and disappears when hit by an attack, only to reappear later) — Another of the Cardificer's attempts at reviving the dead, the specter takes a much more active approach to haunting it's victims. Specters form large groups and will charge at their victims one after another, hoping to overpower them through sheer numbers.~~
 
 ## Slime
 - Slime (Splitting Swarmer) — The Cardificer created these creatures to patrol more... undesirable areas of the Atelier. Slimes are born from sludge and being sludge, don't die from simply being hit by attacks like most. To kill a slime, one must break them into tiny pieces.
@@ -86,7 +86,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Cold Slime (Slime variant that slows the player on touch) — Another of the Magi Academy's slime experiments, this one fused with the essence of ice. This slime will begin to freeze anything it touches, allowing it to easily trap and surround its prey.
 - Blessed Slime (Slime variant that is immune to status effects) — A slime blessed with an immunity to all ailments. It was created by the Cardificer as a means of combatting the Cardboard Rot spreading throughout the Atelier, though it stands to be seen whether this creature is immune. 
 
-[All Slimes come in Large, Medium, Small, and Colossal (special)]
+[All Slimes come in Large, Medium, Small, ~~and Colossal (special)~~]
 
 ## Bat
 - Bat (Flying Swarmer) — Winged vermin spawned from scraps created by the Cardificer's experiments. These creatures are formed from discarded pieces of cardboard and other miscellaneous materials, and congregate in the lower levels of the Atelier.
@@ -96,17 +96,17 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 
 ## Rat
 - Rat (Basic Pest) — Vermin spawned from scraps created by the Cardificer's experiments. These creatures are formed from discarded pieces of cardboard and other miscellaneous materials, and congregate in the lower levels of the Atelier.
-- Winged Rat (Rat variant that can fly) — A rat with wings... Wait isn't that just a bat?
+- ~~Winged Rat (Rat variant that can fly) — A rat with wings... Wait isn't that just a bat?~~
 - Giant Rat (Rat variant that is large) — A particularly large rat. Some say these rats are the leaders of rat society in the Atelier's sewers, known for making rules and policies the other rats must follow... or something like that.
 - Regal Rat (Rat variant that spawns more rats over time) — A rat that is composed of loosely-fitted together scraps. As a result, these rats create more rats from the pieces of them that fall off, causing a large number of rats to form if left to their own devices.
 
 ## Skull
-- Skull (Bouncy Pest) — A mysterious entity that aimlessly drifts around the Atelier, invulnerable to attacks. When left alone without allies, they tend to become unstable and fall apart.
-- Charred Skull (Skull variant that can be killed) — A burned skull that is vulnerable to attacks. These skulls uniquely are stable without allies around, unlike their unburned counterparts.
-- Sentry Skull (Skull variant that fires bullets on a regular interval) — A skull modified by the Cardificer to become a mobile drone-like sentry that fires projectiles on intruders.
+- ~~Skull (Bouncy Pest) — A mysterious entity that aimlessly drifts around the Atelier, invulnerable to attacks. When left alone without allies, they tend to become unstable and fall apart.~~
+- ~~Charred Skull (Skull variant that can be killed) — A burned skull that is vulnerable to attacks. These skulls uniquely are stable without allies around, unlike their unburned counterparts.~~
+- ~~Sentry Skull (Skull variant that fires bullets on a regular interval) — A skull modified by the Cardificer to become a mobile drone-like sentry that fires projectiles on intruders.~~
 
 ## Sprite
-- Sprite (Perimeter Patrolling Pest) — Another odd entity that drifts around the walls and obstacles of a room. They can become dangerous if one is not paying attention to their surroundings, but to most, sprites are fairly harmless.
+- ~~Sprite (Perimeter Patrolling Pest) — Another odd entity that drifts around the walls and obstacles of a room. They can become dangerous if one is not paying attention to their surroundings, but to most, sprites are fairly harmless.~~
 
 ## Spider
 - Spider (Pot-Hiding Pest) — A creature not native to the Atelier. Spiders hide in pots and will randomly emerge from them when they are broken.
@@ -114,7 +114,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 ## Trapper
 - Gobbo Trapper (Basic Trapper) — A trap-laying hunter of the Gobbo Tribe. These gobbos will lay large traps throughout the Atelier, both to catch food for the tribe and to play pranks on unsuspecting victims wandering the halls.
 - Spike Trapper (Trapper variant that places spikes) — A spike-throwing gobbo that creates dangerous hazards. These gobbos are largely disliked due to their traps creating blockages in hallways and being the cause of many injuries.
-- Gobbo Engineer (Trapper variant that places turrets) — A very intelligent gobbo that has studied under the Cardificer, learning to create machines useful for defending the Atelier.
+- ~~Gobbo Engineer (Trapper variant that places turrets) — A very intelligent gobbo that has studied under the Cardificer, learning to create machines useful for defending the Atelier.~~
 
 ## Alchemist
 - Gobbo Alchemist — [Throws AoE potions that linger and apply negative status effects]
@@ -122,8 +122,8 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 - Blizzard Alchemist (Alchemist that throws freezing potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Blizzard Alchemist uses a mix of snow and liquid wind to create clouds of freezing air.
 - Plague Alchemist (Alchemist that throws poison potions) —  A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Plague Alchemist uses a bottle of concentrated Rot to poison their enemies and eat away at their vitality.
 - Hush Alchemist (Alchemist that throws silencing AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Hush Alchemist uses a potion of liquid silence to create a zone in which no magic can be cast.
-- Glacial Alchemist (Alchemist that throws slippery AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Glacial Alchemist uses a philter of blue ice and glacial water to instantly freeze a patch of ground where its potion lands.
-- Typhoon Alchemist (Alchemist that throws soaking potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Typhoon Alchemist uses a solution of rain-summoning herbs to create a soaking dome of storms wherever it tosses its potion.
+- ~~Glacial Alchemist (Alchemist that throws slippery AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Glacial Alchemist uses a philter of blue ice and glacial water to instantly freeze a patch of ground where its potion lands.~~
+- ~~Typhoon Alchemist (Alchemist that throws soaking potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting, the Typhoon Alchemist uses a solution of rain-summoning herbs to create a soaking dome of storms wherever it tosses its potion.~~
 - Occult Alchemist (Alchemist that throws cursing AoE potions) — A gobbo that broke away from the Gobbo Tribes to study at the Magi Academy. Adept in the art of potion-crafting and the art of cursing, the Occult Alchemist uses a vile mixture of evil and hatred to create a field of curses that cripple anyone inside. 
 
 ## Brewer
@@ -137,7 +137,7 @@ Enemies are grouped based on what they are variants of. Being a variant doesn't 
 Enemies that are unique and have special behavior.
 - Lost Descendant — A creature said to have descended from the Lost Creature. It possesses powerful psychic abilities, allowing it to create and fling boulders with its mind.
 - Petal Cleric (formerly Sealing Cultist) — A worshipper of the Black-Petaled Flower. It has the ability to create a magic circle that can pacify any creature it touches.
-- Zip & Zap (Tag Team Teleporters) — A pair of gobbos that share an unbreakable bond of friendship. When one dies, the other will revive them shortly thereafter, unless they are quickly defeated.
+- ~~Zip & Zap (Tag Team Teleporters) — A pair of gobbos that share an unbreakable bond of friendship. When one dies, the other will revive them shortly thereafter, unless they are quickly defeated.~~
 
 ## Minibosses
 Special, stronger enemies that have their own mid-floor boss fights.
