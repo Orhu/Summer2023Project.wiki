@@ -28,3 +28,6 @@
 * Cameron Woodard
 * Graham Chorusey
 * Cassius
+* Nuwa
+* Cid Snyder
+* Nathaniel Brown
