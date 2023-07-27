@@ -14,4 +14,4 @@ Note that there are far, far more chords of 3 or more cards than we can effectiv
 
 # Problem Chord List
 
-- Gamma Burst[Root] + Clusterbomb: Easily fills the entire room with explosions when fired. Not necessarily broken, but potentially undesirable if the explosions wind up too close to the player (potential for an instakill) or the explosions wind up being too condensed on a particular area (can deal upwards of 128 damage total across all bombs). If sound is added onto the bombs, it would definitely be extremely loud (or at the very least busy aurally). 
+- Gamma Burst[Root] + Clusterbomb: Easily fills the entire room with explosions when fired. Not necessarily broken, but potentially undesirable if the explosions wind up too close to the player (potential for an instakill) or the explosions wind up being too condensed on a particular area (can deal upwards of 128 damage total across all bombs). If sound is added onto the bombs, it would definitely be extremely loud (or at the very least busy aurally).
