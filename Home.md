@@ -24,6 +24,8 @@
 
 [Enemies](https://github.com/Orhu/Summer2023Project/wiki/Enemies) is a guide on enemies, their mechanics, and a list of enemies (each with their own page).
 
+  * [Bestiary](https://github.com/Orhu/Summer2023Project/wiki/Bestiary-Flavor-Text) is the master list of all enemies and associated flavor text.
+
 [Floors](https://github.com/Orhu/Summer2023Project/wiki/Floors) is a brief overview of the dungeon.
 
 [Obstacles](https://github.com/Orhu/Summer2023Project/wiki/Obstacles) is a guide on obstacles, their mechanics, and a brief description of each obstacle type.
