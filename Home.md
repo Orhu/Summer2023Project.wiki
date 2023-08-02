@@ -38,7 +38,7 @@
 
 [Coding Standards](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards) outlines coding standards for the project.
 
-[Release Versions](https://github.com/Orhu/Summer2023Project/wiki/Release-Versions) is a record of our versions and a changelog for them
+~~[Release Versions](https://github.com/Orhu/Summer2023Project/wiki/Release-Versions) is a record of our versions and a changelog for them~~ DEPRECATED, See Changelog instead.
 
 ### Art/Audio
 
