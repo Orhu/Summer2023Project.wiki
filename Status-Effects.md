@@ -14,7 +14,6 @@ The duration limits on different status effects can be negated by various cards,
 
 
 * **Burning**: Burning entities suffer ticking damage. Burn can be put out by being soaked or cleansed.
-* **Contagious**: Any enemies that pass within X tiles of you acquire all status effects you have (including this one), where X is the number of stacks of contagious you have.
 * **Cursed**: Cursed entities take double damage. Each stack of curse extends the duration of the status effect by 1s up to 5s.
 * **Flowing**: Flowing entities have +0.5 tiles/s of movement speed. Each stack increases the entity's speed by an additional 0.5 tiles/s (0.5 -> 1 -> 1.5 -> ...).
 * **Focused**: Cooldown recovery speeds are doubled while focused (i.e., every 1 second that passes counts as 2 seconds passing for the cooldown).
@@ -27,6 +26,7 @@ The duration limits on different status effects can be negated by various cards,
 * **Soaked**: Soaked entities automatically receive 2x stacks of a status effect when inflicted. Each stack increases the duration of the effect by 2s up to 10s.
 * **Stunned**: Stunned entities cannot move and are unable to attack/play cards (rooted and silenced).
 * **Thorns**: Entities with thorns deal 1 dmg to any entities that damage them with on touch attacks (not projectiles). Each stack of thorns increases the damage dealt by 1 dmg.
+* **Toxic**: A semi-permanent status effect that deals damage over time until the affected entity is cleansed or killed.
 
 ## Special Status Effects
 
