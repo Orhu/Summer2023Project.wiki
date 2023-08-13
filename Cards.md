@@ -4,6 +4,9 @@ This page houses general information on cards, including a working list of cards
 
 [Card Numbers Spreadsheet](https://docs.google.com/spreadsheets/d/1LdfFcHdX4XwGDJ0AVbi1oo7ZTBRwZySdYZ8WrfxC_w0/edit?usp=sharing) (Please do not edit this spreadsheet without checking in first)
 
+
+# Deprecated Page Below
+
 # Mechanics
 
 ## Card Keywords
