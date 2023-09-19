@@ -16,7 +16,7 @@
 * Roshelle P. - Narrative Design, User Research
 * Sean - Composer
 * Shane - Audio Design
-* Stephie - Character Art, Animation
+* Stephanie Hansen - Character Art, Animation
 * Sydney - Producer
 * Tina - UI Art and Environment Art
 * Zak - Enemy Programming/Design
