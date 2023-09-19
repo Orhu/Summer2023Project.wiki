@@ -15,7 +15,7 @@
 * Niko - Sprite Art
 * Roshelle P. - Narrative Design, User Research
 * Sean - Composer
-* Shane - Audio Design
+* Shane Vincent - Sound Design
 * Stephanie Hansen - Character Art, Animation
 * Sydney - Producer
 * Tina - UI Art and Environment Art
