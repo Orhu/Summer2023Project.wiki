@@ -7,7 +7,7 @@
 * John Kisner - Producer
 * Josh - Composer
 * Kyle - Audio Implementation
-* Liam - Lead Programming
+* Liam Healey- Lead Programming
 * Mabel Reed - Programming
 * Malcolm - Lead Designer
 * Matt - Audio Design and Implementation
