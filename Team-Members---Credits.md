@@ -8,7 +8,7 @@
 * Josh - Composer
 * Kyle - Audio Implementation
 * Liam - Lead Programming
-* Mabel - Programming
+* Mabel Reed - Programming
 * Malcolm - Lead Designer
 * Matt - Audio Design and Implementation
 * Melvin - QA
