@@ -18,7 +18,7 @@
 * Shane Vincent - Sound Design
 * Stephanie Hansen - Character Art, Animation
 * Sydney - Producer
-* Tina - UI Art and Environment Art
+* Tina Lu- UI Art and Environment Art
 * Zak - Enemy Programming/Design
 
 # Playtesters ((playtesters who provided names consented only to their names being included as they provided)).
