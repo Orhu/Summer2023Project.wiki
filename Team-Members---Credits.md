@@ -13,7 +13,7 @@
 * Matt - Audio Design and Implementation
 * Melvin - QA
 * Niko - Sprite Art
-* Roshelle - Narrative Design, User Research
+* Roshelle P. - Narrative Design, User Research
 * Sean - Composer
 * Shane - Audio Design
 * Stephie - Character Art, Animation
@@ -21,7 +21,7 @@
 * Tina - UI Art and Environment Art
 * Zak - Enemy Programming/Design
 
-# Playtesters
+# Playtesters ((playtesters who provided names consented only to their names being included as they provided)).
 * Jonny
 * Isaac
 * Sophie Nguyen
