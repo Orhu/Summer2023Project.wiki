@@ -4,7 +4,7 @@
 * Alexa - Composer
 * Emmeline - Character Art and Animation
 * Huy - Projectile Art and Animation
-* John - Producer
+* John Kisner - Producer
 * Josh - Composer
 * Kyle - Audio Implementation
 * Liam - Lead Programming
