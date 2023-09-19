@@ -1,6 +1,6 @@
 # Cardificer Team
 
-* Alex - UI Programming
+* Alex Humphries - UI Programming
 * Alexa - Composer
 * Emmeline - Character Art and Animation
 * Huy - Projectile Art and Animation
