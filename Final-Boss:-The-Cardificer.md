@@ -23,7 +23,7 @@
 	- Counterspell (2x)
 	- Channel (4x)
 	- Demolish (2x)
-	- Darkness (2x)
+	- ~~Darkness (2x)~~ **- CUT**
 	- Board Wipe (1x)
 	- Pot of Greed (1x)
 	- Ancient Mew (1x)
