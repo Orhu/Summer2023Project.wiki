@@ -10,7 +10,7 @@
 * Liam Healey- Lead Programming
 * Mabel Reed - Programming
 * Malcolm - Lead Designer
-* Matt - Audio Design and Implementation
+* Matt Callahan - Audio Design and Implementation
 * Melvin - QA
 * Niko - Sprite Art
 * Roshelle P. - Narrative Design, User Research
