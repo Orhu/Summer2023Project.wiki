@@ -3,11 +3,11 @@
 * Alex Humphries - UI Programming
 * Alexa - Composer
 * Emmeline - Character Art and Animation
-* Huy - Projectile Art and Animation
+* Huy Nguyen - Projectile Art and Animation
 * John Kisner - Producer
 * Josh - Composer
-* Kyle - Audio Implementation
-* Liam Healey- Lead Programming
+* Kyle Waldon - Audio Implementation
+* Liam Healey - Lead Programming
 * Mabel Reed - Programming
 * Malcolm - Lead Designer
 * Matt Callahan - Audio Design and Implementation
@@ -17,9 +17,9 @@
 * Sean - Composer
 * Shane Vincent - Sound Design
 * Stephanie Hansen - Character Art, Animation
-* Sydney - Producer
-* Tina Lu- UI Art and Environment Art
-* Zak - Enemy Programming/Design
+* Sydney Roberts - Producer
+* Tina Lu - UI Art and Environment Art
+* Zak Lembarra - Enemy Programming/Design
 
 # Playtesters ((playtesters who provided names consented only to their names being included as they provided)).
 * Jonny
