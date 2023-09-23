@@ -5,7 +5,7 @@
 * Emmeline - Character Art and Animation
 * Huy Nguyen - Projectile Art and Animation
 * John Kisner - Producer
-* Josh - Composer
+* Josh McCormick - Composer
 * Kyle Waldon - Audio Implementation
 * Liam Healey - Lead Programming
 * Mabel Reed - Programming
