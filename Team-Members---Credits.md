@@ -11,7 +11,7 @@
 * Mabel Reed - Programming
 * Malcolm McDonough - Lead Designer
 * Matt Callahan - Audio Design and Implementation
-* Melvin - QA
+* Melvin - Quality Assurance
 * Niko - Sprite Art
 * Roshelle P. - Narrative Design, User Research
 * Sean Ettlin - Composer
