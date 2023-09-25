@@ -1,7 +1,7 @@
 # Cardificer Team
 
 * Alex Humphries - UI Programming
-* Alexa - Composer
+* Alexa Thanos - Composer
 * Emmeline - Character Art and Animation
 * Huy Nguyen - Projectile Art and Animation
 * John Kisner - Producer
@@ -14,7 +14,7 @@
 * Melvin - QA
 * Niko - Sprite Art
 * Roshelle P. - Narrative Design, User Research
-* Sean - Composer
+* Sean Ettlin - Composer
 * Shane Vincent - Sound Design
 * Stephanie Hansen - Character Art, Animation
 * Sydney Roberts - Producer
