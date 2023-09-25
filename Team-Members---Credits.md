@@ -9,7 +9,7 @@
 * Kyle Waldon - Audio Implementation
 * Liam Healey - Lead Programming
 * Mabel Reed - Programming
-* Malcolm - Lead Designer
+* Malcolm McDonough - Lead Designer
 * Matt Callahan - Audio Design and Implementation
 * Melvin - QA
 * Niko - Sprite Art
