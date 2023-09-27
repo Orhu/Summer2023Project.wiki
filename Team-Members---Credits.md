@@ -2,7 +2,7 @@
 
 * Alex Humphries - UI Programming
 * Alexa Thanos - Composer
-* Emmeline - Character Art and Animation
+* Emmeline Meyers - Character Art and Animation
 * Huy Nguyen - Projectile Art and Animation
 * John Kisner - Producer
 * Josh McCormick - Composer
@@ -11,7 +11,7 @@
 * Mabel Reed - Programming
 * Malcolm McDonough - Lead Designer
 * Matt Callahan - Audio Design and Implementation
-* Melvin - Quality Assurance
+* Melvin McElrath - Quality Assurance
 * Niko - Sprite Art
 * Roshelle P. - Narrative Design, User Research
 * Sean Ettlin - Composer
