@@ -1,23 +1,23 @@
 # Cardificer Team
 
 * Alex Humphries - UI Programming
-* Alexa Thanos - Composer
+* Alexa Thanos - Support - Composer
 * Emmeline Meyers - Character Art and Animation
-* Huy Nguyen - Projectile Art and Animation
-* John Kisner - Producer
+* Huy Nguyen - Support - Projectile Art and Animation
+* John Kisner - Lead Producer
+* Joshua Cloward - Composer
 * Josh McCormick - Composer
 * Kyle Waldon - Audio Implementation
 * Liam Healey - Lead Programming
 * Mabel Reed - Programming
 * Malcolm McDonough - Lead Designer
-* Matt Callahan - Audio Design and Implementation
-* Melvin McElrath - Quality Assurance
-* Niko - Sprite Art
+* Matt Callahan - Support - Audio Design and Implementation
+* Melvin McElrath - Support - Quality Assurance
 * Roshelle P. - Narrative Design, User Research
-* Sean Ettlin - Composer
+* Sean Ettlin - Support - Composer
 * Shane Vincent - Sound Design
 * Stephanie Hansen - Character Art, Animation
-* Sydney Roberts - Producer
+* Sydney Roberts - Support - Producer
 * Tina Lu - UI Art and Environment Art
 * Zak Lembarra - Enemy Programming/Design
 
