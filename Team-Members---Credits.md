@@ -6,7 +6,7 @@
 * Huy Nguyen - Support - Projectile Art and Animation
 * John Kisner - Lead Producer
 * Joshua Cloward - Composer
-* Josh McCormick - Composer
+* Josh McCormick - Sound Design
 * Kyle Waldon - Audio Implementation
 * Liam Healey - Lead Programming
 * Mabel Reed - Programming
